@@ -21,382 +21,520 @@ window.DSB_DATA = {
   },
   "candidates": [
     {
-      "headline": "Bitcoin Prices Fall After Quantum Computing Warnings",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUJSaEY1S3NKX3RhU3hjdzR4UzFGX3k2YmJHOHhXTUluN3BxYlE4dXAyQV9YWTN1N3drNVloOVg0VVlBZy1JcGhSTDAwcmdyWEpRUWhIZzFkdEQyYlBmb3B6cHAwd3kzaUgwU0ZvMzVrVjFONjQ3Y3M1SjJFRVJNaXJtU0owOUdacTQwSHdkN3dPcGxGQmpHZEdPRzQ?oc=5",
-      "published": "Thu, 03 Dec 2026 15:09:33 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Vertiv reports 61% sales growth amid AI infrastructure demand",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2JRRjF3d3U0dE41THRORzUtVHVvczRxTzh6SnhTR3NjR25GTlVaYjUwYW9seUpOdGZ3cGIxVVA4Y0VwN1RUSzNfb0xYRTVHTWtLR2lLZ0lITFlFZy1kY29zb216WG1tOEwzbWtfNS11VkNCV1FoQlhGTDMwbEN0bU9B?oc=5",
-      "published": "Thu, 03 Dec 2026 15:05:26 GMT",
-      "feed": "AI_Infra"
-    },
-    {
-      "headline": "Amazon Orders 120 New Glenn 9x4 Launches From Blue Origin",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUR1SkE2d25qdno1eE00azBqcHd6em1pbFV4SjJkNXhwMXlJUXg2T0NqWjJEYkd2akgtWjVnTExic2FfeHFPek90T1VsUWNPN3pUMVFGbnViOUlRbFNaWUlFaDlXLTZtLV9rRUZuMVBhNmU2bGt0RUcteHk4VWtrSXM4VUs?oc=5",
-      "published": "Thu, 03 Dec 2026 15:04:41 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Inside the holiday rush at an Amazon delivery station in Houston",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONmpNZzZkYXFPNlpNVmVZbXdTLTluYzh0MlVEOTBvaVFNYXZveExpZ1lkeDNuQVNPcjFJXzJ2RW1MUVJHaWdCbnZyQ2o1cTNMb0RHaXlxa2xRc3UtY1pHaXRxeTNYdUU0STJ2aFE4dmNFUzdaNXZ5Ylhkb1VFYlFiNzU1TGlZQlpudHVacXlSWGhQRU1jbkVCSWpn?oc=5",
-      "published": "Thu, 03 Dec 2026 15:00:00 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Elon Musk weighs in on bitcoin security concerns as quantum fears grow",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMkt4ck5XTWR2OVp3TVYxalZ6bjFwM2x0VnVnZXJ0RUktNVh1emVBYkhUNnh6SElNOFQydGNkaFFyZGhLeVh2WnhFVHhtMVZkbjNBYTJIX2hDcHFmMnZfa2NBejVWMlVtRHVKdzJMUzNyLTY4ek51SE5zcGdYZ0NoLUZFVnA1aU9BZ05wS1pMdG1rTXFFTHlERmxuR29VWi1MTlNDV3hSRWFKT3pNU1pITTRFV1MwSlFSWmloUWszVWN4LUktOWRWMHU0Y2dvUQ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:55:57 GMT",
+      "headline": "Elon Musk Says Bitcoin Is Safe as He Pursues His ‘Reverse Cramer’ Arc",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaDdtenlWLUM4eUFCTldCc0ZrVkpoRWFzX254dndrUF9qUEpHaXliOExOcEdVRldHdGxpa2lEQWV6elhCc2JCZTRhTlVrUHBYSzdHdWNPdEU0R25jdl9LaEpjUzA2Z3JXWjFJVDhvSlQybGVYRmlCQ2owQXpFenlWeHB3d1hmTE9OY0E1Xzc3QVRGNGxXY0hBT0RWTE13Sms?oc=5",
+      "published": "Fri, 04 Dec 2026 20:52:36 GMT",
       "feed": "Elon_Companies"
     },
     {
-      "headline": "Elon Musk weighs in on bitcoin security concerns as quantum fears grow (BTC-USD:Cryptocurrency)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHRTZ2ZvcFd2T1MweFJleDhRLUxhTzhjQ0JwSlV5dW5nOWdwRHdzNnVJQWhVdGV4RmlpcXNWSnJyY2JzNXJ6WWlYZDZZaFp3N1g1RGdmaFo0SW1kc1pOaVR1d0xUMlNEU3VZR196cmU5cDhCcUR6eGdOSFdDT1V0VjRTSzd1OVR3NmFPZTZrODM2UjZReU4wa0Q2c1dnWEVITXVrd1dQQlRYVU4y?oc=5",
-      "published": "Thu, 03 Dec 2026 14:55:57 GMT",
-      "feed": "Elon_Companies"
-    },
-    {
-      "headline": "Prime Delivery: Amazon Orders 120 More Launches From Blue Origin",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWnFPVFdWdEZ5MjZrZGlRUWVjN3JKNnJRYTlCTUNGeFZGcmp3T2s2c2t3MG92TVU2ZFVwUHRXWXhLck1mVHloNWtZYnVNOWItd2FYZEZLVmR3UG41UkR2SnV1NXhaVllCZEhGMGpWSGhsOWtUaWRqS1h0MHpteTZGYjAtcC05cXgxVm1LcjQ3WQ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:55:00 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "SpaceX CEO Elon Musk Sounds Alarm Over Outdated Cryptographic Protocols",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUkFtU3B2ODVfZmdfMnVJZ0Y1X3p6UE14dDhCckVreGNiZWpaOVRSa2Y3eEcxOXVoUTFmSGhYbVJ4T3NwNFRSQVNzWXFVcFF3WHV6dzhJcVhoRlBmVEtQVHF5Q1VpTU4takIwb0pFcF84a2o4U0hJOExLbkFudm9UWjF0MnRCUFNjRnVNUldmcEQ4WV84SHJMYTUzemdTakpRbnc?oc=5",
-      "published": "Thu, 03 Dec 2026 14:54:46 GMT",
-      "feed": "Elon_Companies"
-    },
-    {
-      "headline": "Capria lands India government anchor for $86.5M AI fund",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOamVVUjBtY0ZMd0QyeXhHS281bE02VndXV0x1Y3ZKdFhhUXFpSnZUQ3hUZEtYZDg3TWdITi1hd1NZQjJmVmZ0MEw4VzkxRTdXeHJtaDRIVGFwaDdqV1FRMkczQ19wc0JVNWdORmtPRUo2Y3FadTVGQlJVcjRfcGh5bkRhZWVQdXZfN2w4bnFKZENtUQ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:54:10 GMT",
-      "feed": "Indian_Startups"
-    },
-    {
-      "headline": "EU accuses Meta of failing to protect users of its sites from scam ads",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZkY3aEs1eVdoaUdseFpuVFJLNm1lNTU0b1BiUlZueDhtWXJJNTlUdVZuN1huNXk1OUFOcy1qUjFpUWIwYk1ObEI2bU04NDJMdW94SnlmOHFNdmtnR1pXcklBLUo4ODJLVkRTMUVLZ1VCMTExeDB5ck1Zd0FfS2pCM2plbzNMQUc5NVU1WEZxN3Bwdi1yazlxYUlNbDA3YTZRQVBJNDhUNnQ4MndaU2F6SzVuZ2Z4aTREVzdJ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:53:00 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Le Pen's economic strategist warns markets will punish failure to cut deficit",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUhXdWFIR0FQcnRvNlZxNy1DLTFJb21qR1BJbHc1ZThVNm8yNHNMY0ZvOUlCSlVNa21CZlBmX2lzMHl1UGlYZmNKNjdzelUwVnV4LWRDM0Q0aVBySmxwV1B0cUc1cVBmSi1mamNUTE1hVUhvdEZGNHh6R2s4R2VZbVJ0T3BleDM2X2ZvNE9ZWTN1MnRwUmloejJDUHkwSW9ONmxPcUtPSW5SUlFXX0dYRmoxQzAwWi1LNThJVlJZVEQwZw?oc=5",
-      "published": "Thu, 03 Dec 2026 14:52:44 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5RSUh0SW1UNEJGMnpoUVZiSnpmelY5T0hYVGx5V3dOZnIzX3cxdi02TW5OTG14RE5xQWlpSE55WTZBZ1VVb19YS2lTY1VMb3lPdDVfQzZaQnVfRnNwSDJQc2xBSHVrcGJQckdQc0xDX21rRU1DTE9lalo0eEZyVC1TbVdTNWdLNUR1SzNGUW1RVUNJVVBv?oc=5",
-      "published": "Thu, 03 Dec 2026 14:52:08 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Anthropic, Apple Join Call For Encryption Overhaul on AI Threat",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMC1KdkRQblJsZ2dZekxIZTJJaWlNbGZpdDl0SXpsSzcyc09MZDFvYXJfQnJpWENXMDFmOFFldzVFVlZuRU0xSzB2ZmlCcU41S3dFYmVwR041TUg3YmxJNGotQXVlaHFmQnl4LVh6YVhhamVQZEhuNDgzN2hSUFNkR3dSOHFXT2xZcENmQnMzWGZZazNGNkhKME5ubnF4V2dFQXdKUF92UlVCRUZOOTlYWU1Raw?oc=5",
-      "published": "Thu, 03 Dec 2026 14:50:40 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Apple Announces 2026 iPhone App of the Year and More",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeTdYZHlLQUFJR0xyQjZySy0tNGJBSDN4S1RLQXhnem5RZ1Zyajh0YV9fbV9SYXdDa3FheERCYnhIUHlWMmVYdUt5Y216ZVRIUVFxTU1WSW5zUFdzNUVYX0o3RUZPclJwVGowMXdNQ3FTS0E1Q2xHSUt1b0lacURSNXJFRQ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:48:57 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Bitcoin falls, cybersecurity and quantum rise as encryption fears ripple through crypto market: AlphaCheck",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaDFsaERyZDZzMW00cllzOGJjYWY2bm94ZTZna3ZVV3N5amxpQzJHQVNRLWNEUDNxX3NBNmtLODhTeDVUX1JNWUJBNFZpOHFZNzY1SUluVzFiSGZURjRGWnJrV3ZGUTMwV2JRQ09sdm5VNnNDazlrbjl3SmFBZTRKazJOVTRXcy13S1hUcVZVSEd0eXAwWmJkcG1KSTQyajNOS0QtX1hJdmk3NzBuZGU2ZlQ3amFsWUd5VXdZN1Izb0Jnd2pySnlDbXBWNkc1ZnducUE?oc=5",
-      "published": "Thu, 03 Dec 2026 14:47:45 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "How Long Did Bitcoin Take to Recover From Its Last 3 Bear Market Lows?",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOXzFFaldXQzFFc0NBQ3BwTjVFVzdkYnhyZTA1SmxjcDZHUnBQUWpacXRxQTEtOUNCblZlbDZ1TG02QThEbFZnS1FoTlFQQkFvVGpMQXgwUzNocEJ2OG1qNEZhZHVlQXJjMEdBdkJFN1R4eHVfLWZmOVFvTS00WHpLQTZrcktvZVJRbWZuejBnU0kzOWw0TkJfRGdR?oc=5",
-      "published": "Thu, 03 Dec 2026 14:47:26 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Trump Media's Nuclear Fusion Deal Suffers Bitcoin Meltdown",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObGZoQkRUYndMVWp0VVFXV2tGMFR1bUpIeUhMeDZ1X0xWb1JKUWpaLVpkS2R1T0tNdzlXaFh5TDlCVUlCby1uUkNQUVgzV3R6aTYyYTdjei10em1RaVhxbGhUV2xOSGl3c2pwR0h5N1VMQ3VxQWxiQlFTbU1adG0wREt6dVowY3JRVWZsTmRRYU1QWkxNellvbmpDRmE?oc=5",
-      "published": "Thu, 03 Dec 2026 14:46:00 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "You Could Tax Elon Musk and Jeff Bezos 40% and Their Fortunes Would Still Grow Faster Than the Economy, S",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcktackVDYjluZlNxMUhTR2xpNy1yQ0hxUGU3WEFtLWdqQTBuSlZUVjZFVE1Gd2ZfREl1QW94YWlFRlBJWjBHS3oxZllaSlZ6NlAwZ0ZqSUZ2aE9OdTVGTVg5VWY3cm9xOXBoYUZXM2EyNkxsVmdfZjJjek9ZVnBUcFFEN0VNaEFiZi15b0psSEE0RVMxYU92SWVfaklKVVJ1ZWdSZWt2VnQ4elV3NnVodlQyWXZGZk9CZXJlX3plZElQeDM3Vl9ZcndkVkI1M1ZlV2ZpbEJGTmd1WWtXOG9DYVlBWUhTbFlUckdLTEdNUUVTbUxMZ3ZTNkFaZTZWVExjeURtR0RCTl9KbHB1N19XLUFlM1B5ZG4yVVpj?oc=5",
-      "published": "Thu, 03 Dec 2026 14:44:27 GMT",
-      "feed": "Elon_Companies"
-    },
-    {
-      "headline": "Have You Heard of These Unusual European Christmas Markets?",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSkFJZUFWaGczYWp4X080TDRWMWVqcEJaTEkxUVNzY005RXFlTDk3aXVDZU1vX1ktT3N0UmpfVlZ1OVUwdWtJdmtpVkZJMjEtT0xhclBuTzZwMzRvclBreER1NWxvWWtUY1o1MzBXYWpuel9XWEpsTFJyWktId1B4YVhINFU1RVd4eC14bkwtZ3dlRk0?oc=5",
-      "published": "Thu, 03 Dec 2026 14:43:05 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa3dXOWw5NElGZFJET2xLSk9vWnYxNFFDUkRJSktyVFV2YkUtTnktSmZqdzdlckIwenpDUm1DZW5aRUVlemdrdlUwUzNoS19PTHdzMm80VVpMaHJFUjVHUnZFcWEtckViVllqcU01MUxuenNEY0U2VU1Ib3ZWREZaWFU4cGJWN3RKUE1CWWlqQ083UTM5M0JnNTg5NExMMWtLd0xzamNoVGprd3l4bldua2lCQkFTWjVEUlE?oc=5",
-      "published": "Thu, 03 Dec 2026 14:42:00 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS01zYTBuQVNuVm1yVlJNM19xaE4wZF9SODB5cFFMMnlaanZxQnZSZElPM2Q5QmZqQzlnSWpTYzZBUy1GQlpOTExid0xid19xLWM5ZUhDU1dheFFGa3dZTnF5TVUtMHRXaGo5WG0zU2RrYWhnd2VuWEktZ2Z5aERfYnFCNEJZM1VDVzBxT1NydS16UXlnQXRoTzRzb002SjhFaEVoNjN1c3RZQlVhN1E?oc=5",
-      "published": "Thu, 03 Dec 2026 14:41:32 GMT",
-      "feed": "Elon_Companies"
-    },
-    {
-      "headline": "Gold jumps 2% as bitcoin slides on latest encryption panic",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ2d6TWg5ZC1GSVJWbjZKLXBONnlPYjJ0S2tZSm1SR2ZYcGduZVMybzVqT2diU0RncE5OY09odEJlanIyVjlXN0ZzUGlXbUx6a3dnV0c4NUtNQ1RSTEYtWVhyU3NIMmNkeHJ3ei1VY3IzMl9uSFMxc1hMMllIeFVWN1FvdDRMeFdFekZUS0M2M1hmU0pMd1k3bkpQdl9rS3JfY0pHetIBqgFBVV95cUxPay1xZjJENjNXaTNRLWQ3RElKRXpvNUoyRjJLcnotX09laElPR2pNS3ZoN3BGRXBqbi1nMUt6anJiM1p2Mmh6RFlmbld4Q2dPcXlYVk5OdG1ocUc1RkFSa3pVUlE4OUJ4cV9nOU51U1RKLWp6aTRvYzJHVTFGbkFHSjl0QlNhejJkMzZqYTQ4WUU2UExDRDR2TUE1OWVrSjF0NmhxbWZWbWhuQQ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:40:08 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Strategy Leads Crypto Bloodbath -- Bitcoin Suffers Its Steepest Sell-Off in Months",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSGhFb3hKaVY4Z0V1bmxTOE1LbzY1bUZLQTZrVkg3MTc4alJmZmNSTGxVaWdldW0zZnRUQ0E2bHBXZFc3Z2xEWXVEZUdHMy0zQzVmRDA4cExxb2lucXEwOWkwSkR1aTdCNC15cEJBNnJXTGFnZFJmLUxLblhWZUlkT3dESFNQLWJaUUZhM1pCOW14ZXdCbWFOd2ZmOWQ4QkZDWWtnWk92cw?oc=5",
-      "published": "Thu, 03 Dec 2026 14:39:04 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "BMW and Mini drivers can now stream Apple Music without connecting an iPhone",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObUlNUkJhT05UQ0F1WVhXYkoySjFiQ3RzUG4tRldvSXZJRUhKTzI3TFRuc1oxNkhiM1l5Wm00aU1sTnBEaElGaDByamRnU1llVXdqcUprRHotQmhfSEdhVmp2X3pGcndjYWMtNzI1SkNkUnpuRnQ3VmFVNFlOT2Z2WWRpLVpObU9lVE1WR2FIWjlDUmFCREtqVkVlaFlMdHVONVFlSTd2bzRqN1BiQTBoaW5VNUI2VXY3TnM0?oc=5",
-      "published": "Thu, 03 Dec 2026 14:37:00 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "EXCLUSIVE: Struggling Trump-linked crypto venture files share consolidation plans under threat of delisting",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSW1ZbUJ4RkpzWE1BRVdDazJvUlFieDdXejlSRi1yNWk5VkxUMUpGeHdfem52cnZXak94UU5QQU4xQWthTVp5NDlHeVI1UUdLRDF2dWZzTVdHdTF3OW51cVVkUkFqQWxHTU9KV3AtRy0yT3FfMUp5SWxnQklIclR5LUwxOXBDRlMtN0JRdFdXLXZvNjc0VVN2cldSaGE5VC01dzVjNW1FUTdLbjh2bDVmWFprelh4NkQ2QTVnSUNB?oc=5",
-      "published": "Thu, 03 Dec 2026 14:36:02 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Elon Musk Warns of 'The Inevitable' as Bitcoin Crashes to 2024 Lows",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmptWVh1TTM5UXFURVRhRF9UeW51VG9GV2RNT2otVlFyZ1BJbVAyakN5WmV6Wl9vZVF5VnNVYWMwam4wMVFFQ29ITVUxR3p5SDREWm94VTZ0czVhS3B2b2J1LTAyRG16X1R3QzJ3UnZ3UnZ6TF9ma1NPOUZQRlh4MVZjcXZLMi1mVGVjRDNyVFA2NklKRTVpY2VFWTU1Wlk5dVJfa01GYjVfNktWN1JZQVFFU1dfOXhNcnphdg?oc=5",
-      "published": "Thu, 03 Dec 2026 14:35:35 GMT",
-      "feed": "Elon_Companies"
-    },
-    {
-      "headline": "Billionaire Stanley Druckenmiller Sold Every Alphabet Share, Added 43% More Amazon, and Bought Another Trillion-Dollar AI Giant",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZlRMSnpkTDd5TlVsaHFxeVZiNWptaVluQmpmSTkyMEkzRHJFczZPa1psbUZadkFuMDZSU29qTFVVLURNTTVHbmo5LV9PU2ZEYmhoNU5xNF81dUhVYUZJWWdrOEtRS1BfdFcweVVzUjgxYTNDRG41TzV3QWE5MzZ2dXVZUEdLNFUtbmtaMVphOUFZM3RkSFFJTWF4Vy1namR1eEFwVW1WaHJlN2huVHA3VW5VM0lnNkE?oc=5",
-      "published": "Thu, 03 Dec 2026 14:35:00 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "EU says Meta failed to spot scam AI ads on Facebook and Instagram",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPejVXanlDOXJ1SHdmVmdacTl3RE9JdE1QWkhKSDRLY2kwNnk5Y0lORUlCeEd4aVpvcEFud29KUmJtc3VESGVsWmhXc3FuOVpkV09FSm1MYlNUZHRleEROem9yb29IXzZaMnh3bWdMcmRaYnRSV0lTeTJlb2Nfb1lkeGtlMzUxd19hWlU3MjNuVFRFR1dHcGRqUzU0ckFjZlnSAZ8BQVVfeXFMTnRnLWMtdFQtdTdiMWpoemNLS3ZfaG1QUndFbnR6eXNONW1KRHNKZ3NBQTc0Z2V0TXVsNjc5aG1sWUJTeW1YSFVSenY4UTNpXzY2M0ZEdC1xWW9hSDNxMDc3cm80bTJScFZxMFJBN2NVcTFTbjY5eVhoa0o3ZzEzMWN5Um8zUHphNHlSLVZwYTVua1BTb09HZjl6SW85by0w?oc=5",
-      "published": "Thu, 03 Dec 2026 14:34:47 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzAteDJ4ckJ6V3ZHd1oxVzVOMzVJZ1BLOFVfOEFleUE2YUZ0UWY2NVdpZ1NZMGhLMTJlZlh5YjdCNzU3T0pzcThUaEpFZFppcC1IaWRNemVIZFRzTnQ0b0psZmFWcmw0TFZNV1VzeDBXTWlabnRRbEFDN0dMTDdLRno0N0I0T3N5RUo0ck1iSmVweFFibEJIeVo2Um1nZkYwMkRveDFoNUloRWg5Zmlkb0xVR21JQXNlWXhtSm1YZDI?oc=5",
-      "published": "Thu, 03 Dec 2026 14:32:11 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Three New ETFs to Watch",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVNUZ2haREo2SHJJdWtReVBiSWxlUnpTUGh5NWRKS010eHRpcnFDTE9JeE9NdDhIelBmRUVuWjlrT092MmI3b2djaWZ4X0l4NjdSWkhVVDJEN1RXU2oxTmx5ZUtrTjJ5X2s1dnp3WnlCSXViZ2h6RTJTVHdsMnFsME5YRDZrSUVBMjdITU1WQW8tRk9naTZfMktsLWdNRHZXdTc1anF6ZDJmNGdoLVhqZ2htR001QQ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:31:56 GMT",
-      "feed": "Elon_Companies"
-    },
-    {
-      "headline": "Microsoft is killing To-Do, so I switched to this open source Todoist rival",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGFHaXRWdEVXTzJKU1diekhHQVBIZ0M5WTVqam1rVTkxYVNtZmc5SHB0dUhYT1p3R0lHZ2JJQ3dXbVU1UFE1Sm5JY1ZoSHNCNW9fVWtFeHNkVGc3WkItVUp1emZSVFp6R3VxZ2drMHpzbXNnUEdpVTVrZGpocnJMbjZHS0VCSjJIWGVMYWtneW8wWWJ3ZU9BMXNfVERqQQ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:30:10 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Team Boxing League Launches TBL Channel on Amazon Fire TV",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGx2Y2REZnpweGJBbXBoZV9wejVGSFFQU1dZUUVxam5aRXlQdElHemVfcno4cG1JdlhKU1JQRXA2cTlhRmlwY1BMWXdIdmREYnlDdEkxdmJQY1dfdEQ2RFJ2MklKSVBlRlVMazJvSVlldlhKQ0lNNXlXUXF6R0RFeU1NTVVEcE1LYUZjUkM3X1U4LTJ1ZmRscXlxRmRUTDF5dlpoblZSYmlSaUhTanBodVF5Q2Y1Qm1KS1E?oc=5",
-      "published": "Thu, 03 Dec 2026 14:30:00 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa0t2blRHQXhJbEh1cFJJbnUzM01NSFVtZUF4WDRDcUo4b1ZvbGMwVm02T0J1SUI1dnZPMTctRERBX0lTZ2sxMDN5ZEgwbnAyUVdBOEt4dExkNWxnUUxHdU9ET3pCd29malJteXZYZjNYOFJIWDZNMGxBMWRYdXJVakNFSnBOQ2E5Y3lLSXFlZFl4X21iOVl1aXg0eC1TdUlMLW11U2dhSy1jLXdBU09WR2IxZDAtZ09Zam5nQnVvcWc3RmFQNmtqc1BwMl9MRkdtQkFJ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:30:00 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Musk’s bitcoin bet at Tesla and SpaceX is starting to look like a bad idea",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01SzVNNjlkdU9qa1pub09RdlE2ZEhrQmh4c21Nai1Vd0w0QVhuX01CbHBzTXRjR21wNXVMdHlZekJGZTBwdWhKbnVhbjJhb3NDc1RoQXdEUW1RcHlRQ1V4dGFINXE3NWVMZVNqbDVtV2t3RUhiWTBKU19IZks?oc=5",
-      "published": "Thu, 03 Dec 2026 14:25:00 GMT",
-      "feed": "Elon_Companies"
-    },
-    {
-      "headline": "Apple Reveals the Winners of the 2026 App Store Awards",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnVITFZ3WlcwRjJoeC1nNEFYX3RBRlB0TVBNMWNjZGo2UmdPSTM5WldFTjZqZEU1cDRucVdLWldvdG9Yd0pBQW05aW01VUZKeW53WERvaDRkMHJtbnZNS1hZb3NZUHJzQmYzWXN6NmkyQzVDZk1IWXlBN1U1VmM3NnVuNDJacEdmQ0hXNTdwUGM?oc=5",
-      "published": "Thu, 03 Dec 2026 14:24:44 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Meet Muse Charm, the First Device Made for Your Muse",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmViTzFSNWxpZUhodDB0OHNBbDFOX09QNE1fZ2RDb1l5S05mMk1ta256WnFYanAzWmR0YWUwek0xTmg3SHctenFzbERIWmU4ZFpSRUhJYzNUS05mNkhsUnhyQS0zQk9hRUtISmRoMmZRYkhwYzdXVkRyanBQTWdoTGl0VUc?oc=5",
-      "published": "Thu, 03 Dec 2026 14:23:04 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTJwM1BqVDhpcEdnbG1lY3RkOEo5NDJPcTI4eXU2ZTJqaW15SHllUTVTMTZPTFY5VUpFTmZHa0V0cVRtdUVZR0ppZGRPeEhzQkRXVGRUQVJOQ0VGUVVYQmhaTEV1Uk9UOG02RTh0dnBudlREUS0xOEZvVTNTRXNyUVVPcnpyY3pUblRqa1VTSi16MV9tcUN6YlVsVUxGaEo4elhLeGdPMlVyRkxmVkRHQmR2d3hOWkxLTl9Tb3U4U3gtYm9xSmZUUnpCekU2MTlJWGd6Ym15aUR2Nklo?oc=5",
-      "published": "Thu, 03 Dec 2026 14:22:33 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "published": "Thu, 03 Dec 2026 14:20:33 +0000",
+      "headline": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "published": "Fri, 04 Dec 2026 20:51:06 +0000",
       "feed": "TechCrunch"
     },
     {
-      "headline": "Trump Media Sinks 7% as Bitcoin Slides Days After Its $450 Million Bitcoin-Backed Loan; Strategy Plunges 16%, Coinbase Tumbles 11%",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnhTUjZ4Qk8zSkY0R0pjNWpRV084X1ZrSFB2ZVo2VVBRLV93RzBBTzl6ZUNOLTVoaXdoSlFfbTF3aXBDV3RvaVNEazVpV1BkM29LN1FIVk55aDhLVDdPSmxXb19mWklGdUZ1SXRYTG1nbTFzZm5kSmRRLXI1dXNLR0l3djRDWlJHYlpzTW90b2pWcEpON3Q0?oc=5",
-      "published": "Thu, 03 Dec 2026 14:18:48 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "AI recovery falters after conflicting Nvidia testimony, crypto falls hard in early trading",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkJzNUR4Xy0zVzdxRmIwa3lYdkhKTFBMclE0aFJYdjMtdnVvRHFvc3lLY3RrN3pLdkpBd3NTWEhyUTZPN1VBTWljUGx1ZDZZalZnQnRhMVV3bGV1UG1KMDR5dG9OOWJUUzZDLWdKbV9xZnprNDQ5LVpjaklFMGZ6RA?oc=5",
-      "published": "Thu, 03 Dec 2026 14:18:31 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Bitcoin Wallets Dormant Since 2009 Move 800 BTC Amid Quantum Fears",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUOXMxbUdYVkE3WUlJaHdZby1NS3VxRnNzZFVweU5zNVF4elpKa2JEaFZ4Q1REVElsZmlCUGx3aXJNdUpCeHRTS3Fzc0pZQnhjS2Zrb0JNdk9oU3F4Y2lUNHlnS1kxNGY3NW5IeWlHY2YxR2tZeXBvMDZwbTFodDQ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:15:00 GMT",
-      "feed": "Crypto_Markets"
-    },
-    {
-      "headline": "Elon Musk Bitcoin Update: BTC Is Safe for Now",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmxJa050azNYTEpadzE0bm04Njc3RWp2cWJNV0lUeVJCSFA0cE92S0l4NTRVMkJsaWx6djlLYzRjWjhvQ0dna3VDYWIzbDlfaFRMNGhld2xsZWZBYVJab2hCZVFrcnM4VENBQ0puazA0cnc5VVdWcDlUdm5aQ2Q0dnhMM0dZcy1vMmhnVFF5NE9VMDFXLW54NUc1UTNDMW5ZM1pSZC0zYWI2bDlqQmkwQ01zZ1lHTHVTVGc?oc=5",
-      "published": "Thu, 03 Dec 2026 14:13:36 GMT",
+      "headline": "Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2JDeEJQTC1jZUgtUDAteFVJRHNYU3RHamY4eVcwanBVVk1Ua0NWUTRUUl9sN0FhSGhWaTVxTTV5NXdLVDVmQ01ac3V6dkxzXzZfZ2QzdFdBUUJ1aDJLcS1yTDVoTmZ1S2ZOaVhBVkgzN0dOWnkzcUVELWhEbWZ3aEpLQmNNeF9USHVGejRsSXBJWmhIWnVNSGpqTy11anVpWVJZ?oc=5",
+      "published": "Fri, 04 Dec 2026 20:49:00 GMT",
       "feed": "Elon_Companies"
     },
     {
-      "headline": "CoreWeave (CRWV) Stock Trades At A Discount To AI Rivals",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc1JkZXp3ZWhEWmlWQ1h3WGtRZGdpYlhKZGJNNEhOSFA1ZVVlbng2T2lidW43SkFCUDA5WmxvajhrTXk3b1VFSGdKV3M4czN0QkpkQnB4VFBBNnVBeXdZLS1sdFJGYmhQRXZ6QkRkc09aMHdYUzdwcmU4bUZxWFBLc2ZtVDlZVmo4S19IcEp3?oc=5",
-      "published": "Thu, 03 Dec 2026 14:11:54 GMT",
+      "headline": "Huntress Chosen for Federal Initiative to Defend America's Critical Infrastructure Against AI-Powered Adversaries",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQSTB3aEpWSjg0bHh1MDVjbnFMOW54b09VNkVaS1BYWDZIRF85NjNTLUU1eTVNclRicFhaUi1TVlI5VDlqQ19JMlB6RmdlTXptMHBzMV9HWDdpRklkeU9WWXlFSlFPMWs4ZHBtSXoxeG5RU0h3UHEyTlhMN1p4TDUxeWNrQ2Z2RWpkLTZ3aFg0aHhXUVk2VW8xZDZHMjExSG9qMnczaWhlcF9uNXFKRDRZMU16VXRoTmxQd2NBYWdTMFNHNDB0Wkw2ZGhwSGh6UE5OOUxVNmNjZ2k5SV96eHYwRXAtX3FJZUlJZzVGZzg2R0t1Q05lSEFyc3hTVFNTUGFucHEzd1Z0MzluOUp4aEkxNTIxaFXSAZoCQVVfeXFMTTdySFhDb1AxQmpmSmgyWk11bDNZMkt3Qi1fRm5fNzBmUUNNVUVUVmc0aWc3TmJCdloxb0otZ1VNWGNfcWFGdExQRlFzbjVldnpPM1U4X1pNcEtGM2oxTFlDclVITFR0LUw4SG0xazF6RkFwYkdyaXlkSHBoUzhJTWVuM2xwdXN2aC1EandnTXlhbTFWc1BkMlB0cDdsMFVxcV9ZVUUzQi1xZFFST2N1MmtocTRqN2V4MHhYM2lxeFZlbndSdXNFSFJDSi1vM2xacmlLZ3dfaTRSY0lrMm1HRXRhSTNTUDlqR2dCSnhWUnczWWtsSEtKUjExRUQ0UXRDQmctVUJIeWlqXzZsTlVjMk5PeGlWblBmYUhn?oc=5",
+      "published": "Fri, 04 Dec 2026 20:48:38 GMT",
       "feed": "AI_Infra"
     },
     {
-      "headline": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDFwTmlJNHJqOFlQV29EZkJfRE9CZHRfVm53RFNERjdva2J4cTFyeW5MdWMtQUVUeVNjUGExMFpiWXUxeDF4LXFVRUpaN1dyOU1NSjFNZkhhcnl4OXdSNFJKTnBUS0RtckJpX1h0UjFIaE03NDR4TGY5c3Ria2FjbEdYT0pqaVBf0gGOAUFVX3lxTE5uMm9vRmlwRThTdkpHWW1TblBfbUM2OFFGYlpvQmtmR2drNHZrSktjYmpzQVNKQ2xscDhBYWFjbWxDeXhlRllORld0ODd0S3lmMnBEUVh6U0t1SGZjX2hQdkF2ZVpCbTE5LXJScHFKUXNWTjVXcUJjUEhKWGFRODR2NWhJc1RfYXZ2dk1jRGc?oc=5",
-      "published": "Thu, 03 Dec 2026 14:10:22 GMT",
+      "headline": "Elon Musk Is \"99% Confident\" Tesla's Unsupervised Self-Driving Will Work Everywhere on Earth Next Year",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQVdETkVjQ1h1cURpaEc0RjNILS1XbmpWM1NPUTlMMHJjWlRJS19pR2NGZEVrR2J4cTg5SUl3MjVDc2hkak5qQ25mOUNFSlBSaEFGU2NPM2JnNHMzOVNHWnJlNVg1OUlHNm1abTRCcVdZcWJaaFhLa3Rqb21LQTNzUVNPZFdmTnByNmZRYmJqTEJIODhpcXBHWmRjVWs0MlQtbnlGbW5rTUNTWlJSRHpYWldIcElQOUh3bVJUU2pldlNGc01tcTFocVFZQUhZSndBamJCdHJaSTVodw?oc=5",
+      "published": "Fri, 04 Dec 2026 20:42:00 GMT",
+      "feed": "Elon_Companies"
+    },
+    {
+      "headline": "Bitcoin breaks below $50,000 as quantum computing fears test investor confidence",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGd1YWlYLWZPdTFKUEZhbV8zc2xNZHZwRjBpSjlyaThGY3hCUVNOaGRrYy1nYk1pN0VycnpWY0JhYkU5UHZBMm9wYTBhMU9PYUpzV0haYVhYZnh4QkNFTXlUUG11cklBZUJpMHVSeHdpaExBeVBEZWxfcnU2Z1RKNVNzZldkX3NUZVNIQTBqaU5zR2lhT292TkNyMlFUOGFTN3A2Rk5CT2JJQmZuWlNaTnI1OUZSQktISUN4aDRBTVJ5OGt3UWxKcWFQNjJzRl9OZHJvTmNWUlFZUQ?oc=5",
+      "published": "Fri, 04 Dec 2026 20:35:53 GMT",
       "feed": "Crypto_Markets"
     },
     {
-      "headline": "Google, Anthropic, OpenAI, more back joint statement in a harrowing push for upgraded encryption",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWi1RM3I2UVpHdW1MTm1lbUM3VGFsNjMzOVFtcHdmdDlhOFJubGdVS0ZGeUFEUTVlTWxTY2FNMWtLM2dkUUFpbDdEZWRsVkFSYW5rWUhva08yemtOT3FybXQ2X0swdXNCaWJwckpkWHZZb21YRnZtMUxvMVFsdHdCOW42Ujg0REZ3X0FF?oc=5",
-      "published": "Thu, 03 Dec 2026 14:10:00 GMT",
+      "headline": "AI Giants and US Agencies Issue Rare Joint Security Warning",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHFJU0NwVWtlb3ZsUUlZQTNQWFFXV1loYUR0bkstTWVLc1lLcGk1QTNodzl1MlVLUEI0ejBBZHhFZHhza3pzajJwZUt5bVNKV3U3TmVWeEY5SW4wZ09aSGtYS1Y3bEpCUFVONXBacFhobGVtdGlqamtRNkRFRElvNl9sc0R0TFR4cmF2SE5TQnplMC1qVDEyUXJYLXEzQy1FX09GM0RHVDloa2VWUXZNV1hKQkpLWEs2V2dIdQ?oc=5",
+      "published": "Fri, 04 Dec 2026 20:34:07 GMT",
       "feed": "Big_Tech"
     },
     {
-      "headline": "Apple’s design braintrust went to Meta—then made the Muse Charm",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XVEVaVFNqa1EzdmRRYUFDX0RLc0VGX1NXR1FfeU9NSE9RTGIwRFNLblN1ckRNQTV1VlozN2hRVkQyWVBGY1Y4T3dMMWstUjQ3NkFxX0JKWGNMUUZGRVkwdEluY19RcnJtV1hNVXRJUjZvTk5hRUo2ODF5RQ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:09:25 GMT",
+      "headline": "Fabrinet's 2027 Outlook: Scaling Optical Manufacturing for AI Infrastructure Demand",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRXJSY1lsOVJmV2UtTHktbUNiZHpuSF80bHRYb3cwTTlnWVFoTUh3MXVpN2lIMFFEY3FxWWNEeXo4ZWl0NFY5eTNVVlhycmlrNnkzQkFIVV9LYkRyMHdaS2xKR0lBRHE2OWh3bXA5b192cGpadnZDNGlrYzNhajZMMWoyY3U3OE43VWpHTFMzNXExSW9aX1RyeWZlTEFYX29zOFpJV1VkTm9tWXBwb3p3UEJJclNvbWNmd3BxaHhKVWllZ1p0Q3JkWUh4MWpTUjA?oc=5",
+      "published": "Fri, 04 Dec 2026 20:32:47 GMT",
+      "feed": "AI_Infra"
+    },
+    {
+      "headline": "22 Meta Quest Games You Might Have Missed in 2026",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RLVY5LTVKMHdxWFRqMXQyam1mUkd0YW9yOGpxMU9NMUlRaW9TTUVyWXFOalJXTXNHS0VZTmNuVlBMNG96UF9wODl1dUJVMDQzM2pvVnJDdWN4LV81czRwVVRhdXhMejR4SHFlUXVlVk0zT2hXT3FyVkln?oc=5",
+      "published": "Fri, 04 Dec 2026 20:31:05 GMT",
       "feed": "Big_Tech"
     },
     {
-      "headline": "Google Is Using Your Search History to Train Its AI, but You Can Stop It",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUkF6WDFYOWVmTDVPSy1hMC1HUW9aSnRaNjJCeE9aRFZURUZ3Vl9VZ1dZbkxfQV9wekM2bm9uN2hzd296ZXl6dkVhZVphbEhkaDdTcjBtclVvMzdtd1hzQnR2dTU1cHBRN01TdFBBbEcxa2kwaV9wZzEtbmo1eDA5a2JUUWRTaHFD?oc=5",
-      "published": "Thu, 03 Dec 2026 14:09:18 GMT",
+      "headline": "Why Andy Jassy Is Building AWS Faster Than Its Sales Are Growing",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LVmtrX0RqSWw4aTd3UWFEam02aTRUSGJSbV9qZnlqcHU2M0ZjU2RxSmZaS2JNLVpqNnNhYjVBdzRlNjk0Qndmb3F2b2FDb3lsMjdmZkl2cllvVFVFcGJheEVuY1o4VGRjbVUtOTVUaDFxMHpDc0E?oc=5",
+      "published": "Fri, 04 Dec 2026 20:30:21 GMT",
       "feed": "Big_Tech"
     },
     {
-      "headline": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
-      "url": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
-      "published": "Thu, 03 Dec 2026 14:09:00 +0000",
-      "feed": "TechCrunch"
-    },
-    {
-      "headline": "Save up to $400 on Apple's M5 MacBook Air at Amazon",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOUR1YXZUOUN4eU9LVVhMd2ZMdVFQZlR2TkpsY2s1NF94VHdDcWZQMS1MbkZJUEg1QW16UEhYVEIzQzhZSW1pNnV2UFBBTFBjWFRsZHVCSVRTeDhaYnlwa0ZvZmVCMndCU2V6M000RGZZc2xfTkVXbXBrYnhpQjg5Mlh5RkdMUmIyckMzWDNVeU5ELUkyQmh0V3ZTU2Y?oc=5",
-      "published": "Thu, 03 Dec 2026 14:07:00 GMT",
+      "headline": "I Tested ChatGPT Dots and Meta Muse, and Here's What They're Bad At",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZOEJoTUkzT1JjQUJ0OWEtVGJudFZXb2JLeGNBTkx4SXhfSkJOX3pCekMtTXR5RU9raUt0N2xiYk8tMTRNYzFVNnhUUmJWbG80TkpIcF90eGhhS0xhU0Q0VHJtTjA5OGEyNlR4N3kxM1Bjd2ZYOU1n?oc=5",
+      "published": "Fri, 04 Dec 2026 20:30:00 GMT",
       "feed": "Big_Tech"
     },
     {
-      "headline": "2 Reasons Amazon Could Be a Much Bigger Company by 2030",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHBOMVgyRXJPcHlwSDJvMmhLRHNnenp2YmYyNzkyTFc2RXdndmJvWFJoQjFzOUU4TzBUTGV1cUNPQTNQd19Ccm1xcVlVNG40bUg2ODFtQlBPVE0tcHV6dUNiczVWZDM2SDNmdFlNNWxlX0JsOU9mNGtiMmdlLUotbV9fOHFLdFo0TVFONUJRV0d4UktFYkZSWHVERVA3TXlm?oc=5",
-      "published": "Thu, 03 Dec 2026 14:04:00 GMT",
-      "feed": "Big_Tech"
-    },
-    {
-      "headline": "Quantum stocks surge as encryption risk fears grip crypto market",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVWItMWhyZ2JuQW16c0RBZFhKaENiY2VtNXN6REdid1o3Vi1SdmJvazRfeDBid29SVUdDdnBMRTliM0hRaTN5TDFSSUM4S0xUSGFYb0tLRTFHSFI4R25hYlA3bG8zV29hcGQ5ak0wdHFpTUs4VVJ6TWlTLUgxNExTWjNrU0NRa1NxSTBmYTNvRkNPV205UDFLQ0NKQlBmOGZwNWxuR3ktUXZDVnJaejlrbXVrU0pEcHhSd2FGVWJoQWFFeDh4NGN3?oc=5",
-      "published": "Thu, 03 Dec 2026 14:03:15 GMT",
+      "headline": "View from the markets: Who is right about semiconductors – the markets or the analysts?",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEQ2LVZhbE11dDZOblk5Z0FuNTVsdDFKRllFWnNqdndWNFRicURJVHVFcjh2ZDRZVDJCR2RxZmxzRmFRUElwQXNmdHVhdFdHZWpSNHQ3VlJBZDlNVF9pS2ZFRXBkRDRaOVZ0NmVkcnVXYXRDdzViNlZkNnBtQ3lrTVJvRGo5S2dsZUQ0QnlPSjVYTGhYSDE2SjBVWTg4WWt5V01JNURoS0Y0NUc4UkZRNVFPNUR1cnRaNWRQb0VaVTJUWDJsaUdLZGc2YXZMZjQ?oc=5",
+      "published": "Fri, 04 Dec 2026 20:27:11 GMT",
       "feed": "Crypto_Markets"
     },
     {
-      "headline": "THE FINANCE 100 – India’s Leading Finance Minds in DeepTech, AI and Venture Capital",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWklqeTBaZFI5cWN6ODRJbkZoWjVPdThwdWFfUjBWS095QkNhb19ZR1NKUzlOaTB0LU5vYmt6ZXR4aXB2bFVVQXpQa2Z3Wk9zVFNJYksxTHBtM0l1aE5jZE4ybVdsd1Y5QzdyY01lLW9DaHNKb1MwcC15dWZDUmx3LTdqZ3JZWGZpSzF5amJ2UjluSU9BTU9iUl8tdDg1V0VWTWJXQ05aOHVVMXNBaVZUNmZERjVMMENBcThUUg?oc=5",
-      "published": "Thu, 03 Dec 2026 13:54:29 GMT",
-      "feed": "Indian_Startups"
+      "headline": "5 Top AI Semiconductor Stocks to Buy for 2027",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aRWp5X180T2FtSUJTUXhlZEx3TVdiUE5DVmUwN2FzblJzbDVwdWF2YUdoemsyb1AxSXNNMDBYWUZqWDVQQXJVRWJHQi0tcVhPZEpEbkpEOG84a0RZb2h3a3NWa2VVTHBWeUdxV1hvUnRHamtrSEZKVlh3?oc=5",
+      "published": "Fri, 04 Dec 2026 20:26:00 GMT",
+      "feed": "AI_Infra"
     },
     {
-      "headline": "BSE Revises SME Migration Criteria with Rs. 100 Crore Market Cap and Revenue Requirements",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazdVYVluVnM5cTVnZlY1RWVIX3pIVHo3d2xzUHNCOFliZEFiYzhCWEsteV9rWEdsT3RwOTVyanQwMkZYbFViSmdsN2JQYTh2TC03Ykc5bld5NVQ0eHdnUG9ON1RCRS1haEdUaGVUeG5pVUViLUZzRzVZbUY5RXhBYWFrQXE2NjFIOUc4UUJTTnJ0RGJ1bFd6Sld6cFYyU1BBNmI2aE5rX19PTUl0?oc=5",
-      "published": "Thu, 03 Dec 2026 13:48:14 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Elon Musk poured more than $500 million into midterms, records show",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGZ4Wk5aMUVxZlUtdklBQWpoWnUzWGtVdXZuRXJIZFdZYkZwN3FPbGRwV3BEYy1BS19sN2dTUC1RX2hHc3JWM2tNQW9BSThXbVh4Yi0tSVVUZ3JvQkNzXy1BRWpHUkJGQWl3dkwwQnBaT3BTaTNQN3VnTEdmUHltSXFHQUwxSGgxc1BlT3JwdGpmb2J3UDNDOUZFLUZKemhjVDRwLVVvak1XaUNLbTJkRmtvc0Q?oc=5",
+      "published": "Fri, 04 Dec 2026 20:25:00 GMT",
+      "feed": "Elon_Companies"
     },
     {
-      "headline": "India's Adani Group mulling airline despite earlier denials",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTFE3ZWpxVEYydXpLWk56TjlndXNlR1ZKa2FnMUQ2TFBxSzRoa3B2T2dLQm9lTkx5V0Nydnp1S1A0Q1hwTmhkbTdzQ201TjhHVEVTSmlDb0RoX0p6cDcwYnhvNmpuVFFXY2ZncjN2UU9VTFYzR2FENmUwODU1VkV6Si1VcFNsRVBMbDJkZWRsSTF4ekwyTnAtZkpkRllfZUk?oc=5",
-      "published": "Thu, 03 Dec 2026 12:26:29 GMT",
+      "headline": "Open-Weight Models From Amazon And Salesforce Challenge The Economics Of AI",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2o1UEd5Z2l0YzA4VW10YUlxTnVrTFpTbll0U05NSVYwNm5UUm1vNGgxLV90ZnFsdHhfUHBmSU5UMkZLUFlkRV9jbWJUTWsxREpVSW85X3VRWnllVXRfMnJkRTdEQWEwaXRGeWxDbDhIUkV6Sml2U280VXRzVkNaYlZ1VndNREQza1ZvS1FJdnlRSjNQMTRrbHJCd3BlOUc3UlNNYXEyeG54SnJjV1h4eTNPWk9Ga1BieDBoWEpyT01VQWFGZ0RZVQ?oc=5",
+      "published": "Fri, 04 Dec 2026 20:24:45 GMT",
+      "feed": "Big_Tech"
+    },
+    {
+      "headline": "Tesla shareholders back Musk’s pay again as CalPERS, CalSTRS, NY fund vote no",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEZ3N1F6empwNEhsaXZnQlJvS3dIRTlWS0owNWprVU5KTWpCaktJY3VreEVWV0FxMzVDWm1aYXBRWXM2MUo4UVFJZnMwY1lNREFJZWlyMndnVGFGZk1WQ2xvaTJ2R2laaUJNRElvWUxBUnpIV0puRERaQ0VmSTZMR0piRkx2V1NOZWdlaDczUG1QT19FQTJhMlRNMmxSWk9CMFFsanE0OHVlQnNvd0w4Xw?oc=5",
+      "published": "Fri, 04 Dec 2026 20:23:00 GMT",
+      "feed": "Elon_Companies"
+    },
+    {
+      "headline": "BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0pTWVdsMDItdDlmamJlMjVaWlVTSUdxTjBua2JmekZmRWQxNHVnVXRQRDZIQWo0dFFzLXRyQmstWnJDNU50dTB1dktaeFNUN05VekZZQklOLXBGMHlqWG5jcWJBTUIyeHJTbUY1c3pzdzZRb3JWaDVOMDJ2NzJmRExLUEh3OVVBemFjVWF6Z3RJRjlIWXV1SGx3QlRUaXQ3eE9DSDk0MGVSdnZzeldxaE4zWnpiLTkzWkE0eHhsbw?oc=5",
+      "published": "Fri, 04 Dec 2026 20:22:40 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "Mercedes-Benz Will Let People Wearing Meta AI Glasses Have Conversations No One Else Can Hear",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeklhaWVEdzhwMmNfWmhBMkNPUGRsV19mRHFLLWxnOTREdThHZUlQQ25nUHE2RkZXOGg4QUFNRmItSlozMWhfSWVKOXVySElnZERsTmZycnpMRk4xSFAteVZGRHVMcVA2bzI5bDlzOFZ1RXp0ckF2akNwSDE5QldwYWN1RFA5SkJ1clpWbG1iTU54UXNxbnc?oc=5",
+      "published": "Fri, 04 Dec 2026 20:20:42 GMT",
+      "feed": "Big_Tech"
+    },
+    {
+      "headline": "Better Markets Urges Court to Reject CFTC’s Baseless Approval of Kalshi’s Dangerous Bitcoin Perps",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObDVUOGgzWHhyRlFRZ01XdkJyQmtsUkVxemJrMlh6a0hPUm1DNHVOSHdfTTlTcFJvdmdvUnpRWmZXWEpIQ1p0VUhEOHpyMlNsdTNwd0NmMlhXQXlrUFJUXzRxRTVYREJJaHBxR1pDa0M4VFJOOE00MDJQVHdnaWJUMk1WSXl0cHBtZ0tTT19vNi1KcnZscDM3NkFwWGwxc1BqdEplSlAyd0daSWJfdGEwejBiRnBmQnM1ZXV4MXN4VEM1ZWhUZmtkZFE3QQ?oc=5",
+      "published": "Fri, 04 Dec 2026 20:20:08 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "Elon Musk confirms Tesla Cybertruck v2, but it isn’t what you think",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY2ZwbGhMWi1GT1BvRktyRTJZb1JVNWtDam4xbzlIU0wtYlh4WURld1RIS2NzaUNNTUt3bDR6NExYSlVRemtYZ3ozZllHOEZMcEpwTzdyOWhNYllOWlVNckVtdGEyeW9RZjUyazNxZUZhS0VjMHNFM01nazJXSk94ZEtuaWN4ZWNJMzlwQ3hn?oc=5",
+      "published": "Fri, 04 Dec 2026 20:10:25 GMT",
+      "feed": "Elon_Companies"
+    },
+    {
+      "headline": "Google slapped with lawsuit after girl, 9, exposed to AI sex chatbots",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZEJNQmV2SVFxOUpBcVRoZExFWmpzTkVwR0FOSUdmZzZYZ3ZEdGFYSHNkamdKUVdEVy1sdFhtUlJvbGk0S0ptd19hdXlvZy1oWDlmSUNGZGVRaTM4NEhDV0ZoSUNCbFpPa3dKZGc3Q1lEcEtmVGhvN2Q0RmtUQmdkUDhyQW5CRWZKaFl3RjV6c3lYNnk1TVN5c3RjQ3RCbXVzZ3ppNXo0czJVWVBL0gGyAUFVX3lxTFBadDZmOEF0eVAteEJCWm5HUktjSkk1VUpsQWNWTzJrLXNvalhUM2s2S1BDRndNYjFRLVBkUFRDbXhlU0hIWWc3dW02RDJrRUNyWUNPbnRNWE5VZThqNUNvZ1FXZXFPSjc5eGZpZ2d0LUFtY2ZnbGlMWXRnZFhHS3RoVGV2dkdZbTJJMkZlN1c5akFrS2w5NWxwVVRGU2xMRXZyelgydWY1Y3F1Q3JqcWNYM0E?oc=5",
+      "published": "Fri, 04 Dec 2026 20:09:38 GMT",
+      "feed": "Big_Tech"
+    },
+    {
+      "headline": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORUZkbXN3ZEFxbmVWU2pibnF5cmFOMzVJc2xQTVFBVW5jMWRvelZSRDFnZlU1NW5EUWFPMW5QRDNhbVVzcS1lVlpSdlMzd2lVcTNIbHFhWGZTMk1mX0JMcUJwd25URWhLWEJfc1B4Y1lXZUFYOW14dnJvaEhSMWo5ZjdnaWZHaUtMSDE0UnQ3ejBnZw?oc=5",
+      "published": "Fri, 04 Dec 2026 20:06:06 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "Elon Musk Teases a Cybertruck V2 Built by Optimus and SI - BASENOR",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVzFOa3R1XzNrMjhpc3JjYmpkU3h4RkZZd21NYWlwNHRlLVZmVDBSZmI4bGlPTUxNdlNwVFVJZUwzWm1LbUIyQ0pIVW5vbm05WVhxZ0tOSkpZeUNYdzVxc3hZd0NNYUpqT0dRdXFMUFc0RmVFdVhSYmRheDVaS1p6RVhTVVhHY0ZHS0d4YmYtdnRmMFJGeHc?oc=5",
+      "published": "Fri, 04 Dec 2026 20:04:40 GMT",
+      "feed": "Elon_Companies"
+    },
+    {
+      "headline": "Mark Cuban speaks out amid crypto, Bitcoin price crash: 'I was wrong'",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGp5d0o3QUczQmVrUUE1bUVSYkFOa0JLZWRPeFZyRmxrTTd5WW41THdQeGtlcElLWGZscS1KdFROUEh2Q0M1ejYwY21zLUNJcVdGTkJUZXRndVRMdVZHaHV4NEJPbTBaU0xJZEVOZWVmNldkUEl3VUNTMDU3TzlWQVIzZ25lT2k3X3d4RVN4d3djcklSUW4yZUVaTDZSbUNXY0VqREh6TTc5R3lGQjA0VHdLbE9zaGZzUHhNRnln?oc=5",
+      "published": "Fri, 04 Dec 2026 20:03:24 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "Watch Power On: Meta’s Design Chief on the New Muse Charm",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTGE5cFVqVEFJUHI0alZ0U3ZFZUJOOE4yMVNXMnZMNVE5amptU0VCSlRrMWkxOVkyUWs4TURCNXhOSjVJYWxvb0N0YWg2YVl5Z3IzMHh5b1VZNFVrZllNWUFSYVR1R1VJU2hHaUxVaHFQS3FaSVRWS3NhM2F1WW5TbzlhZ1BGUzFxNVJiSlUweHlMQjZTUnNjenU5c2FvSV9E?oc=5",
+      "published": "Fri, 04 Dec 2026 20:00:31 GMT",
+      "feed": "Big_Tech"
+    },
+    {
+      "headline": "Google rolling out Android 18 Beta 1 for Pixel",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSNng1OGd0NW41aDZuYTdnQm5mMGY2SGFkOFZjUzd5VU1ickowWFhUUnppVldrZEdERWdnZ0VIUzV3emRMTXM4b2o3STlLbDNFMXRpUTY2MXNuWU9wa1JYQVZiN1M2MUJ4U3c?oc=5",
+      "published": "Fri, 04 Dec 2026 20:00:00 GMT",
+      "feed": "Big_Tech"
+    },
+    {
+      "headline": "Bitcoin’s Rout Rattles Crypto’s Pioneers and Wall Street Buyers",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1ctbThBWnNDRlFDSU1ua1dTSGNwRUZOU2ZYczlQTmJQQkZlN0lwSGE2bnlYaHJCUjI1REFsNmJPb3Zjb2YyZjJEOERDUGZSVUs5cTFObHFiRFFCTVpzY2RnMTFQcW14NTVQc3V1eTFCakd2YW5jVWszQW5FekhaMUFndEgwU3pCY1NsLUduUndoZ1JWSDN1SGRTcS1XaUdnRmRiamd0dGpoQjNDMmYzelFnaTI?oc=5",
+      "published": "Fri, 04 Dec 2026 19:59:02 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "Georgia’s economy poised for steady but below-trend growth in 2027",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV2h4TXB6RjVaNElDSV85a2ZSV00tOVdTVFMzaEptcks0T2pWZEs3V0UzZDVHel9RdFBsMWp4cmZNTU1URUtRa0xmbFZSNzVCRW1nQWVjOUlyQUd1WmQ0WWNialdYUWZFWmMxem5UR182azB2dEJ4Wk5hQTdPUWM4SEFwZFI3QU90LWJRTzhZVGk?oc=5",
+      "published": "Fri, 04 Dec 2026 19:57:45 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
+      "published": "Fri, 04 Dec 2026 19:54:32 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "Tesla’s cap on Elon Musk’s loans comes with loophole",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pbXFOQmN6ZjYxN1pxYVJKdWRYUUkwNTJfMzZ1dGFyVGVvdGNCMmg4S3BhZ2o5blNNTEhsamlkMnNOeGpXQWY2dDYxRkNzU19QZV96ZEJvdVpNNFFORG82WVJOelJmcjlfdHJQc1BJT0NOUjdEaHRrWjFR?oc=5",
+      "published": "Fri, 04 Dec 2026 19:53:51 GMT",
+      "feed": "Elon_Companies"
+    },
+    {
+      "headline": "$1,000 Invested in Amazon at Its IPO Is Worth This Much Today",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2NTcGFzZGE5ZHAtMlpGVDcteDg5M2NCUTVfYVVhbDBya0lyWFZpY1hfVV9qXzQ4SDZ2QU4ydzYyQmxEOGNtdGhFZjdMNm14UWhmMWwtdjB3U0FGOGx3aGRzNTFFeFFDR1EwSW1vQnJQaUp0RTRNMXFfeHk2cHdCeEFQcw?oc=5",
+      "published": "Fri, 04 Dec 2026 19:50:00 GMT",
+      "feed": "Big_Tech"
+    },
+    {
+      "headline": "Do Dogecoin and Shiba Inu Have a Future? Elon Musk’s Grok Answers Mike McGlone",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMmtGaTZsSzU2NkJZZ1hqcW8welFOelk1bUw2X0s2MnpUaHJhR0xQUWt0d00tMXdlYmJINzRxVmROVmNfeTJWbDVvamRxbVkyeDRIWFhBM1hjQ1plY0dxdHJwZm8wZDgtQlN6b3ZnZHkzQ21WYUp3MmlFb2lRbHdPaERpZmlkNVJyc2pQUGM3WXFsakV1RWNLZDBrOUdVWHVzR1o5UERCLWdzbnVzYkFlb0l5bkxDUVdfWDE2VHEtUFZ4U3dDVE1wcERRNTRZOWta?oc=5",
+      "published": "Fri, 04 Dec 2026 19:49:00 GMT",
+      "feed": "Elon_Companies"
+    },
+    {
+      "headline": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTG9TVTZCeXpiMG1Scm5xMUdzOWZmRndHWXVDRmc5cVpaTGJnUFc5QXlJbWszemxhaTYxVUlCTWdGVjJNbmx3NHVVZE5ZemF4SGhnV0RyMDdBWGgzVDc2bkdGcUQweUFkX1d6MnNOWkZfNlRuWlhUZHVfV2tndkg3V0xOcGJqVVQ4LXV6Q1plSU5Fa1FCZEE?oc=5",
+      "published": "Fri, 04 Dec 2026 19:49:00 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "Tesla to Build Cybertruck V2 ‘One Day’ Using AI and Optimus, Musk Says",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZW12Q3BPYktQSVVGVmJLZDBiSG40ak1XTkNyT2ItemRRN3ZzV0RKYTNtb1dtSkI2NE5BZ2NRLVpFak1HT0g2S2drREVBQnZBRVA3T2RIRkcySi1YVm0zWnRFaVhDQmhadmg1TWlPTHR0ZUxIMnQyQ3h1c1F2NVoyMjhWSDMwVk5OT092V1lLMHhtcUhiSGZ5Y2dnUW9aVS1FbVJkTDRR?oc=5",
+      "published": "Fri, 04 Dec 2026 19:48:00 GMT",
+      "feed": "Elon_Companies"
+    },
+    {
+      "headline": "Amazon and QTS are first developers to agree to Gov. Josh Shapiro’s rules for building data centers in Pennsylvania",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQXJVdVNPWnR3d0R3TE1XZVZrcjlBOVBpbzBKbWxZNmNCeG5tVWRhdjlCVmNrVWl5QmFZRUpjd2haWjJWcGJxd1MyTlpQSHRlenZGMFlZU0x5RUVOV2tWMzhYTXNPTnZKQUxZMFdBV2E0dTdSWFBZd0MyRmJRbzZQdkE3cmJCamhjNG9NUTdXMU5rYm9lTkNiVUI4dVExUkk?oc=5",
+      "published": "Fri, 04 Dec 2026 19:47:31 GMT",
+      "feed": "Big_Tech"
+    },
+    {
+      "headline": "‘If You Gave Me All the Crypto in the World for Free, I Wouldn’t Take It’: Ramsey Replays Buffett’s Line as Bitcoin Crashes 12%",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUzlIZnhqQXF2azAyYVk0U2RJMFNjOXJxd1hRVW4wNVdsTl9XeGRiRE1WUmlZWURkR3FPSUQzV1UwWGw1Y3M4aUVBY2pWOUZNS0lBTmJUTTcwNHpVdkE0Z2dFNHRHeXY2c3FVdkdMcXBiVWdxcU9LSEZremtHZktweFVvbDhNM2NYZlEwamgtOG9jcENMaWJlSUZR?oc=5",
+      "published": "Fri, 04 Dec 2026 19:46:15 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
+      "published": "Fri, 04 Dec 2026 19:45:00 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "Why Billionaire Team Owner Josh Harris Is Still Bullish On The Business Of Sports",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN3lLX053TnRMSU42NlFjV3BtalFKNVdwOFluZVdsUVpMSjZON2lWTld4SlkxX1ZCRUZCbUN6TlBjY1RXMVVqSldDeHdnNW1UYzR1dkRrRDVkeU9HMHhmTndtRmpVb29sR0VYV1I2MGRvcEs0MFZGYUZ1NEhmY1p1R3I5WDB0QXFlRnkwV0VMdExuMW5fSWhzbzNJVjFWZGZ3UmJWV3V6dWZrZ1pMQkRvVEZ6UUY4dS0xUmhGNzRsVk03YVhYYzlaSEp1Ymd0THdzaGxB?oc=5",
+      "published": "Fri, 04 Dec 2026 19:42:44 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "Reps. Salazar and Kamlager-Dove introduce Bipartisan Bill to Combat Crime, Counter Deforestation, and Strengthen Regional Stability in the Brazilian Amazon",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLTJTNDZlX01VU3R6U25ieFpVWnRHS1R0UnpmNEhGS0ZqR1ZDOWRYRE9mU0NNVVFZTlRvVmtJY1NmWVU1YTlwajRvYnpmSlZTcS13VTB6X3cwQlMyc0h1UXpwNWx5SE5mMmlqSVVCZXJMdjc4eGRLRHF1S0FmLUJvVGR6Z1ZnSjM0SXNhMXBuS0RqV1VHR3hKblJJTHRMRUgycVdwSEVwUDItMUk5VUp4VlUwRXluTGszT0lpbXdZX3dkZw?oc=5",
+      "published": "Fri, 04 Dec 2026 19:41:35 GMT",
+      "feed": "Big_Tech"
+    },
+    {
+      "headline": "Bitcoin Falls Below $50,000 and Is Near a ‘Death Cross’ Amid AI Security Fears",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBob29INzNFWnZQUml6X0YwUnNxNmtsMUdVOHdmLVYwR1ZHODN4aXByZV9ZOFpGcTBSWWhTQlNuZHNuSnhILU02MUhNTVZpRTJLemJnYmNYOEU5ZFFUV1VLUHBWdGRLQmxQS2k4Xy03aW0xaF9rN3d4bDBn?oc=5",
+      "published": "Fri, 04 Dec 2026 19:41:00 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "Mother sues Google, AI chatbot developer over alleged exploitation of daughter",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOHlCeUR0OTl5UjFVRmJJMzZ3TXBUTWNqZEdaRTVpRWRKdzlNYTcyRXZqWkFMOFZQUW5Lc3RTcUZmcUZMR0ZtNE55dXQ5ZGc3emxGNC05Ry1udnAzMm02dGN6dFhibVMycnRWMGFWX1d2cFdGT1djOF82YXFXUVdBaGgxdzdtdVJtaTFBN1ln0gGWAUFVX3lxTE5PX1kyeXVLMHRwVFhPMk5Oal82d05kYXJMTnNIdWgxYU00bkVYQWNBTXNyYXhrUGE3ODJCVWNCTDRPejY1ZnlxckotbklTS1lrT0RtelRHa0JiazRyRXEtQXZmSV82QWd0Q1F1WTgtTmlmNG84SmxrVkpaM2NGa2kta0xaTnJNR1lSSURwREF3OWpxd053Zw?oc=5",
+      "published": "Fri, 04 Dec 2026 19:38:49 GMT",
+      "feed": "Big_Tech"
+    },
+    {
+      "headline": "US suffers surprise job losses in November, but labor market not unraveling",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
+      "published": "Fri, 04 Dec 2026 19:37:03 GMT",
+      "feed": "Crypto_Markets"
+    },
+    {
+      "headline": "watchOS 27.2 adds new Apple Watch trick that’s very convenient",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNi1DTHg2cmJBV24xMUlEWFU0Q3ZyTGx3R2d0M2l0RFdzNnVUZ1BueXlrOUFqb3p0Y0tWTTFRazcyYk5hVnplRkgyM0V0UmdKT0w0c3lKaGQtX2FIVjNxT2xGeDBYOTVLMHBKczZNek1iRGRhYnJFZmxnT1psS3ZZR2dMZmZaMkd6ak1kdHR0LWlFaHpXRHpYMg?oc=5",
+      "published": "Fri, 04 Dec 2026 19:36:00 GMT",
+      "feed": "Big_Tech"
+    },
+    {
+      "headline": "Microsoft and Adani Group partner on data center in Dholera, India",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcHF4NjB5UzdYZkdYd1lXOHNrUXA1c2pwWDZiV1FmZTFYZUxkbG1La1Jsdm84dDg5NHZVU0RfNjRLMjRNSHhMcGpoYmZwVDdIRjFNLUZPSTl1Z3E5TWxpZHFuVldGT3FuSTZCTkU4MEZqdzRKTjF2QnlMb25FRk5RSE5wRDIyRk5hOFl6VVhIZHpXbjNCTEtuSUp6WDd2bVlJckVXMnpyTWpua2dyelE?oc=5",
+      "published": "Fri, 04 Dec 2026 19:30:15 GMT",
       "feed": "Indian_Corporate"
     },
     {
-      "headline": "Upcoming IPOs: Gemini Edibles, Madhur Iron and Steel get SEBI approval to launch public offers",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN2pnUV9yUnhxZTJEbUJDVmlsVjZRTlZkRURqX0pZRFZoR1V2QTZhb1dPZW13NHRtSjJQQzFNV1EyWkNwOFRRUzFyejlySF9xck5IWlowYnI1emx5dE55M1dkTmRKc3dScV9TU085VjJaOTVxQlZiMlVHZ19tam5waGRpRjdqa0FIRHhhNnZlNW92U3YtejNNU0dSUjY4TzEydnBOZ2VEcG5EWUFLTnJZbkQtX3NQM1pPZFZJUlRabUxiVUFaQUc3N1pSNlI1VWRFYnJ2andyaGNzTVJyYzQzUEJB?oc=5",
-      "published": "Thu, 03 Dec 2026 11:41:05 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Ex-Sony, Amazon Exec Glenn Gainor's Producers365 Teams With Dogstar",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmtGeUh0R2lzS3lJdk8wMjFSWTRsN2R1Si10QUxIMGZCRDRxcVhDVUZqQ2tyQ20xY0FWYS03bzVmU3NGQ0Z2U1pSU0Fud0NNcHphRFVyeWVQRzN2aEVmNS1aQVNtNmtkZ21FMnZYbVZOcmtTOFJ6a2cxZmFSWjNOZG5hdDBJVjc1TnZQZXRCU3BMc09WM25DUkxYVS0xT3VZNFE?oc=5",
+      "published": "Fri, 04 Dec 2026 19:30:00 GMT",
+      "feed": "Big_Tech"
     },
     {
-      "headline": "Yogiraj Powertech IPO GMP, Date, Price Band & Review",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5bkJ3d1BoMFNodDBPUEk4dkcyaW1jeGFmdUszUWZPNktHb20ycHpLWnAwNzQ3ZGNuR3BBRHlBU3RkbEhDTThwcl9VTUhrelVkZkx5X01aRV9Gbng1RkVVM2sxMjRiZXdNSS1ZY3FReXhDZmxpZlFKMzl2a29UQQ?oc=5",
-      "published": "Thu, 03 Dec 2026 11:39:14 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Broadband and AI Videos Coming Online, Read Articles About Reps. Landsman, Jayapal, Carter, Plus Panels at Even",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZE42c0J2aTV3WEFmRFZXN2hxY28zNkkxZEJNTTJBWUhuSlZ2bVltRURDMHRWb3VFUDk5Vmg0Z2dEQnJwVjJZaHZhNFJ6WXdqVDJwU1FCclZYRG1GR0o0TGd0MTFJX0xRYThLNldCUjFnU0s3NUNpNndabFREeEljNHhGOWpCNVpPb0VqcnRlRFNtem9vNEJ3RUdjN1RzdV9EcUkxeWZ6QlBlQlJ1bm9nNldaN1VCblRUX1lSTkNTSmw5TWZ5ajFFcmVLZWdXOHA1UWRGag?oc=5",
+      "published": "Fri, 04 Dec 2026 19:29:36 GMT",
+      "feed": "AI_Infra"
     },
     {
-      "headline": "Cloud Interiors IPO GMP Today, Expected Listing Gain & Price Band",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oTl9lY1RaeG1TRjZmcXltOEFfREwwcUh1SF9mVkVJazdGLUpuczJSY1dObE91RHlTOS02XzlnQlIwUGlpeDRSM2tmT05CU3F5bzRLMlhYd0NPeUZHbGVXaGpUM040QjVuLW44TGVwOA?oc=5",
-      "published": "Thu, 03 Dec 2026 11:39:13 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Jensen Huang’s Defenders Criticize the Lawmakers Who Grilled Him",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRnpzRE5HanpjX3VDWU9DTERJUHVFQlJpYXctMVhGeEF3MzZuMFpvdEFVNzFPODNNd0FDSDE2bkZNaGdjaG5pczNPVUN6VjZYc1FlSGJwbEFBR2RXQnJQWmZybnIzOUNvMzVfbGkxRHdpZWNuNmhlTnQxLUJwNU1WRTdkWnBhazdSbElZ?oc=5",
+      "published": "Fri, 04 Dec 2026 19:29:02 GMT",
+      "feed": "Elon_Companies"
     },
     {
-      "headline": "Tmc Transformers IPO GMP Today, Expected Listing Gain & Price Band",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00TzVKWFBNRFFic3lubndYdlFmRXBBOE5idzRJbmdzT2pBZ0k3Sm40RnFONGcwbVZjWnVMRGkwa05JVUoxRnBzMk94Y1hBZ20tNUNzYWhDeUREVDRUYTVPYWVEdjBIVGRPMkVuaG5raDY?oc=5",
-      "published": "Thu, 03 Dec 2026 11:39:13 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmhRcUxZc1phY3BWS2dOdVhQU0htSDFWUUVXTkgzWmQ1cjVtWTdhdWVjRm9ITWdNQXF1UlVYd01lazR2M051VkJPdUpqTXdvQ2NyUl9XWkFwRkpwd21iX2Q3TTRrRURIUVJHSUxNdFlrd3paUWpBV1lyT21MOGYwcDJhbHNYRU5DVWtCVU1Mc0M2VUhl?oc=5",
+      "published": "Fri, 04 Dec 2026 19:25:19 GMT",
+      "feed": "Big_Tech"
     },
     {
-      "headline": "Gujarat Victory Forgings IPO GMP Today, Expected Listing Gain & Price Band",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53R0pwMGxuLTlLSUlIbzRjX2lBOThJNWhnTlRSaG93aXNKVUgwMm5sNkRySVdzRzZLT3M5eld1RXVwLUtrTlVoQlFqd1lmSnlCV3I2NXE3YWt0Z3pabTBHazlyZS1TTTM2eDFnUWJvR0JrX1I0WVA4X2xRSQ?oc=5",
-      "published": "Thu, 03 Dec 2026 11:39:12 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Why Is Legence (NASDAQ:LGN) Down 8% as AI Infrastructure Stocks Slide Despite a Record USD 5.90 Billion Backlog?",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS1J0eDczSDlUZ1V1QmZrZThuNFo5UFQ1cUZiVW01dC16T2F0ZVRsZE1qeS1lcHBvZHBxRHpTWEh3VzNPelIzbFFyajAzdjlFajgwTF9ISkxUU1B3d2UyTjdQWlIwVDNmbS1GV28ybmxDSlZDa0V0VHpfakhab2VBaXlud3BaSGZLeFRpVHFvd3dGS1FIRUM1YkVOMDFtcVM0SXZqWHNKYjVLUURiMHozVlFZMDJOdkRVV2doT3pXR3lVbThSOTRmTkg3N3RCY05IcWI3bmNCRWRZdw?oc=5",
+      "published": "Fri, 04 Dec 2026 19:23:00 GMT",
+      "feed": "AI_Infra"
     },
     {
-      "headline": "NSE SME stock with 1:10 stock split history jumps despite weak bias on Dalal Street, gets BSE nod for mainboard listing",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMzlqa2V5dGRzY3RKZml1dUVtOVlfM0paTjNWVzhWT3NDeF9QTkU5bm5uaDBDYVZHVGYwcWhaZzFJcExrenpXc1dzUEl4VjlSR3pJb3B3WnVzbGNMR24xM0dDVzVsazd0QlU1MDQyZ1JFaTY5SEd0VGQzNmFVMlhLMnFOamNqTmpXb2VFN1BOTWxWaDFDQlBNYmV5Tk9mWGxuNHN1OFpSQUxROVM2NS1OTF9JWU0xU2E5alRrWF9ld1VEbW1NUEJsczRfVEJMQnJwQkdNN1c4WUE3RmlRZXJtR254OTVvN0hGLUc3WW9zemk4dW16T0ozX1IzZmRWM3pfODZhLVRIVnZ2a1FDMU5veVFNZ0N5NU3SAZwCQVVfeXFMUEZ6dEpHWUhnUGVrZEw3aDZWcEM1N2I3czNmRmNNejBCQ2hvbHdEaHE5UEFoZk9nVFBNeVJaZFl2NTdsRWstOFVmYkJsVzJPaGFab1Rkd3ZSbGY1eEFpUm51WWl4bldrdFdkcGVMVFZGbVVwMkVjUDdsLW9MNXlBMVBRNlE0M2hzUUZzYmgxdGdIcEdfT05YS2tXZGIzaU9VdzRsaDdXNDhNQW5MR3JiQjNvNXZoanRwNWxPdE5JbkYwX1Fuakp1cEhfQTQ3RVVIXzNUZTFMUExSdTk2Vnd3QXFmaGNDTXpzMkgzQUZHWVpTZTlJczZMNTN2R1ozWDllUVhCRXRLY3ROMkdQVVV0bUk0ZWsyc2NTcTlBdFQ?oc=5",
-      "published": "Thu, 03 Dec 2026 11:38:15 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Why Is Arteris (NASDAQ:AIP) Down 8% as AI Infrastructure Stocks Slide Despite 48% Q3 Revenue Growth?",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVG9TN2lXQmxFTmVfQ0hpWENXVUJUb05peldja2R5ZFhITTdrMVVFWnFUeFpNV0NVcEJuS1BxcV9JY1RfaFJFX2xRdzNicEI5eERYNl9aSUJQa2xqV29wVmpqQTF2Unc5UWtnNWRsYWI4SFdRM0pTSEN4V1VDdEtZUWxDd1N6dlpiM0Nrc3Q3UkZ1Zjlsakp4NHRtV0pXZHlxaWp6d1BwaDF4LXFVeUJCNEp0ZkVSMWlEZDVHWnBxZGZMZld6QmhWWg?oc=5",
+      "published": "Fri, 04 Dec 2026 19:23:00 GMT",
+      "feed": "AI_Infra"
     },
     {
-      "headline": "Razorpay disclosed two cybersecurity incidents involving about ₹76.9 crore in diverted funds and financial losses across its Malaysian and Indian operations in October-November 2026, ahead of its planned IPO. The fintech’s UDRHP said unauthorized acces",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhSnFwQjVUQzN2Sm1WTDNwTUdpOGN5bDJhcm53Mk5jdC1zN2Q0NUtEUEMybkV6aDdZOThtSVpHZzk1Z0V4dk5sbmxGZXNsRFNVbEE?oc=5",
-      "published": "Thu, 03 Dec 2026 11:20:45 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Amazon Will Pay Your Driver $5 When You Say Thanks. The Real Payoff Isn’t the Money",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUF9GNzlaMUExYVZXemYzRW1GS095cEduN1ZHdlVRTnFNeE03cW9TTEZrTTJQc2x0ZDBNTTFEaE5BUTNwUmYxNFdodFVSNU9nX0JhLU1hbF9vWHE4LWd6UW0ya0hTSk9namstOE5FRnhTUDFzMmN3SXpUVFRaQlctTWRvOHBVVnJBUGZVZWVnczllQndaTUFnRTFHLUtkb0oyYlREd080ZXVTVnk0?oc=5",
+      "published": "Fri, 04 Dec 2026 19:21:45 GMT",
+      "feed": "Big_Tech"
     },
     {
-      "headline": "DCB Bank, South Indian Bank, peers shares see sharp fall; Wipe out ₹7,200 crore investor wealth",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaVBBS2ZSSW83RFFtZDlnNEJubU4wQjJFOVFkWjJrWnRlVFYwSDVOaWVPSnlUMEs1WWpvd3poUmVodVdkdU42OGFaU3dwQUVvUFpDbl9ZYWM2WGp2Z2xoQ19wUGJjcE5KZGJmUEY3Vl9ZWjRranBZaEZULW9NU3NTb1NaYUdWOVo0ZmljbzBBbHVCSnNOUHJONHJXLUhuOElON292dGhXaVRNeEt6d3R6ZE9uR09YU08yVmZxRVdXNmJnQzc1?oc=5",
-      "published": "Thu, 03 Dec 2026 10:34:33 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Only 6% of India’s new tech startups are profitable despite $88 bn funding: Report",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSVdLSUFEZjgxTHQ1c0hlR1JfOFhLcklsVlQ0UE01VjJQOTBQUjhtSDFGQjBzODViQUJrUjVOQ2kyVFB3UHdnVXJtcF9UdzJJSVc1bXJQSHFyMDA5ZWZiTkdrUG4wMjZ2cVlXeTFiWXpCcjJxdm9CWXR3SEtPN1IzWmNEMW1EM2NwbGswaFRSZFc0UFZoUWlyd0VoeExId3FxXzhvRFkwdlNGYW1WZkJJNXp5Rm96UGwzcm45S0UxdGhqeHJVQlphOHFjMTh1bnRsU2FUMjlJYW45ZF93WHBjTFJDVzNFUXVKT2tVeTRFd3ZoQlBqREo40gH8AUFVX3lxTE5qWC00WHhoVW51RDQtMTBpckFKaGoyZzJ6emZENHoxXy1OVENUamdXQkNuWGZvOHZaVVFWQWUzNVVqTklENkpTeWtydFJGZko1MjdFNUxXWXVLUG9iNS1NSHZZLXI1TEZXNGN4NEhER1YzVmZFblJuVXB3Vm5zSlV4MFpGLVdyV3NaQU1kTXYtM3c1Um4za2RhZDdieDY3Wnl2VHc1ZTh6VHV3LTVqaGNZSHFGN2NfVnRtM2NlcTgwd0hzRDktUm02Mk1CbVlvS3RrWU1BYjNUd1d5cXQxRmpDV1hLU2k2TE5HY1NnQnVBQWZhbnVZYWNxMldGUg?oc=5",
+      "published": "Fri, 04 Dec 2026 15:35:00 GMT",
+      "feed": "Indian_Startups"
     },
     {
-      "headline": "BSE grants listing approval for PM Telelinnks 1.5 crore shares",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYjl6RmpIOG0xcmhjOEVWNHZqQ1JZdEZ3MTVvLTFOQm1OMFY0LUdOV2c1T2lWMVhGS1lfVnlvcTJJZDl0STdBVzB6Q3RlaWkwblBwaGtTdWFMb3VKa2NLVlhiVlFCcTVla1BOOGQ4dzI3X254cVJTanZ0SjB6Q1dYVVFKbE1Sb0JiRkd5dS1iZlpOSlROWE92Q0NYY1FmaGhGb2lBcjBTZ3VGTzBTX0tma0U5Ri1Tdw?oc=5",
-      "published": "Thu, 03 Dec 2026 10:12:29 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "India Accelerator partners with Orion Startups to bridge gap between Indian and Latin American Startup ecosystems",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR1dVUEdCWUdnWWZRQWxnWU1PT0lRTERoNzJrWWd0aDQ0VzNXMmdHOWp4bEd5NW1DZ1pvVWRaczV1VWxzYUxnUkFlRWNaUGhwTlNZVDlENGQzM1l5cl9OMDhDOENpUGpZVHBtdUhLSjE0TFk2RHNJLUwtMmdhOU9paXBJSnZveVdTWXJjOVlzWXFCQkFNYW5TNVFWdXI0SzAtX3d1clRpenlHUEF0MDJRZjhwR3dqM3BzYWY3STVzM1h3dEE3V2I4WHlBcjZ2TkRrcnc1TEZROEFnd0hkSUE?oc=5",
+      "published": "Fri, 04 Dec 2026 14:21:31 GMT",
+      "feed": "Indian_Startups"
+    },
+    {
+      "headline": "Adani Group Names Drashti Thaker As Corporate Brand Custodian",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd2J3aVN3X1FBc012UFhrUW1OQVNodEhBNVFyVzdQZzVqVHgybVBSS0w4OGIxYkVGck9MUl9SQkRMUjdsUHFBUkswWmxla2xvQ2lQeTc0WF9ac1lnblJmdWZBRGNrSWFfN1Bld09FQzBOLUJqYW52VDF5NVAyM0RJNlU2WXZfUzJEOFdpUHZHT1d1Smd6bUZpMEpDTFVQNGNLWWIzQTROTmFyNUxHT3ZoblA4QjloNDI2dHc?oc=5",
+      "published": "Fri, 04 Dec 2026 14:04:36 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Cabinet Approves ₹10,000 Crore Startup India Fund of Funds 2.0 to Strengthen Venture Capital Ecosystem",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbXlWRTZwaHV5X1NId29mcVV2enRBWmFGbWIzajRxNWpTOExUYV9YZEdzRHc3T0lEWDZ5MDZQT1FGQmZMeDFWLVRZZXBEeGtuenlqTHZMYXUwZzk4cE9wUE5tbjdfUG1HQmFPQlNaR3Z5cHZ4c3JLOUh2THNxMExNd3RSSURJRk1SNjVYTzRiV0FFczhwcEIzUnVueWJzZnhaSjB6am1JUEIxcFVyN0x6a3JRWk9FcDRsM3pRTFdqVkxOQjljNnRZS2FmaE45T043emFOUUNvb09YSTI5c0lOdkk5Vmw?oc=5",
+      "published": "Fri, 04 Dec 2026 13:31:29 GMT",
+      "feed": "Indian_Startups"
+    },
+    {
+      "headline": "Indian Startups Must Capitalise on India’s Advantage in Physical AI and Develop Indigenous Robotics Technologies, Says S. Krishnan at TiEcon Delhi-NCR 2026",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNUXRiaTZUUWdLVXVzMW1TLU4xZ1VGbTl5bWtGZEtjdlk1YnpOTEI0WlZsbTE4czcwOExtNGZQSXVVa1VJQzgwZDJuM2JQZmhQM25ONFJFWkw0Q21NWmJhNEFDNUhkTjBIU216MF9SS3VhTm5mWlh4N1o3enFZem1EdFVKM1NTdHk3VmZfMHBjREdnS1JJY3d5U01NR09KZGkycmJ0aHZ1anBsazVFdlJLUGJWcXY2cTBrZ1ExSVR0VnZNWDZZbVJSdERIMFl5OXlCMkNQZVlCRnI1S0tWQ05zOE5Tc05tWW1QMjMzZllQei1GMnV1Q1hYOU42b0s4TEhoMzZETXo3d2MwY0N2ZEV2ZTBLLThjeWRDdlh0bEhR?oc=5",
+      "published": "Fri, 04 Dec 2026 13:22:51 GMT",
+      "feed": "Indian_Startups"
+    },
+    {
+      "headline": "RBI removes 15% investment cap, maturity restrictions on FPI investments in corporate bonds",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVFliQU5IZjE0UmZPV3N1VUtxcXM2OFhjc25lcDRKZEdSR2VrUXNNNUU4UGlUMGJvMjdNNG5mazVfa1duMGdTak85RXM1dC1QY0xvRGVWNFZ1ZmJEMDdWZmkybDl6UHB0T1dqc25rSkZRX2Y0a2FTbVVDRXUwTlppTFZPRk9abUF6N3p5eTQ3cXJ6TVZITDlPRFNybGZIMHphQnlnMDJMSEpBWnhDZjIxbDlVMkoxVFA3Q0x1MUNuUE51RWVKemxUZ0s2d2hkcmpzc2dwVUVTTFJzdF9mRWZiU09JM1TSAeoBQVVfeXFMUFpuOWUwaFl3THB3SVNWWURkVmdhVF9ZRk8wd2hBUUJwb1JSdWkzbF9xb1czS3RmLVFtLWZHd09fSmxfbC1wb2xGWnVTT1hiU1dyQTRpcGZLTUd0RWZDaWJPV0o4UHhzMndKZFJ5d2xrc29fdng1V0lDbTA5eGZ2eHg1UW01R05hVjlkbk1ZZnZWVEZCSE85c3hlMlhBbDhTTkNWYndMMHFJUDFYTmE5WEU1eDF0UjFDSWVBaUhvalRBbWhTVXNldkFGMzBqNDFiV2V2MmlMY2tXdUdUczdXU1FGSWlYdnd4SkhR?oc=5",
+      "published": "Fri, 04 Dec 2026 13:00:24 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Supreme Court Clears Adani Group’s Dharavi Redevelopment Project, Rejects SecLink’s Challenge",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnBqS0RSNjg1SGdNSTZrdU5kc2ZFNG1IY0gxWWZqZk9WTDI0djM5a2NyRE96NWxvSEFzZjZEMFVRaWxEMXZDblVoV1BBa3pfZVFNeXR1eTdsd1pvS0xjZTVXY3Jibkxwa0lKUDNsSnFLZW5QM3V2d3ZCQm9DZW5LYlJ0V1VvTHdyRXd0WlFSMEVjZw?oc=5",
+      "published": "Fri, 04 Dec 2026 12:54:53 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "How RBI’s single route could boost foreign investment in corporate bonds",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNDB1eklwSHBRaFZvUE1sRElRZkt2VUxGb3o0SWZmeHdGVVpiczlMU2JVSklUNXR6X2NycUo0S1RhYWpCZEZWb3kyWUhNNE9NZmhZTVBBTHdFaVl3VkNvcVkza3cwckMtSm5aSWZxcTVRZ3lORWp5TEhFYU82VHlrdzNTUW1vSUlaUWpXUEZ6UFBqNWdJRktwaFV5aXJ0ME9JZVlKUHhrUmlwWUtvT3laQzdVUFZYVGZZb0JkSi16SnVzZ2E1MkR4dFR2Y9IB0gFBVV95cUxNdEhrNTNVTG1lT1c3LUFBOU82Yk03Y2xSdkhSZ081TTY5TUZtaHBrZklXczJ6VkY2MVhqREJTejBQRmVra1NybFJwNVY4Sl9wcVpXSHBNUVZVcWlKdXlqWHVrMmpDNEN2QnBlY0V6TG8ydFh2Yk1fTzJSNGlka1ZKanRGOWZuaXR1cVEyOXJrT2ZIMWZMTnFuT0NUZUdVeDlPNnhXbzZPTFkzRUdULUw4cUdfc2cwaDJVTThJOWJSSFNDQ1pMXzcteGJoMFgzdEFxTVE?oc=5",
+      "published": "Fri, 04 Dec 2026 12:37:59 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Adani Group appoints Drashti Thaker as Manager- Corporate Brand Custodian (Digital)",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcWJKcU1WM1BUV3ZZbi0za2JiR3RKQU9xbGJEVGJIZHJ3OHRBQmw0WEctOERSTlVNQUhuUUFRamw4aEE3N2tCVlVMR29ZT0djNDM4TUpZeGRMUXo1V1RXYm43d293SVV4VVBqVjRvSV82Z0k3bThvX0Q1NEtnVUtldl9uX1g0cFJfQklIb1VKM0dTSXZ6QWRlSGFWdnVqN09KN05EZDdFS05CZVlScVNnbzI0Y0tjZlQzQ1BPbGVKa1BPTFpEV2R2QVhKZ3d0cV9BcDZfVnNNT092Y09V?oc=5",
+      "published": "Fri, 04 Dec 2026 12:05:48 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "RBI allows NRIs and OCIs to invest in corporate bonds without limits: What overseas Indian investors should know",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQekpOVEtIVUNQbXhpRWhNNEMyZjRCWDN1SUNVd3NpbGUtOUR6TW9Rc2R2a2U2UDBnRzFYaDRsWnh5Rzc3MlJlcGJxc0haSTVDV294VFhYeHZxbGFGczRteEU3YjdFV2tWSk5kSlR1Smd5bkxQbkFzRjc1S0Nhc0xqa0NBRWpVbWdJd0xxODBFdDdhUzVlV0ZhcVp4Nm9wWWRzRnk2bDVneEIyYXZNM3N2MEpjeWszYWkxZUFva3dvUjFVR1ZKNzNvem9zeUhIZWppcVJudjlNQTVnRHI1aEhHakdWc1NGWjc5MmJLa3dTYXctU2sxRzhpSnZOclJRbWtBWnh1MjNvZXJ5b2PSAZACQVVfeXFMTW9mckt5SS1jUmRvVzZrX05KcFBER2p4OUIxV203WURmekNwdGtPMm12TFdkWXFMZkJlbTdmV3VxYWE2NnFVd1VJUURpcXhCYVZWTjR1aXdWYzhnNkhJSHBDd1RJRm01VU5WOUlBWXVtR2dHczF4aFdvQ3JvX3RKa3NBV3JMRk5NWHZPODZkZ1lCS3p5alRVTV8yWkNiZkFIWTJ2cjEzRUtWOFpTODBZV3Q2SHR4MWdPeE02enNwTkVwUmhub3pEdEhkSjJZZXNDaFluZ044ODluQnpvSENLOWxkZzU2TDM2VnVBT212MS13dllRUEV3d0lQbjlTSHJqeVU3bkNqSk9EcDh1XzNERFA?oc=5",
+      "published": "Fri, 04 Dec 2026 11:36:12 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Physical AI In India: MeitY Pushes Robotics Innovation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEVzQUdrRE1HcFRmRmRXcC1QWVZSSnBhT2NzWFJ1SkduQkcyWHA2d0JuZFctcDZyeURycjhCUEtyZFFYZHY5YVZCbDVjeDdwY254QXg3amNURmd6aTJxVHgxelR0dG9Pb3daUXJySkI1ZVNOZTFaeXNKRXVRT3VGenA1LU9Fdw?oc=5",
+      "published": "Fri, 04 Dec 2026 11:07:13 GMT",
+      "feed": "Indian_Startups"
+    },
+    {
+      "headline": "Mumbai-based spacetech startup InspeCity Space Laboratories has secured its first international commercial contract to supply 17 satellite propulsion systems to Taiwan's LETSCOM International Ltd. While GITA-s catered to smaller spacecraft, GITA-m feature",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CSy1UWjM0OGNqTFBMMU54UTNESndOdlVGNkdWdWh3MUFLdkFTaFVkT1BScE1nVDM1ODhuNFI4VDNBZmZlZUYyNHVFZGZKWHlHZnc?oc=5",
+      "published": "Fri, 04 Dec 2026 10:48:51 GMT",
+      "feed": "Indian_Startups"
+    },
+    {
+      "headline": "The next generation of global businesses could come from India",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUXFPS1MxSm9TcVJDWHBFVVJlbUdsZzlBdm9aVk5CUFY1bF9yUGFSRFhhM0lYTnRoMUZBT29DNzhTenVzQTlPQVRRTHh0RWFMTVMwRDRjSlJuelBhdU9adV9JaU05YUhscGk0Sk5hRHpaMTVtbGNad01jUlVqT0lDRW14VmFtaVpsWS1XVXNwbnFYRU1ONGVr?oc=5",
+      "published": "Fri, 04 Dec 2026 09:56:45 GMT",
+      "feed": "Indian_Startups"
+    },
+    {
+      "headline": "Adani Group appoints Drashti Thaker as corporate brand custodian",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdXNsTWx3S1FQNnVvSzRmY21peEc2bUxmbEMzQVJRU2Vob3FkZXlFeDliZjNVOHdhRWJ0VWt3aml3OVZPeXN4akJTeEdoTjFTQXZaUm5zazhGRW53Q09mNldlTl9RWFg5MnRESnpVR3M3VHpod1lnSWgwdHh2UHhuY1ZJYmpDVmFPZm5OeFFYN1h4VUFNRzdkWGxyLUlLaEk?oc=5",
+      "published": "Fri, 04 Dec 2026 09:17:46 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "RBI Governor Sanjay Malhotra defends large NBFC listing requirement amid Tata Sons stock market listing is",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPY2JFOWl2RXEyc0xtMmdfZWxqWnhNMTBLdEZvZ1dhUkUyellKMGhiQW51UEFyZVpYQi1pSkFJeW1aVG5FeUxzdmYwT3I1dDF6NXRiWUp4OGhHd2lhd1JIZUFMdW8yS25wTjhLUml2QWdkbUZmRHlrbmJ5VDFMTE1fOEg0TnlONlF1VjFsaU56UlFRd0RPM3NsYVFfZmhCR3dUcVM2SnlJdGthRzlSaXppaVNoWXJZQ1pUa3JpWXJxa1M2cFNXV3ZwZDk2RFhmVWFycFpVRTN6Z3J5MXVLN1lVdXlpVnlxakpiTEVyVnNDdGg3RmFYVHBKcjVCQ05Bb0hnei1KX01BQVBJMmM4SWE5VXg5ZGNlREtsRmQ40gGgAkFVX3lxTE9mdkhHYTdwRWtFOC1fbE5qSkxKc0hJcl9pNnBCd1MySWU4RW5UYnA3MEMwLUp1OUtOZS0yV1BkYmg0bHJGYUdlZWRYUHkyMlppRFRjWWRYVVRyZm9CQU9HY2NaZzhLN3BJRzZYclJ6XzJVVjhia1JHaUY1c0ZRTGF0akM2X2xmYlJ0T2x2RVU3NmxYLW9kLXFiLURoVHNKZU9tOTVtdjdWcS1zMndreTJ0YU1nUXBDRTk1UW03UVZETERMZXpyQ3dYTFpoVzdZZ0h4ZVlPOW1XTGdNN21PUzBjYzRxdTctLXNQaW5mSlVldV9NZlk0OXdnOVd5ODljMEJuQ3BBZU5fRFFoMTJBQWRxTTcxT0RwamRxNDBKVWU2LQ?oc=5",
+      "published": "Fri, 04 Dec 2026 09:14:37 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "From crude to code, Mukesh Ambani pushes Reliance into a bigger global game",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOWEVvMWhSTk1UeHBwdjlHLTBlYXNDUjNXWmkyVmlsZzNOaXE0VE45MnZXY0psWGtwTzM2UW81My14WkhlekY2bjhkS2QzWWNSOFNhcjNqVGVyYmxFdHFWd0taZXZQUVNwVmdORWlKRktPS3RERlMxRUh5bUFJLTliQ1VzR21hTmRWZ2IxVFUycUxSRlNuTy10ZVo4eXNHaTVmRXAzbFEtMlh3MkxLbTNzd1B1TWppNm8zNk9PRk1PTEJHanlWdFpxMUZuUHZKeXEyRWNsN0tCUWxReGNZV0pacTBqZU9TbERDcTVDN2dNS3BTdzA2ZXE3TXQ4ejd0VVNBUHB0SkRkOWo2a0VDczFoSUpsZ01Vb0FNWF9PekVhZUpVQkxYcF92c1lBSjRIM0JqejlTakg0NjhPbHBLWmFSRjBjZ0NqOGVPM1gtUDNmM2hhT2NhSE80TNIB3gJBVV95cUxPLVZmY1oxZHlZV19GRUNDRjE5R3V5bHpfTXBHLU92RDVKMWVXNEUzNF95M3diV0g5Z3pybEZKOExTTG1NaGQ2SFVuMy1uS295b1JtakdGR09ORlBQWnlSQjBMRk9kU2lmRUN1dl9scmVSc2xqRHczWUkwU01TNFdsWEtlcDBNb05XQ3pNVzBZSk9EY3dIQmhlMFlPRHlKQzdXSkFVQ0ZQeXlVSHcwYTdvSWgzWVlnaEtYR1llWGRSQ3F4ZHp0MHBiWE41d3VJMWNjODlSVkJpLUtzQXRkTzZreDFrSHdQZUd3SXBTZlQ3Q3ZLZ3JkYVBueTlNUUw1QlhwbF8yYWs5T25rMktlUXJjQ3BhM25sbG82MjVHbHlSdUM5TUhTejVwM3NWZnQ5Zm51UzdNLVoyc0tfWWhWZU95QVh6VnM3VjZIWlFLVkE5Z3ViMmItUmJ4bVUzQXdtZw?oc=5",
+      "published": "Fri, 04 Dec 2026 08:50:49 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Supreme Court Upholds Dharavi Project Awarded To Adani Group",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWcyd3ozX2NfWlpfQjlLclk3VzdSeWo4U3FRTWIwazVYS2pmYlVQOUxQcjBvaUgwQnJyUTNKRHdNSHdDQV9McDMyOTBhU2RtaTZFelZ6dWllVzhhQVhQLW9kZ1dXU1VUSkk3M0s0Z1dSLXZxZFJsTEZwdFFJSm9JclB4MEpPSmJvdjdncW9Qb00wbFhRTkd2VXNNRDJYNldtNVhB0gGrAUFVX3lxTE5XZGxGcE1zNUdNYTE0YWYxMDRmNHRTZ25qMy1EMkZIdWdfTmxJcHB0N2lBNnA1OC1zbDdqWWlEdGtEYXFpWko3UTZ4OHhvc0JsNmtpLW8xR0lsN3ZBd29tN3NlVEx0ZlpFaS1ja19rX0xqQ2xPcnRRSEprNTVQVmloQXQ0bXd5RDdOaS1xbTduUXRuWl9rZ2pQREFVYmlwd3ZsR3ltXzdTazFWSQ?oc=5",
+      "published": "Fri, 04 Dec 2026 07:51:03 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "NRIs and OCIs get unlimited access to eligible Indian corporate debt securities",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2RYOTJHNmdaR1M2V1dYSTZlQUpIWEl3QXV1M2Q3LWxuaC1VdWM0V1g0UVV0RVJPeU9Ra2JsRnJLYWRSTDJYeTBHMFNlQjA5N2k4Z0FGM3VtclB5OEhpN1NOR0hQYjJIbkFzbkNHSmRUczM5Y1dXUjNtRW00emE0TmVBWEdQdmZFUkFGYUhzbzU4Q3RmMkE?oc=5",
+      "published": "Fri, 04 Dec 2026 07:43:17 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Supreme Court dismisses plea challenging Dharavi Redevelopment Project to Adani Group",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR0VscHdxT3Y1YXotSjQxZkZUN3RYVDlUVkVKQm1CekF2U3VPbnJsakNsWUpBVUc1VzIxV1l2ZnlFZE5lSUJ4SW1faWFjd2tRcHNnVFV1MjVKV3pUb0dIQkhKT2xSNkZock56TW92ZlBEYmRPQlVTZmlRVlRSMGFEcVlRY29mSFBlYjA1dTNDTFg2bmRJVnNvVzNUQjRkNTN3TFdTN0dGVS1QNnc3aXFzT0d0WHBWcnfSAcQBQVVfeXFMUHBHSUhPX296Q1phdGVoS2R4U3plb1hFOGg1R18xUlY2dTlsUG9nakFNcDdkOFB0VUZoSER1SWZVd2RMRmg2UUR3Wk1mZ1VXT3B5UnNvR19TV2N6RGgwMmVQRWU2Mm1oSE9VZHZyQ3c3dEQ5ZC1WR0Z6LW9UanRNR184ZFNiUHNXeHQtSzh3UVQ3b3ltYkpURktqXzlPRk9jQW5HSy1DTzh6eFhzX2k2RUlxQ3U0akZtWkRxeW1Cc2xOUmhRNA?oc=5",
+      "published": "Fri, 04 Dec 2026 06:48:55 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Kusha Kapila's Innerwear Startup UNDERNEAT Turns Profitable in FY26",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcXFuVUY5VlRkVlVGeU5vU0EyUXdxMHhwbGxYcTVyQXE5TEc0TC14S3BPV3RjUWM0MDVZUGpTZHRTNUY3ck9JemRSQlJnYkptQ0N0U0RKZGVSdmVULWhTUmgwU0J3N3hiMHZOUFN6MndmWVRoMlFOT0pCQWNXQlZ6SlhVTDJjNHhTM1A0dnJPMHV4Q05WUEg3UTZsT0tBV0RW?oc=5",
+      "published": "Fri, 04 Dec 2026 06:48:21 GMT",
+      "feed": "Indian_Startups"
+    },
+    {
+      "headline": "RBI eases foreign investment rules for corporate bonds: What it means for Indian investors",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTXl2UmdjLXdVenBjdldQdkVsWS1yeFhXczg2UTZhY3liYUdRTjlSbVJEb18xdnNDMmJaN2tQc09XbF9kMmVDZlAzU0luWTF4UTE4aDNhNmJIT3Z0NzBmTnlVU1NndmRZVnlUNF9TT2NlWHdzdUs1ano1bnhNalVJd1paSEVpRjkxTWZZVTAwWkZYdUl6aGgyUWdYMW5wdlJfQVRJQl9aN0d2Nk82NXRWaGxGTkYyMFFreGczeDRGUXhSczA5Z2U4V1NmV3d1aTEtdklkYlhLR3lPd2ExeV9Zcy1KQVBlMWZUdWFja1FPSTlJaWvSAfgBQVVfeXFMUHdRdWhEb1J4QTJlaTllTDhOakp3Yi1TcDF5bXp1YlBDS3d2VUZoNTk2N3ItXzVVNU9ISDJaa1VfSHNPTkFqbnR0NHRsWHJ0eHVLVUJ4ZVJoX2R5bkxEdnRDa1k4ZlU5ZXhUTS1SWmtzeENQZmVjaEJVZVh0bWYxam8wdzhrSXBxOTJmZWhScEdveEdyaE1VM1lJWXU5SUJmS0FRRklIazVlMjFrUE5TX1BRaXk0NTZtQWhIZXBsbXJlazdUcVhPWS1acnRIWTQ0clh5ZGhSV2hkMjFRdV9SMXRtTER5RnpiV2lwOHJJem5OSDVLMnhJMUo?oc=5",
+      "published": "Fri, 04 Dec 2026 06:46:27 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Want To Invest In Indian Corporate Bonds From Abroad? RBI Has Eased The Rules",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRnRrTUd6VzBNTGRWTktuM1FldzlTREhMV2hRWkttZUFBYjJKSUdKN0M1QnFycVhqNnhMVUN0bGdjT3Jld3pUMThnY01oNEZHYWNvZndCUFk0T0RpME1abU9FQ3FnXzY4dmpNT1ZzLURFdGZ4N0d0MkxuMzVmUVVDbl9UU2dEV1RMNmpja1B5b2E2Mm8xcEJTbzYyb1MzZE5TNnV5Xzdza00xSW8yZkNmX2lHZw?oc=5",
+      "published": "Fri, 04 Dec 2026 06:17:00 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "RBI to ease norms for foreign investment in Indian bonds, plans wider access for banks",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQWkzMUduQXFWcExPTGtrZmhJMEM5ODRIYTlacVh1NXM0dk1jajVZSFU2eTh6WjA5RGNqbGVfRDBuY2o5c2ZtWVJlcVNyM1ZpVnQ2RS00YUNFcnhTVWF4U1E4MnFpYklkNUgyZDhVRzBpVnNTMW9BZElTaG1IZXctYlBzRnpQRDVnN2k2NkE0cHB4V0JUMmNBbWJIaEc1blNqSWkydWVNRkFUZ0JBb05hLWNFS0NSWHZsLVFlTXF6bktwcGc4UWFSeGRn0gHPAUFVX3lxTFA0dXdrNE5KUGhlb3JHNmVybVNVSmZSdHhHcjRDaGhKVWdWUENmZExzV3pYX1ozNXFySVdfUWREd0tSbTNyNWNzdDFOSkc5SE9Tcl80OElnUnVPVzRrM0xXUzQ4TEQ3cm5HYTJ1NWhvS0JvSkk2SXdGdDhQYVpQT083TUZ2VzlYNnhDbVdNYVRBcTdwUXh5eGU2bXdwRmRRYzB4d3lFNzB5VjZUcHRhb0FVNmgweklGSjZOa2lXemVoQWozN3g3QXdpWlliWnhxNA?oc=5",
+      "published": "Fri, 04 Dec 2026 05:50:23 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Supreme Court upholds Adani's Dharavi project win, dismisses Seclink challenge",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYnZjSnBkeFVpb0dpaFNXMndXRm5tcnhxODh0NVh2RGNlYUFYZ2swcXBHQ3VTUXFpZFhmMDV1ajEyOG9oSlNYTU9Sc1ZBTXRQaVpNUDNNanYwb2NXNl9rQVRJa29mdGJpLUplN05vTVNQb21UU0l1TTd2RXRYTU5tMEtaQUtycEdCdkR2aFliOUZtVFRzUjctNVcwWFlPM3ZmOWlYd0F1RlNJNXZBUlNZOHFKVEs1SjBfbDFBcjc2VE0weVhEMnlRN0tyYUg2SEFweGIyT2dTM2RDYmp0SFNveEg5YkrSAeoBQVVfeXFMT1RKSmRGeU5DVk1wQ1pob1dGZEVOak5PRjJobnF4Y19yM3pOMUt1TVY2VkZVcVZXZDVhbWRENFQ3V1N0bjlveFl1aU5CZVJFc3FrSWxtbUs2X1BKWjNZdThyT3VqOGc1RVQ3czlhTVZ1X2M0SHp4d3VNZkg0eFA0dUgzb3RiRnJHUmp4MG1uSjM2Y0Y2THl5STA2N1hNNWM0ODVtU3VQUHBiRUhvYTZFRUFfUjAzZDdlblJhOHNwMUlzV3pVMGFNM255MThHOU12Z2Z0VEVhNGVXX0JnS0V4aVRZejJkZkpfQ0Fn?oc=5",
+      "published": "Fri, 04 Dec 2026 05:37:44 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Supreme Court Dismisses Plea Against Award Of Dharavi Redevelopment Project To Adani Group",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWFYtX0d5NmRaRkRJRjFZZXZQZy11czM4UVdUaHgxeHJoTzJBRFdZRU1hQ013MU9PYlA4NW1PbnNaNnNBVzZ0SmRaWlpmQWJGYWNIRjVrRXNmaU9pZ1RKSGF6akl0TVFDa09FS05aR0dBQ2Z1V0puUVp1ZUVVRWN5SDJTTTB5bjFrWXJ1bjE3blUwaGZWd3EyTnZFNWJsbVpIaEF1SVRwNTJtLUlfcGdHUmpPUG1mZTJ0TENSbnR0MzRWTF9wcFNQTHNkb0TSAdIBQVVfeXFMT3Q2N0VqQmZhTXpTMldXNGgtMnppNHVPREZXbFVzRnA3M3RJOHZmTXN4emNRcURlbW5fYld1SVNLV1B2bUM3akRRSEhYd24ydzNhV1BTdUFoYTVCa09CQUJQSGt5T29yeFB3TnVKVmx6UGN1eHFNcXd6SldaODRibDBZN1R3WHYwaFlLTFBGVzhPSlUwYjBXaWM0NkszZk5HRFh5V1h1ajBUcGRZX1Q0WkxEZXpvblY5amd5MlZMRk9XUVVzR2FhVzdWNGNVbGlmdEdR?oc=5",
+      "published": "Fri, 04 Dec 2026 05:20:33 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "RBI opens corporate debt market to more foreign investors with 4 measures",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPai1fS0ZzaU1pU3RNaW53QXFJcDJHazViVUg1NDR6Rk5yRVRadzZoeHBXcTNkakNNVWFTQUxSUTZEcG5GdE8xSktZNkM5Qnp3cWEyWkV0NjZrRHpELWdZSGdGYlppU0Y0azNTM2pyeXAxS1F2ckdWM0l2UzFUQS1RN01weEplY2Q3RUdEWlREcW13VkpGSFF4endKbkhKdFNsbGtNYTBqN3k4MWVHcWc3WE1KVGZPTHo2VlpZamJWaDFXeDFXaWhnRUVldmcyS0xYM2lXLTFPYVdYd1NrUzZrNdIB5gFBVV95cUxNZ2Q2V0FCdkRTN1pGcEJFQ0pRbDlVakV0X3J5WXBieXo4QURmRG9kdWVLb0d0LXhCTWYyUU1ySDd5WEtpSnNUeU1QdWc4ZkREMlQwdElKc0Jnam9CekZuM1RZSWpkMnB5YTdJZE1HU0Y3RDQ4Rkw3dWlBRTloM25pNE1RUnVMbHZaMG9ydTFyTnZIdVhxeFZiSmF4bm04MDVDNjMxbUc0bmlpRzFWUzBsTlBqRzRCT1phUVhzQ2JBZFlLLURsRVpQaWdHS0VXZW9fUVlwNzRIZWhsZkl3SnVQVjUxZmxIdw?oc=5",
+      "published": "Fri, 04 Dec 2026 05:18:43 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Market wrap: Sensex climbs 430 points, Nifty closes near 25,700 as bank stocks rally after RBI MPC raises",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZC1fZG90VWwwTGlyY01KOTBaTDQ1SGd3SnBHOXpLdkpublExWHVsRTl2VkZ5Y2QtVHRnTS1mRVZ3RDhMeG5qODhHSFJNSThzNk85NXJwZHNJWEU0bEpLSFpTMjBrVi16U1pNZncyRkpCWU5zVGM2bjVlWVZhd0xrVlpHdjk5dVBmME9qSXBIMGRFbXlfQ1N2TjBoT2ZJMnFybWFFbDk5SjNmU2lKd2RIdG1vYzQ0YkdmN05SWVk1bDZoOEFMdkRmQVpRcy15ZGJiY2NDNTJYWnNQRjk3SFBqUTY5X0l5MHRaWkdrZkctZ2lNMW81N0Z2TmY5LVIxMUnSAYQCQVVfeXFMTi0tdUlLYTZTOFpMN0tDT0lzWFNMY0ppd0xLUWMxcWdPb09KUzlwQllwMnBQcUwxcllQNVFHRlFnZU5iNVFaNHJXTzRJY0ZzREkyblZCQ2o3X243NVFYS0tIbUhZRndXdy1laE1KbHFGM2YyTVNnc2lRWUdrSHp1RUxuUHhrOXhNRnNodER3dmFuemRRYTlYcG9hX042LTBDUF9iUUU2ZTQ5V3NMQXVfT2lkR1RiaWlOZzlwU1A5MTZLdlRMUTlLd2NweGxUME83N0Q1TXVBdmR0OGQ5UU14REdjWlp1VU5aeVhtaWJackR6cXh0NDNSZHExSGdObjhrSl8weWI?oc=5",
+      "published": "Fri, 04 Dec 2026 05:12:39 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Adani Group targets broader investor base",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOW9GMmdleWlXMEFGc2tXMjU4M2lpRDl0S2xKc1NJTnJXbTctZUJCVXRGTExta0V4YUZxb0xKZUR3SUZnWFpzaGhZdml5bW9QQmtSQkVVYk1mNUxnWGl6SlF3bE5fakItOXQySUk5cFp3VHdSbHJBcThadjhpcVUtMS13?oc=5",
+      "published": "Fri, 04 Dec 2026 04:14:31 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Drashti Thaker joins Adani Group as Corporate Brand Custodian",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWjl0b00xcHBSMU1ZM2l3UEpabDE0VXF2M0lueDBiakxvUE5QZUYtLXpWZk5SYllHX3ktOHhiNlhBanJsbk5TanFLWGZJZXk3WHY0UmVEaVZJcnFYLURvclhEdW8yWm54VGVVZkwxV0NXTFJ5SVNDS2NjSUc5eU41Z2hBNGxZNnNwaUNweUJFWWpBa190?oc=5",
+      "published": "Fri, 04 Dec 2026 03:49:32 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "We have to think of ways to encourage capital to come to India and stay here: Temasek CEO Dilhan Pillay Sa",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPN3FmTDhweDBMNzBwQnVadW9BQmNSNzVRdlJLenF6bkxkamFvWmpUNUZzTHUyN242ZUlTRDJZV2RXRlljUndPV3JiU2YyMmxVR29ya1c2U2t2X1NfODVldk9vZmc4cTU4d0gxTXFHbFYtVXNiOG1FVUZ1SlJQdFRkcW1oYTNHdFhyWFZYWUlFNDR0RHdJejR3clFSNjlFQVUwZVFhZW9ZdUhOT2ZmTGZES2tINktsNmR5bUlOU3NBQ0V0cC13US1fOU42MGdmcTI0cVJ4UGFRbFVrQVRzOXJJYTBpMzlMM1pjdUR5N19sSlpXVjN5blZNUXhNLVdzVXdSWl9ISHo2UVBwdEs0RzVSYmI2aV9UYnpLTjNSNlgxeExERXExWmfSAasCQVVfeXFMTU0zNlNLR0d3T2Q1V0p5cWQxdk1VdkRPbmJUSFFpRkk2Z0ZXV0FyQmlocUw4QnE3S0FrbEZ3UzVrWEY4YUYza2ZreHpMeWx0ckJkNFhEejdBU3N6anV6V3pMVnVwbHBsbkJBM0pCa2ZzVUtaWFZZSkdwUTZiMGkyb0dRVkZWUkI2MTcwbV9UOVU0SmdvX1dMV1R5TlltWk41cU9oeGtSTHY5N3pjaVF2eXpmekpwd21FYmtmWTUxdlowcGYyNlNleC02R1lpcWY5Q1ZEZHFOVnh5YlFIR0VGbGMtR0lFdFVDZ2tENUU5ZXg0ZXJYT3o0eXJ2cUtzcDZDSE53d2FKaUlDYW8zUndENnhQU01Oa0ZJWlk0cGlja0w2QkNvNW13a01JTm8?oc=5",
+      "published": "Thu, 03 Dec 2026 18:44:39 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Editorial: Boardroom battle dents Tata Group’s image",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRWJvN0tDNncwRV9YZ3ZPam9oVWJlckRqcGhsN1gtcjR5TEVOZ2NLMS1KN01aS2VWRExKWjB0TWk4RTB4V3JZa1ZmV01mcnFiLS1GbjVzSzR2MHBhal93OG8zLTBSYW15c1ZzNUxKRzE3MGw2Z0Q5YWNhak5IZFZmMk9HQQ?oc=5",
+      "published": "Thu, 03 Dec 2026 18:07:12 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjdBcjRESlVfdURzRGtSbUx2UnAwSGZFVTdLeE5lWENtZlFpVUZJMlpzME5kb21tV3dhMVA2WVptcF9KYUs4UnJtdzcxMEVyMnVMWUdoQ0E2RXZJeHA4OG9kaFV1NFFqeTdXUGFwUUZySFNpeFRZZWk2dXdpMEJEWVUxWkcxM1hWeTZvV3lMdVhzaHpCY1pianY4ODZQVUYwck4tYmgyTFZ2NlhrajhPaXVsLXFyX01NYldNOWZFOHgxTXc?oc=5",
+      "published": "Thu, 03 Dec 2026 16:27:49 GMT",
+      "feed": "Indian_Startups"
+    },
+    {
+      "headline": "Tata Sons forms core group of senior execs for IPO, aims for H2 2027 listing",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWURvdnNtRXNOaTNwLUNQMHVpeTdfUVowU2ZiclBzY2dEWTZ3RVgtclVTVU9UaS1SZDRMcG9aYmJqTkpOaHFyeXVjWWt2S1YzaE9WS1ZCNzdwTGQ1RThXVzNwb1RQY2hvU056NE5CeTVLbUw5RlF1UEhDdmxRRmRJVnRKMUZ2dC1XRWpTQXV1LUxkc0cyb2VMX2hLcHVwREZmaG16eXBiNXlwTnVYcXFXZU1Vc0ZNQkpVWmM4QnJweW9FdWdZdUNuM0dCVzBZM2I3SnJRYVlZTEVwTEhiUTg1ODNJTFc5cW_SAewBQVVfeXFMTnQ2RldwT1Uxc3o1dUpzOHJrVlBsUG1qVTg3ZU1yNXpBdnF1ajJKbENXSlMzdVVNb2VJaTBlV1JVbHU5QmxWZko3aEVsRTIwclc0NUJRaHlJR0pndlNyVFNxLUFEay1mdHhXLTNNZnBLMGE1Q1NPNFNmOFhCSThFdFJ6RTVXdGJJcTZCUjFfUnZ3eTJCQlllTE0yT2VldjV0Ynk5d2JObmtscE1iV1F4TGVNVU5OSUNaRHhtWDBlNDNKV0I2ZUIyMjNJVzRSQjQ5X1JSMFVlYThvRURYemp0eTNvUEl2bmlhVmtIenE?oc=5",
+      "published": "Thu, 03 Dec 2026 16:20:56 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Capria Ventures Secures Startup India Anchor Commitment For ₹800 Crore (About US$89 Million) India Fund III",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeG9TRFVqVmdDTHoxTWh4T0ZWSzg4TmFfc1NFa0lYVXpMeVU2alI5YmMzT2ZUQWQ5NWtTSG1BVjRPSVNYWlo0MjBjYUhmZ2FZbzE1QjZvd3JUWHJydFlyc21QLW5zbXhFdWg4SlJ6UDNpZGUwYjRTNXRWZ3BWT0xJUlFrNlI4SG56VGNxc1pyc3dxb2VVQmFNUVRtbVhud09PR0VwRExDSkNlRFRhQm9WbndMN2FKdE0za0Foa1ZONGltWUEyV19wa19HSEU?oc=5",
+      "published": "Thu, 03 Dec 2026 15:46:41 GMT",
+      "feed": "Indian_Startups"
+    },
+    {
+      "headline": "Tata Sons forms task force to prepare for listing in second half of 2027",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS29aejFjczdPUTdLWUNLTGZtZTlJWHNMeEszZi1OOU5OS1FTNTRaU2lWVWN0ZWVYTE0tOXdCZE5QdmN3cVd3YWR6NDlocHIxNUwwTWc4S01pN2VRZWhCSHpNcHROUEVfMzBRcy1WWUQ2bXAxVTY4bHBXbUVpNE96emowamVQSklqWjlQb0dqV253d2FYVmV2NHhyeTVoTEQ4SVlvUjhuVGx3YktXTDRINTZHRGR1N0ZVaXlDZTROWVJIQW5BbDlla3RmdnhiN2NLeTFScFpMQzDSAd4BQVVfeXFMTVhrNlNoUGZTelE0elNvYU1MUTI5UFRnLUJadE05TU5MU1ZxMWR0YXNxUUViZUU0U05uczZ6aEgtWHJXNE4yTHI5dUF2bTVGMmRBejR4am9FNzBLek93N2UtYUVGcFZTb3RtQ2pESDM3M3g5dnMyRVlGbk5uODZHSllkT3RLTXZyQnRlREVrVXlPYlU2ZzVMWFVCSmRrMW1oLTFiUUxDSDNxR3BiVFZXUTNDQlV0SUNrOEQwQXFndlV5SC1kZ0x5aG9DTDVuejNxWnpZOVkwM2dOTmxrdEF3?oc=5",
+      "published": "Thu, 03 Dec 2026 14:39:37 GMT",
+      "feed": "Indian_Corporate"
     },
     {
       "headline": "Top three startup hubs corner $78.5 bn; geography no survival guarantee",
@@ -405,88 +543,10 @@ window.DSB_DATA = {
       "feed": "Indian_Startups"
     },
     {
-      "headline": "iStreet Network receives BSE listing approval for 3,50,000 equity shares",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeGJaaTdlZXdmMFhrQ1pRYk5Eak9tOGhJY29nM3ZaMGtWR2wzcXByZDRaSy05Ymg5bzJReEF3RlBSV3JJb2dFaGVsRG5VR3VBNDhVVjliaG8zVUpFaXZXcnNUQXBaWTN3ODE4WmhaUld4UFVEYzdfTzNLSndvcHdTREtQSHk3Ump6cGdtc1ZiUHp1X3N6eFNRd3EzMW5pcEVaZktvRjRGRFNkQnlscTN5WWZVZnE4QkwwWC1JYnpkX2V1bTg?oc=5",
-      "published": "Thu, 03 Dec 2026 09:57:16 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "MSEDCL Files Draft Papers for INR 10,000 Crore IPO",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNck5kekwzc0o1STdrVU1uNTBsZ043Q0ZKTnpFMEs4dUxSbUdNazgwNG1wR1FyMFo3cThPWXAtZUxVYlpDQnFjS3ZDdzBUN2E1Si1oN3Fvd0ItV2s0UllET3JfQ0dZRExxQUVwUEdfR3R3Z0xuWFg1c29SSlp1T2pSWm9SdWJNa1lfTHRF?oc=5",
-      "published": "Thu, 03 Dec 2026 09:41:38 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "Sansera Engineering (NSE:SANSERA) Analyst Meet Set for December 9, 2026: Key Details and Investor Insights",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT08tb2JBWE56ZnJ1a0NteW5lN1hiTF94SGUwT00yU21jTHAxSjg3RGtpZG5TSWpZQUMtV1BMampQVkxkdTJXYTZuN204YnZUMWFNOWVQZmdJWmxSOUVDYnlVSFlRVXVjLVp4aUxMZTdHSVVQTUhwNzRlSUVDOEdPelEzV1VlSlFkanpPejdCeHFyd0JXS0U1VktfTllYR3NULTZpT0hQb2NkZ3c3eXY4Z3NJSUVOaFJvdy1sbzQyZl9QOFBiLWc4RUlESG03RFNKTnZFQzRIWVNXOFJhaEd3ME1n?oc=5",
-      "published": "Thu, 03 Dec 2026 09:34:00 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "Sansera Engineering (NSE:SANSERA) Announces Analyst and Investor Meeting on December 9, 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNlhKSlFiZG5heW5KczR6Q3JIMXN0WGJ0TVdYd1Z4SkpmSi02Y3BLN3V3LXNRcEd2ZDZkME5ZUEVYOGpfU1ZZU3J2MFBTTjF5UHFqZ2VLVU9seHZvTHFuejEwZkE5S3AxakVUZGFuR1l4LW80R2p4WHJTdFBMM1FyQ1duNGVpRzBJTmVLd0NpUFVoSl83eGpVTEtQOXpaVDZHa0IyV1Zjd0lTQTBOVk9rNzA5cEo5SzB4U1VyRlRGX3hueXc2RlFnSldJTDFMc2dn?oc=5",
-      "published": "Thu, 03 Dec 2026 09:34:00 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "Indian students shift as US and Canada flows fall sharply",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTE9wZEI4eFZaUlJPaUcwMnBISUxIdlhHdzdmRTZyNFF3cWRHRG10dWpDdnlCREdPa1FQS0RvdWtxcjJNTmpGSTBob1RjRjNINUJyeXFMa2RTU2dpOFVLdEEyS25WUUFydVZFdkhnVjZnTDNZUTVST2xiblNlSlJqeXRfVkpwT1RXR0FsX2xOay11bTBjbXNURUgwNjVER1ppTzg0blZwdU9aT0N1YUhnVXRUQUV6VW9pQ0lsWldxMTZyQQ?oc=5",
-      "published": "Thu, 03 Dec 2026 09:28:03 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "Razorpay files updated IPO papers, plans Rs 2,700 crore fresh issue",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ2lTZkFTbjhVb1lYdk9qZGxTXy1GMTJJMzRKVFlMZTdXTDdVRVJTVDVlTVpTeVdIWVN2SlhxVktGbmp1VU5SNHdSakVINlJJWGpPOEM0TDlfaFhLMTlXMDBENnFlLUVUX2M5M1FMeERpTndveTJKcDVUTDNtaWstdzZvb3VkWUYyRnhOS2dEckE3UEsyVjdwdHk2MmhYYVFv?oc=5",
-      "published": "Thu, 03 Dec 2026 09:27:06 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "Indian tractor market: 4WD share forecast at 46.7% by FY31",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdkNlODFMMVNJbEpqdWxvQ21KM0l3RjdWUEdRbG16YkRxSTB4eW9RMnhBRXU4Q2VkU2poMVBZV0NPLXhLekJsaUhhUmV6N2lNWTdSUFpobTNrU1Y0aUFLaXZFaXpoemJWTVpOUXBOZXlGSHFwbENvdkxpalQzQ2ZNSWJYNnBvSURmMkhlMllpanAyQTVCclozczlnQVFPR0lmWV84YU94N1dHT1dzNVFuQVBB?oc=5",
-      "published": "Thu, 03 Dec 2026 08:56:51 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "Indian tractor OEMs outsource 93-95% of gears, retain transmissions",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNG5MdkR1T29TYkFRZjFuRWtRazlvMTJyTlBMam0xZDdJWFVhd2l3aGtqS2h1azVkamdVaEJjOUpFUW5DX1VReFhRMnFZMmg5Y0FtVlcyZnlaczliLTdLSVpDYlRrX1hqSWkyLTd3RzFsTERaRzlua1NTY19taWp4ZWNLR1NlejVPLVFmSzR1ZmVSa2FhaU5EX0VMQ09TTjQ5dVM4SkxOc0c0eU9VUUhyekJKU3JRakl6?oc=5",
-      "published": "Thu, 03 Dec 2026 08:42:55 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "India IPO Daily Market & IPO Updates | 03rd December 2026",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWW5IY1Z6WHczd0EtTThIdE8xVnVNTi0wako2Rk9JN0xjX19ZeTFIdnZJMGh0M0FwR2FmR0l2MTZ6MmFUQzktcU9sVVI2aVk2UVFhTXdMUVdmTlpZODA4ZzhOODVyem9TWTlvM1ktNkdMTm5hQ3R1VW1RblpJblJaclB4MVRKckd4ZU9mZEpsRjdJcGw2cHMw?oc=5",
-      "published": "Thu, 03 Dec 2026 08:41:15 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "TMC Transformers IPO: Rs. 550 Crore Fresh Issue, Financials and Risks",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0lQYnB0aDFZRENUU1Z6bGxzeWhTaHNjZDc0WVZKTmRlNVl4czlXZUJsSDNRdzNRX2ptMXR3RlkxOU1rRE5XTXR5Z0pOTHRTcVNHMi1rV1RuRG5DUGhUb0xnejhXNHRfd2d1cThZTjhQQUdBanFEQVJNczQzSkhKSE5PMHd0aEt5OVNMMUVhVjl2TTlYR2dKRG51cWNqZzA?oc=5",
-      "published": "Thu, 03 Dec 2026 08:15:25 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "Mahavitaran IPO: What Investors Should Know About India’s Largest Power Distribution Utility",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMnNPRkpYTVlJZUVjaEVQT3BpV0ljQlpnZ2xYZ1VFZkpiUlpzaXNTWWp0ZEFIb1RpWlB5SVU2eFozZ2cxcURjeGFONjRFcVA1enU2dkE2VEtYRTVvZGlWZmJxYjg2VHRDNkc0VnZGT1hua21OSUo0czhlSWswX1JmWmZDcUpKclpHVmNGemRjTGNPWGZhQy01eHNwcV96eThmNjhaZTNzSXJHLV9sSTBwM0daZWRKb3drR1laejdNNnlVT2JmMl9zNzY4anRTVEFzTkJB?oc=5",
-      "published": "Thu, 03 Dec 2026 08:00:37 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "{Funding Alert} Agrifood Startup FarMart Secures $35 Mn in Series C Funding",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLTVWN1Q4OERkRmpmUll5ZXN4eGxMb3hzT0ZJY2NQU29CTUIxb0s3cW1rWElHb1JZdHltbWNXUWFGLUZJeGJ1MlkwdmtjNEtOMXFHQ0QwRmtIMkZnaDg1U1A5TW1nclpMc1lqRmpycUUxSzhjMGZtR3VoRVVfeUJmNXRLT1NmQlQ2Y1lzVkJrLUFaZW00UkxSTnVaNDJ2enM3Z1EtU3p5MWE?oc=5",
-      "published": "Thu, 03 Dec 2026 07:35:57 GMT",
-      "feed": "Indian_Startups"
-    },
-    {
-      "headline": "Hyderabad Angels Targets 12-13 Startups With ₹100 Crore VC Fund, Eyes IPO-Led Exits",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQclJHWkktaldZZkE1Y08xWUZsTHRyUHY0Ymg0WURkdFE0WGdoS0pzYWdjRVBRRU84aTB2TE1YN2ExSUNvTV9jLXFhQXIwT05zc0pqbm1GUkRFMVdrczltWlEzTFdsekotOTNQTGtRMWdWWTlFU3VKUTZ0TGJ4cXVHZ19hU0dsY1UzUUZsOTJYb001Qk9FTWdhS0tHV0s?oc=5",
-      "published": "Thu, 03 Dec 2026 07:02:19 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "BSE shares rally as SEBI clears MSCI India derivatives; key details explained",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0tTbVU0VjNsTVdjcEVVVmdaNzYzbWtwQWxsZEZfSFFxNkxZVnpiNlM4UXpxR3F1b1dtblhMVURkdlRHOG91a1B6cmZkZHBpM3ZxZXJPSHJOYWRTNnVPOXhXaEM1S1dMWjRRZ1owS1FlOHhFNVJILUZKWll5RWFXVm04Z0tESEx4WkdFQkh3cmVTU3E2RjdiVkU0Qzh2WTkza0VtcGIyT0k3WDlQVFhIbDlxS1VkTUFWN3pSYmRFMEk?oc=5",
-      "published": "Thu, 03 Dec 2026 06:51:23 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Indian asset managers to prefer ultra-short end debt as rate, geopolitical risks spur caution",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVDZEdTZuZDNNUzZlUm9UN1FCSkh1aDByS2pSTmlTcEpfSEQzR2lDZnlhUnlteFNESDllSkM4QWRfTlpPZW5ZS0tVWnZQRmRTc1kwLTBlVi01aUpWUklUM0ZuRGVTbkJQWm1sR1dpSTlWM3hJRFEzN1c1VWxOWjFReklXNjE3aUtSaTN5czFjSmFTeFFFR1ZuX3ZKU1lERC0zTlVJcnJIS1NfTHppUXRYeXR0eE01QTNsN0RPeXltaWJfUnVT?oc=5",
+      "published": "Thu, 03 Dec 2026 09:09:42 GMT",
+      "feed": "Indian_Corporate"
     },
     {
       "headline": "SIDBI Backs 247VC as Anchor Investor; Startup Fund Nears ₹200 Crore Target",
@@ -495,52 +555,10 @@ window.DSB_DATA = {
       "feed": "Indian_Startups"
     },
     {
-      "headline": "Razorpay Files Updated IPO Papers, Eyes ₹2,700 Crore Via Fresh Issue",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbHYxX2ZmNi0zT05rZ0E2RXlWc0NTczF1R0diOXlZaUY5bE5JWllRQWJGdm5mZ3JtVWFsNE9QczBGVzUxYVIzU0l6Njgwbm5DUkpRRWtzRm9PTXV3bFhTeEMtcWtqZlJHUzR3ZEU5YnRibWZhTXBYSVBKd2dXaWF2V1pwTGdUSTBsZWxuRGhibVlZVzJCWnBPMmZqaHNoRlJuZHdRM2hmWGd0Z9IBrwFBVV95cUxQREVJQUJiVTNyMDNYaTU0eFU5MU1US1RrSXFlRVNWV3RRdC14cXg5cmNYSHEzV1g4Wlc4VXQtTkc4cjdha0wwc0hOTllYLVVCQUFqQjhjUWpoamEyWmJkU0p2Z1lxUHN1Q3Jlb1hrSnpuSWw5bElhZEFoSGtubFBzd0hRTXZLb01sMzN6ei1FRDRON002RUVWOGZSTG93M1llVTRBbnhrc00zeTVhUmw4?oc=5",
-      "published": "Thu, 03 Dec 2026 06:35:49 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "FIIs return to Indian equities, DIIs take a breather: What should retail investors make of the shift?",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTzItdGpBemtlZ1M4VEw5X0Z2QmU1bTNNdEFaUWtKOXNadmc2V2pGdlZ6ckdNMkN4OTE0Y3pHaWNBajBqd0VwYUZIaUNUdlFwSkkzMktOVE5vOWlLSDZ4bGZ0c21kTGx5OE9LRVZYZEFOdGtXQXJ5Um5FY1BDM0p4eWppTDRRTGdZMzVOSDR5MzlxWURPUmdWSGNyUm5aaVJ1eGQ2QXFscFh1cFA3WmlPTDhTUEFOSmI5eEF3N1g4enZJODc3Wi0xNXRrWHp5cUk?oc=5",
-      "published": "Thu, 03 Dec 2026 06:34:14 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "BSE derivatives launch a new opportunity as per Macquarie, check price target",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRXRiU1U1UU5OQ3AxclN3Z1YwWUI4ZFpOdTJneUM5Qy1sTXowS2lFMi1zbkg3QUJfaHk4NVZFRHdtMFBHdFAtV2NCT1dzX1FmNUoyWkxCaGt3VEh1ZzgtTDRWT1FEek9NU2lHZUVTeWhqd3ItXzhER2NoUTlCNjB1aWE0UlFreXUxSkNJTVFyTy1UMVJ2VmFWODYxWkVlQUdSUHQtVzU5RURGVVZVcy01MkpYWTZkUzloV19YVTgyeWhKQmZEU3I4c2FKbmpuUdIB0wFBVV95cUxQaEExcVJYcFhMLUJvdE90SnhOeTJuZmhINDF1OEEyanBOU3VMeW1RaXNxSmk2VWZQZDBodlZ2VjNYRWRPWFRVckE0V191NlZzLW04RmZBdWp4Z2Z5d2hUcURBT2thd1Z4SWNJTnNINGlRb2RoWGNrOEZPODJXbGpVYjNCTm9fNjluMU8wd1c0LU9uNEJUQ3RENUF1UFMyUGg1MzZwVmg0QlRGeEQ4dFBtaTc0VVlROGhwdGs2d2dkam9rMGRPTXVKalJSbkZMZlpFNzJV?oc=5",
-      "published": "Thu, 03 Dec 2026 06:02:13 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "Gemini Edibles & Fats gets SEBI nod for IPO",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2pLMFVyRVYzYWtSa3IyejlqVDR4OE13QnJVMDY3UUx1Y0k3djhBaVZteE54TzVERjZvQnp0eDJ6TEhqWFpwS0VLVVljYUFpT3NQRkFNYmxwUS1YLUlxYnl0UXZUazY3X2xpUWdtRDRVWDIwUmpQdUg5V1NGSGdjYkV6SFZlalQ0QkpUZFM4OVhLcGR4cEltbTU3WEJuVlZaU0tHZW1pNUdmWkpHbmswWXBENGxFZjZJZTBLM9IBwwFBVV95cUxNSzJueVFSS3gxd044WjVxdnQybTk3OE1TTXBGUHhiNWhOTnN3cFpteFNJRUtNcUh0aU1vTG5xbmdvQTJIV2FnMGh4MWwwTE5zeUhuc0VIcXQwMVdZOWVUR1ltak45UWRwY0hzSjF6TXF3VUEtM1lMaVJ3SkFNNmw4QUpFTHR1N3Q0MzhsNFFzUTBCc1VMSVNKZ3h3M29LYnZBRUZsOGdoR2tjakJZeHpQQzJBMDZMQi1yVjdoT2hqTGsyd1E?oc=5",
-      "published": "Thu, 03 Dec 2026 05:40:42 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "BSE shares rise 2% after SEBI approval for MSCI India Index derivatives",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWHlUeUsyR0FIRWhOVEFiOFpqLVZQSVMzaUJlazhDVEp4T3ZfcmlPdFhNbFdWVHVVTENYaFkwX05BT29MQVUtU1dHSS1Cb1c2VG9pNDB4MWx1MzJzaldRd0djUTVPMk5lY25UMlJvdllBYUxxX2hRVFVBN0ZRV2s4aTNEOEVZdS12SF9nYmdpNTV1OFlSd1dBREUtSjBBdG15UkUxU1QtUGJ5TmlpR1JEeHFfV0hiQWJNX25wdGNTdGxBQ3pkWEE?oc=5",
-      "published": "Thu, 03 Dec 2026 05:39:00 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "BSE shares gain 3% as exchange gets SEBI nod for MSCI India derivatives; Macquarie gives ‘Outperform’...",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcTZSejQ1aVEyczMzb1BjMDhMVlFRbkN0WngwMHg5R2R2YnVDNU1oamluZWNhbXE5VkFNS3doM0czYmRieXZBRHBpQXZ4NEZLWl81OE1qVWhfdGFFRG1semF0OEpHaUhVaF8zanRTc1U1N2tOdzE3bUMxLTlnb0lzMmF5Z0dfdmQ2c2hvemN1cXU5Nms0RXNCUUFGdWNWR0hOaG9BOVNmZlhIcGgtanlYUm5RSHN6d1FYeE1JclhBRkYzVE9HMEI5dWhQUGpzNWZSUzhmMjROY3ZFbmkwUGtwdUQwT09TV21lMHBNRnZsbWZJLUNMRXNZVlRzWmZuQdIBgwJBVV95cUxNSFBYTUdlTTlIU2d2bnVYTGEzS0MwN1k0Q3BZMVBvSXFuU3g4TExMV0ZEeVBQckJaWU5yckFuT0lMOG1HbWppcTMwTDZJbk02QnVKei1HV2djanFZWlZTYjc2czBLYUlZbmJjSGFGM0NZTEgyalUweW9oVUJrOEtQSmx1elBYM2NFdHU5eFNpREJBOEVQaXpUSUd6RkF4Mnk4c3RFbndMZHp3dGRZb1ZtZTRoaTVOLXJEMjVmZnFpTFNKLUE4aWg2NU1qdFJtWUxOam04bkZVeElMSjFscnlSQnNDWXdOMDA2YktWdEJhUlZiN1BzZl9HOU11S1dtemRVZHNj?oc=5",
-      "published": "Thu, 03 Dec 2026 05:37:31 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "Razorpay IPO: Files updated DRHP with Sebi; earmarks ₹970 crore for cloud infrastructure, AI tooling",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbk5qWkJyZnVKXzE2blZLMjFzRVFXU2M4N0d0akZvVzlxQnhsMUNPaHlQVk9tNmJzS0dZc1FmbTdGVnp0MTJkY0ZIVk11bGdENUpGbzJ2QmhIRXZCdmZOd19tSTFWNUNKRlhMM3NXRk9Hbkk2Qk5lblNWeWJrTGNKUHFPWTZKRnNjSFZEQ21GQWZVSThINEpBd2lkUXgwRDB4Njh6bDBSVnFYYXc0Qjczc0pjNFhVbHVGY3dGZXZLVlF1c2VNVTEyZUZPdVdFVm56TlRtMzc0X2otYkpjU0tCaTV5TEZsTzkwM3J2cQ?oc=5",
-      "published": "Thu, 03 Dec 2026 05:07:58 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "BSE shares rise 3% after SEBI approval for MSCI India Index derivatives",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSnphUVVMaEdVd2lGdHRkanBtbzAyWExibXhxOHZLTVhuS3lsQnNIZ3pTWVU5d1J3a2pJZlIyRmNUZEY2cVZJSWw0WlZNQzRJTDRCcW5zTU15cFl2LXJKQ2VpWlRWMVBOY093VF9KaUNDcnBSbF9CdDg5X29taDJoWDlKWGN4TG5YLW4xbWRybjlZSWhjOXhaLWxwQkdKTi0zb2w0VlJPWEVBcWFMeXJoTGxVR0sySnhuMDhnU3JENV9lUjQyM0o1em5UXzVOUHRzeHcybjRpbWxXQ05PdG9aZklid9IB6gFBVV95cUxNSHJpY0ZqTXJJdXhNZjJwTnZ3bkczaDQ0aFR1OUVEcWhhQlNhTGtoWnhtQkx6c0FUb242TEltQkttYjhXdHIxbzI0SUhybUxvdE5CRzNfQXVhdlZ3SEpTekRGd1luOFp3Q09jMlpULVVBaXFEZE9WM3hRN3lpV3B5cGFjc215NHVXTjlrMVNQMDlWSmc3ZlphaGFzQnl4TmxMRUdHUFF3V0R0VWl0dUhTUDF2cnVIRm56NTdBbkNIUTRWNUd3UGNWYmozUXNsbW5EQ1ZuX2tOd1FSNGpJUXNvNDlGRkEwcXJzUXc?oc=5",
-      "published": "Thu, 03 Dec 2026 05:04:54 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Jio And Accenture To Form A New $480 Miilion Joint Venture To Help Global Businesses Run On Autonomy",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVEEza2JtQnZUVGhVUm9XTWpfRkE3S1k0cmM3YWNqUDlRT2N4UWZfTlNnU203a1BRTV9mWF9tOGJsdWdpLTdEVF91RkJ1b2IwdEtJNHBQQUlZM1pTQVczX2xOLTFUbEJzVDBvN05MeVlZdmZpVkVkTUtIenVrem5Jbmw3T3V4Y1NmTU9wdWdSeXNpUlduVXFRaGFuNGRnb0pjSFE4MVNiSjEwbmtjdzNBOGZGcjFZOEZIN211dmNuQ2dnUEtjTjc5VFRWVkZxWUxMenhvNnlMMV9CZjlseGZCQnQxdnZhTzN1YTRuedIB8gFBVV95cUxQd2xud3JBZWdFdTVtUVpaUTBJS0ZqMmhSeEJXTEFJcFRfOHdFYzN2SHBQbEtwQXRvSDU0alo4bnkzSnlnT19IVjJHR0VRbGc4akZVN2d1UUwxc1RGZG1BSUhuMUdKRmVmZVRwSWJCSU5PSlVaZGtadjNoTWRERVFJOV91NVV2b1FGZ0MzN0Q2S0xSSHR3SGZRUjN1ZmJ4NmRERTZIeFE2UkxucUVjdFNnN0NjTXdmYk5CdVhTVnozaFdUSXJlQW5lNkI4SG9qQUFNM25oSVhpUkVnZU1pZWZvSWpXNm9BY2lEbTBFaUdramVNQQ?oc=5",
+      "published": "Thu, 03 Dec 2026 06:26:29 GMT",
+      "feed": "Indian_Corporate"
     },
     {
       "headline": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
@@ -549,76 +567,58 @@ window.DSB_DATA = {
       "feed": "Indian_Startups"
     },
     {
-      "headline": "Foodlink F&B Holdings Shares List at a Premium After Decent IPO Subscription",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbzRZQ3RoSWZLWWplbnh1U1VWSFFGN2RwZW4tLUtHZVZscDlGZGFXZjVlZFVMc0syY3E5YzJJY0xkb1FCR3AzZWdNUXBwdTFCTmgyQUVNRGcyWFh0alAxUUJyTlRkdm5maDl2SjlrVVpZTVEzVGRackN3bktyRkFZYi1nQTZoQ3lTcXpyQVBheko0WVpJNkpTZWo2TnJKMnAtVl9uRUpfSQ?oc=5",
-      "published": "Thu, 03 Dec 2026 04:34:43 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Open season: Editorial on the power struggle between Tata Trusts and Tata Sons",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3dsdHVUYjVTSVoxeUU2MDlfMUxmajF4Ymk0X21WcDRMaHVKYUotdkdYVXdsM2kxZnNQYmk2SGNtbDZfNnFXNFdLeDQ5el93YXJYaWNLbi03VFpkQnVyd3J0Q3I1SUZWa29EdWJVT0FRZ0xJNWZ6RmlPUFZsRURXcEdpVDFYQUcwaTV0RGtMWkVBNTVuRWs3RkhwcFRQYTU1RmlUdmI5VFg0bjZNeFhteGk1ZDJ6WFkxSGx3aklOdGZOVll0dHE3clZueWtFd9IB0wFBVV95cUxNZFVfTW1fVF95eDVrcktPeGVsZkpTOUZvVk1XTll1RGoxZlkxMHlhQTdGWnhVYkhyYzlUWWFyVGlUc253T3g2bEdReUdoRG1YRHd2YnpFajFnMDVTSDBJVkF6dzZlM1Rkend0YTh4RnB4dFpmX0phV3d0N1ZyWVNIclNrTXVxWW1PZlRSbnAzdGRYYms2QkN0cW5oZ2F2bHRWRDZZd3BITjN5LXhNSGVFTUdOOFRhbGJoU0o1dUJKSDFueG1UMzlqQl9SSHBuWUpZR3dv?oc=5",
+      "published": "Thu, 03 Dec 2026 02:59:05 GMT",
+      "feed": "Indian_Corporate"
     },
     {
-      "headline": "Peak XV's Rajan Anandan Outlines Five Forces Driving The Next Decade Of Innovation",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQUxYSkhnQ3NVRWhkYUh0aU91ZlVqZ2VPZzdCeEVsSkRsZ3QtcUNmbWw4TFh1dkxiQmNTZWFLeE8teTJHdmFtdWlGRXRsUXJneFBDaWVQMnhUWGtjRnhXV09KaHlReUhna21jbWNyakduMDdXSHVNWVIzNGdXMVUzREN4QUpaN1VRYkhjN3dyLTF1ejAwZlRDWU84TjhlNFVXbXRYbU1YSUpOS3ZuMEY2N0E5bmJHNEVSS0tRZUVUdUk?oc=5",
-      "published": "Thu, 03 Dec 2026 04:21:15 GMT",
+      "headline": "Petition floated online over Tata group structure and retirement norms",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc1dlS2h2cUh2eE9EN2xZMGgzR0lza05NZHBsaFZnNXA5a2FSZ0pIaFhDNVBVWU1pYlVhdzZPS1BxYjNNOFhwcE9CRlZvWnJoQ29aZDJsSW5aS0NnTF9sRXFfdkh3ZXNuTWVVZW5DMms1VlRXZy05Q1owZzh4ZXFHUExGVXg0Q3BXSnBMeWZmSERsTmNJRWRYWTJSd3FBdERlTHVoNjVvbTJwYThuYnpscGt4YjJfdlp5WWVvTmRTNVpmaV9TdE5yWGEyWnZ1VTVxUTBJekFR0gHbAUFVX3lxTE84MTJjWWR1Ym8wVFEyb2VXR1NSLTljVVQyamZkdXdkVTBLaFdzWGRyckpnRTliM1NKaEVtSHdGSEZCd0lFSHR0cEliekFjT1lPTndtczloWGoxWG9qUEZzYW9WeFhPNFVUVmV0RUowVEV0c1RmUUVhZEtRN0pKUWJnY21MVlBnZkVtV3ZrOFRyUVJWck43VnRHeVhlcy1tQm1YTENhRENKY3pjaE9USU94Q1NUQjJmUklueU1vY2FCZ3kxeDRpRFBYRHQ5OFJibVFVVmZmcmJhSEd5aw?oc=5",
+      "published": "Wed, 02 Dec 2026 17:34:44 GMT",
+      "feed": "Indian_Corporate"
+    },
+    {
+      "headline": "Capria nears ₹400 crore mark for India Fund III with SIDBI anchor commitment",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdFY3Uzk5ZDRvNC1iNjFRWmRKTkR4RExwZzVtYU0zQzVLMncxWmpreEhEeUpmTktIcXRyNWFDM2JNaHM0NkI1RkMtczdBUXpNQTVWRnJJZy1UQjNMNFhMMEpWZUc0MHY5OGtYUTlBVS1uRXpUd3Bsb1hmOHl1LWo2M2xwZmdzaFZBVjJDY0prc04wR0hhVHFvZXN4NU12UTlGalVwd1Q5QldXOGtqc0pVWndiR2Z0RGYyamx2RXMtMUcxZFJNeW04cVlDbnJ6a05OZHM4V3IwUm1EWVVGQzYyN25R0gHnAUFVX3lxTE1CQWVxOFpad3UwSG1VS1BVdW5ha3hKekxZVW0weV9pTkZjellmOWIzZlhaT0x5aWZxd3VRbHBjQWU1YUFfcm9UcWt0cGdIZUl6a1dfUlhRSGhnNzVMcWVpS003UXJTR1BwMGFnaFE4cVJIaFdEOGdnTHdzdjdYTzkwTGZTNFJfVGlkY3hZblFJR1d4aUJTc3lqZENtUnBfNHhPN1NRNDlJWnd2eVFLSm10UGZzT05EUGhEY3g0SEJJc0lwbDdKbTQxMXUtUU9Td3pxZzRtR1ZDNThlTFNvaVFNTUhVNHgxdw?oc=5",
+      "published": "Wed, 02 Dec 2026 16:30:08 GMT",
       "feed": "Indian_Startups"
     },
     {
-      "headline": "IndianOil (NSE:IOC) Board Update: Dr. Sujata Sharma Steps Down Following Completion of Deputation",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPemxxUENTX2E1WlNmWVR5d0NkYTBHeDVqUlU3cTBLYjU4RFV5SVhISGpMb2ZmRUU1WENoRzFWQXdpbUY2R1UwbEd3Q09HNWZxTDdGV3FOX3Z0UmMxdmRNV3h5VkVqOFFtMDdOdHozbHdJTDJJd2RCaFUwUVB2Ti1SQ1RGM2hVby1nMTBwTWlaRndGVzlXSVFVVXh2VV9QTWMyaDNqNnZFS2lUR2huUHRmOHgzUlZQOHR4ekpmYmRwNXlJRmJTemF1UDhpOHJJOWhPOXNyOXd3?oc=5",
-      "published": "Thu, 03 Dec 2026 04:21:00 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Who Is N. Chandrasekaran? Tata Sons Board Backs a Listing Plan",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xMTlxRjdQTEhnOWtCbUQ5NlpfM3Z5NjJpWHVoT19UVEM0V2U5RmY2dGFwb25ZdFI2cjdiQzdXd0ExQm40dVZVbDV0RFd6dm55ekl1OElfVDdFU3BzZVVXYnRsTjctQjA?oc=5",
+      "published": "Wed, 02 Dec 2026 16:29:41 GMT",
+      "feed": "Indian_Corporate"
     },
     {
-      "headline": "Stock Market Update 3 December 2026: Sensex, Nifty 50 Trade Higher After Market Opening",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1UxQWFTbW9CQmNvQzNSXzE5dEtVNExWQWpxUGx5X0xTemtQbllLdU5EYllvOFhCMzkzZEFOSWYxMkdtYlhlLXdWYi1xemhoS013ZnZtTDBpb2hGd0JKQVhIeHRob2Rpa1FKall4c0NVWXlNRHBNLUc4UFd2SS1sQXFPcVZQaGVSOXNBQ0hZckNsa2VfbFE?oc=5",
-      "published": "Thu, 03 Dec 2026 04:20:56 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Affirmative Vote v. Casting Vote: What The Tata Trusts Suits Mean For Shareholder Agreements And Articles",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObVliOXpndXF1eDRfRUtQcUdlMkxpbTJMeFZZSWN5dWVBaTYwdHdKelFUeDFmOXV3WU1uaW9aNzlWcUVxX29xRVJnR3FrdFo0c0V1TFhWQk5IbGI0UzA1OWk1TlZjSEROWDF5TWQtSUpZU2xZX3BzNVBDY0wxcVZQMEIwOTRKRTg0WHFkTGZWUzJHbkYwSlc3T25rRE5BelBtQ1hMQ2xaS3V0WDRYQldta1F4TmFxenRZUjlUb2taYnRTS1h1bnFRTFJvZGdOdUdNUkdyLWxSN1RfZ0o2R3l6VVU3U3JEbDg3UzFvV1gxaF9BdnZyWWFwNmRITWp2aVdWOGc?oc=5",
+      "published": "Wed, 02 Dec 2026 15:24:23 GMT",
+      "feed": "Indian_Corporate"
     },
     {
-      "headline": "Razorpay files updated IPO papers; posts Rs 2,408 Cr revenue in H1 FY27",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb2Jsa3VaSHlIZmFtRnZZQ2ZlQUVUREUzUDFBYmVjdXZ2NEVMZkdKc3lqN3Iya2NlOTVyT0t4YjRvVUxnZ253UWYxZkUwaXNnb3ZEemstMTZ0Mkc4dU1iMFdPb01pcHZwU0FuWjd6TGNoYk40MTdOVEh0TDAtZTd3ZktnTl9kLUY3ZHZsQW9rUHZ2U2I3Q0JIQXd6Uzk0SGp4OWVnXzFaa9IBpwFBVV95cUxOb2Jsa3VaSHlIZmFtRnZZQ2ZlQUVUREUzUDFBYmVjdXZ2NEVMZkdKc3lqN3Iya2NlOTVyT0t4YjRvVUxnZ253UWYxZkUwaXNnb3ZEemstMTZ0Mkc4dU1iMFdPb01pcHZwU0FuWjd6TGNoYk40MTdOVEh0TDAtZTd3ZktnTl9kLUY3ZHZsQW9rUHZ2U2I3Q0JIQXd6Uzk0SGp4OWVnXzFaaw?oc=5",
-      "published": "Thu, 03 Dec 2026 04:20:03 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "India's agritech funding falls 45% in three years to $323 million: CII",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSWlXbmRsbDdPOWpULUwzcHpLVlBEd3g4RWRPR0VJRHBfOWR3dWVEYVZSSFlYNHNtckhtYWtqQlpyVTlocmhFX1ZZN2xlT05ZR0ljaU4zZ0RDU3hCN0lvVWZtNVJCR3R6MzF2ZF9jbkxpQkIwa1hoTmE5aGI1NVB1QTZjcGRBMlF0Y2t3V0xDNVQ1OWFzZFdOZHZva2ZDd0tVamhnQW8tajdBSXpmUlZELTFoYW85SFZMVlUtMzZmRVdfSzhIMWswcmdJN3BLZ0xmS2tGaUYwbVUzd9IB3wFBVV95cUxQalg1RGswaGkwS0ZrSVJKTjI0RllMM0Jvd0ttSnluUU1HTEc3eVAyNVE3YzlJSXk3MUY0RHBpWkJCUklCdXlKTUM1dE5ma05MQWRKSnpIb21KdzRGeE1saDU4dFdVeF9WYU54M185LTMtR25IcHZZZ0NVdDFYRFVvVmlnS1h0d1kwSW05aWpPSzF4cHlaUHF6ZjRxamIyQlFHTTltSkVoSjg0N1pPX2pYblJNUkVZalRmbUF5X3lDSkwycjlJSlhYYXJqbDJfZlhMTlZpSS1jRHkzU0NheVdV?oc=5",
+      "published": "Wed, 02 Dec 2026 15:06:15 GMT",
+      "feed": "Indian_Startups"
     },
     {
-      "headline": "BSE receives Sebi approval to launch derivatives on MSCI BSE India Index",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR055VjZCQVZCVlc2dVJydm1uZ2hiWXQ2UXZEeHJBUFVVNDlRT1VERzZrb3Fsa19IQ0IzTW1NX0FIcHZQMDJhaVNOdW9NaGQ0dFZhcllNV053ZW5lX2dOMm1fS0s3TzZSMmNiTkZJTDV3cEk0anlBZTVMa0hnekRJdjh1bXZfSEpGWnB6VlRTZjQtbTZaRFNxRW10dm50ZnNv?oc=5",
-      "published": "Thu, 03 Dec 2026 04:08:14 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "From Character.AI's Crisis to Rocket New's Shutdown: A Look Inside 2026's AI Graveyard",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYnZXWkRRSWZRS2FiWmxFdnphWGZndjQyS0xESzBzYXg3M0RrcGR6cWYxdlJYaFhvOEpEQ2ZlVnBoUHRqdENKNlJKQU01VGJWMWpMX0lTNGZyYXVTNVVrcG5HTUlVN3ZqSnlrN3JDYVF0RGhCWW9HTEpFeDd3YjhlbjVCZkJFS01mdjZvTERuZlB2Mkx2WEdPOUtfcnhBQzBnOTI2TkRFUkwtRzYtanJhZTZwaVJkNUVrbGZNTGh6M3ZCV0hDV3Bz?oc=5",
+      "published": "Wed, 02 Dec 2026 14:00:00 GMT",
+      "feed": "Indian_Startups"
     },
     {
-      "headline": "BSE Gets SEBI Nod For MSCI India Derivatives, Targets Rs 1,000 Crore Daily Turnover By 2028",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQkpQcEtSYTVPcWpCc2phMTlBV2g5QThyaExZcWtMenZ0RlVZaDRTUFJxdC1KcVBJSjBBSVR5eEE4NTBJa0JWYXYwN2JzN0pqVkk5T014MUx0M25XeFJDOXlsbkxLSEtZZGxwWlhUT3VSRkN1QVZpYW81RHZDRHZhZVZSbWNUMnJJcFQ5Q1pXZUZaOEFnWjRhdjIyTlJ1bnZqeURqNjV6dllsYV9LYjA1cmoweVRZNGlxVVpReDNSaGhqX0ZnbDF1NllZVmZKVmfSAdcBQVVfeXFMTnRiN0pvOFY1VndGLUtOYlh5UlhJYWczTzlOcktuZlZReFdMVmw3OWg5bkY1MFk4aXhQVW1SeU9qZTBpdWRyaGdobHBKQTh0VldKZ09mcHZiYnNyV0ZrZ2RmU2Mzck1Ucm1JQ1hNN0Fnb0x2YzBIaDE3VFg1X2QtQ0l1bzBwQzVMRlJCbnlqMzJqY2xtamMtQ2RLUXdqaUptWGJEcGxRZzZ4LWJla2pIU2YwU290RnpHRlBPQ3Y4VWJURzFPMDl2X2UxTnF6VkVGU2x2Y3RiUWc?oc=5",
-      "published": "Thu, 03 Dec 2026 04:00:38 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Tata Group Stocks Rally as Tata Sons Board Advances Listing Plan, Noel Tata Dissents and Air India Gets Rs. 23,000 Crore",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZlFJOG01ekJ5TUQ2c0o1MmZKR1YtSmFBRGotYi11UnpWbGNFUjBDUGxIMjdvMGJhOUlwRWs4LWpZSEdGak9yYjVNc3NWeXVNT2tDMjVyNUZQcXRUd3JPWXAzeVRMckNaamFNSEdXZFl5TFNKUmZFMU10NEZvZWdUMlRmT0E2eGVqQWpVQ3VYZ2NNQUNXZ2wzU1pSLVNma0dqeS1FZmp0N1laN2VUaXA1d1RSWE45TmlHaXYyRVlad1ViczI4R0VDUGFQcEtvbWtScUd1TC13VG1ZRkV5VTgtR1MzMHJWYXljQ2ttTUl3VnFvUkFuOVVqbEgxOWNOb0NWdnJmTlVEeDkzYUky?oc=5",
+      "published": "Wed, 02 Dec 2026 13:44:47 GMT",
+      "feed": "Indian_Corporate"
     },
     {
-      "headline": "Stock Of The Day \n\nBuy BSE Futures:\nSL 3950 Tgt 4035, 4070, 4100\nSebi approves launching of MSCI BSE India Index derivative contract \n\nBuy Cyient Ltd:\nSL 1210 Tgt 1240, 1252, 1270\nReceived a big order from Europe Telecom company  \n\n#StockOfTheDay #BSE #Cyient #StockMarket #BuyCall #TradingIdeas #ShareMarket #SEBI #MSCI",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeElnYVZJWmxaelk1Slctbm16TmRRN1F6RDBma1ZqaDhLTzZnRlBZTTF4czJ5RVoxdFZ1NHo0djZvTDFURFJDN1dsakRQZW1BMW9QNlZWbWtRSEdBY29qQ3JaQncyQU5vM3RaendOZk9LUzQ3TS1oN016bW5SUkp5UFFPaGFOTEowMGpPNzJxRElwalp4ZVB0WnVwOGVTSTAwZTdEY01kdkR3NjcwOHNWcy03SDVkeWp0LS1BLVk4MmlkOFBRbnBxR2R3VmNRNzBvSTRYZEt4Q2lLYk1oU1RYc0RB?oc=5",
-      "published": "Thu, 03 Dec 2026 03:55:29 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "Stocks to Watch Today: BSE, Jio, Happiest Minds",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeDVXdUREUnpIcmVEUHJYa1F5Q0JzdnpQc3NxcU5fS0Q3dy1qc0dZOEhhYlNsMmJqLWlyVTFzNnhOSkk3dkxaeU1uRW5KbVZmQzE1RUFjZkw3bXlLcU5WTkJOakJmMWdTT0FpRWh1RkpVdUhRcTN5X2p4OW5VZDcxeUpVZHRqU1ZJWU5CVmpWUW9xalVyT0dscnpaQzRYVXFoUWZrMl9HTEE4TTNQbUhzcFQ3cjg5bjlHMnVtNlZaaXNFeFRyTE5PZWlKa2ZmdGNzbDhQcXo1NDZkV0trX185SQ?oc=5",
-      "published": "Thu, 03 Dec 2026 03:47:49 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "SEBI Warns Indian Investors Over Losses in Overseas Stock Accounts Following Suspected Data Breach",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNVJhNlFxc3NpT2hlR0VCZkhZT19QVWpvU2oyNUxVNVh5UmhhS1NYY3h5TXZCOUpDc0lyZW5yOHZrSHZNRGlNUTJ2Nl9pNFRHaXJ3ejhlbG9fc2FxLXdmQUtmSElPV2I3ZnYzNVctNnNFM0REUWlYWnl3REdremIzdVpNNkw3eUFxd2RQWW1oNFZMbFNIa0dmTVU0Y1lfeExDeUg5WVZDcTRRLUNQM2dsRmdnT3oxZTVET2dELVhxSTJSQmpVTmVtcUFsNHd0YjhoQ2F6X1ptUFU?oc=5",
-      "published": "Thu, 03 Dec 2026 03:43:24 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "BSE gets Sebi's nod to launch derivatives on MSCI BSE India Index",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQl94U1hPY3U4OTlFYlBGZzJ5NGpwY3ZlLVdoY21HM2N4UGl4eVc1WXo5aDFLVk9ZZlBCcUVmaUY4SDFzd25qQzJ1MXh0OE0tSFhxS0k1b1p0OVRBX1gzWnZpbWJMU25Xd0F1dDNJTE9GNWVMd2drWFZhbHotLThsMUJSMGl4ZERRM2ZJLS1Pd3lhTVJNSDRxdUNPNUNzRFFWOWxGcmtlenBxWjdsT3NwZ3RUU2M1cjdlMWZxVmJlQzB5TXQtdHJNYW5lUdIB0AFBVV95cUxNUG96NkFuSnFJdkR0NjA3SlpSMU9ITjl2cEVBMFYzZmNGMm1QTmotck9uaU1say1IelZZbld3QzI1d2FFM1hPT21JRlZjVHVSU3dMaWhtTzljLUl1cmR1QUR3VnFBTTRrWGZCNUI2QnR2RnBZMHpxNVphRlgtSldVWG45aEY1MndBNVZ4U21Zb1BaMTVNOXNKaWgxcHdzNVVTQWVxVGk1Y3VuTE81c0pUR04yZFRSSzBKQ2c0SFFSdFhwSDMxekZGX1A2bWhPRUo1?oc=5",
-      "published": "Thu, 03 Dec 2026 03:24:21 GMT",
-      "feed": "Indian_IPOs_Markets"
-    },
-    {
-      "headline": "Top stocks to watch today: BSE, Jio Platforms, Paytm, NTPC, Meesho, Lenskart and 11 others in focus on 3 December",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUWNtdjdyc1liQnlwbmFjX21oNlRZVTZDWmRwM0ZBaDZQRWFsWUtLM19VRTJxc0N4ck5DLXhzZU9xYVItUkptbk14M2xwZ3BKcEtuZkFadkVLenM2VGdPQnFDZG5QeG54VUxjcFphZUw2M1hmMVZxdVU4RTJLTkNfYTRDcVRnQXV2eHVzNi16SnV2Ukd0eFJWbVhIQjNSZzdzNWpxUHNRNDEtNm5vUS1yX1FfWXQwbU5NV3BrZk4wXy1WbWR2NDE0NmVuUWFNSldVSGFocDNDNzBadFh1VzlIazdoTHNJb1NmY0pNVWxjT3BkeFBIYTRyTUVrUU4zYktEX1VVSEtrNTPSAY4CQVVfeXFMUERxdHlNWU5RRXkyeTg0ZEgzYjJaeFphWW45ekVrRDJFY3h2bDI2LTdJWGUyQ3dtd2RkZnBKRk9lU25tcURpV21SdTdoVnYwa2JVVjBUNmd5ZHFRYmwySTYxNVhZSHd3VTlubXhyRlNVU0FKNlZmYTRVWFkwSnp6djM1b0ZwUVBpdjlqODg4VTZxYjRtbmVqX3pnYi1Ua19wWnE2c2FrQ3NRQ3p4bXVtaXJxRGdKZGc3NmZub20yd0dnMlF5TmNOTUhRVnBZOEpLbTBOTEtOX2E2dy1rYWRVaUM0RkpiTE12eUdyVnRkUC1uVDdadTRhcnRhUnhBMFIyeE5YSkkwWV9wUldLcEtn?oc=5",
-      "published": "Thu, 03 Dec 2026 03:14:19 GMT",
-      "feed": "Indian_IPOs_Markets"
+      "headline": "Tata Steel Scraps ₹28,000 Crore Asset Sale to APL Apollo, Reworks Deal Terms",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR1R6bEtKN2JmVG5nTnJfYzJGaVpOSXZZLXZJU2RqS3ZSM2VHT2t0UVVuVlhOb1Q5ZHVJbmVkb1pZcUt2dkYzZllCbmVSa0ZzU1BRcFpJOFlrMEJQdzFpcUNXcmQ4c2M4UjFkTldQWHoyTU5XU2s1MjNSRHJZTG9YWTExbmFNNm84X3Vfc0YzU0lreERaZkZKOGswdUhKT21uTmJraF9YZmZTSHI4cGpMUlJTN3Qxd9IBwwFBVV95cUxNMHp5RU0xNFd5c1JVVUFwdWctOHYwd3lZclRHZzVrd0lUS0dJQUVqSWpHWUJEQXNtbTVSam1sVTFUSEh0THVmOXVmYllsbWJpbERGOHpwNkMwZXA1VEdNNG44Rkw2bmRHaVMxaDdPdzhIMnh2NVJfRDd0Wk5qbTFOUE1OMHRpRlR6RFN1Z0toUHZXNzR6aVdVX2tCMlliN0FnaWpsNzdnQ3NRQU1oamhkWGRyRExuWC1hd0ViajhKR1A2UkU?oc=5",
+      "published": "Wed, 02 Dec 2026 13:22:08 GMT",
+      "feed": "Indian_Corporate"
     }
   ],
   "history": [
@@ -11151,8 +11151,73 @@ window.DSB_DATA = {
       "headline": "Billionaires Evade State Wealth Taxes Through Strategic Real Estate Purchases",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHRTZ2ZvcFd2T1MweFJleDhRLUxhTzhjQ0JwSlV5dW5nOWdwRHdzNnVJQWhVdGV4RmlpcXNWSnJyY2JzNXJ6WWlYZDZZaFp3N1g1RGdmaFo0SW1kc1pOaVR1d0xUMlNEU3VZR196cmU5cDhCcUR6eGdOSFdDT1V0VjRTSzd1OVR3NmFPZTZrODM2UjZReU4wa0Q2c1dnWEVITXVrd1dQQlRYVU4y?oc=5",
       "date": "2026-12-03"
+    },
+    {
+      "headline": "India's Startup Tax Playbook Clarified",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "SEBI Mandates Instant Settlement For Top 500 Firms",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcWJKcU1WM1BUV3ZZbi0za2JiR3RKQU9xbGJEVGJIZHJ3OHRBQmw0WEctOERSTlVNQUhuUUFRamw4aEE3N2tCVlVMR29ZT0djNDM4TUpZeGRMUXo1V1RXYm43d293SVV4VVBqVjRvSV82Z0k3bThvX0Q1NEtnVUtldl9uX1g0cFJfQklIb1VKM0dTSXZ6QWRlSGFWdnVqN09KN05EZDdFS05CZVlScVNnbzI0Y0tjZlQzQ1BPbGVKa1BPTFpEV2R2QVhKZ3d0cV9BcDZfVnNNT092Y09V?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "Tata Power Wins $5 Billion Renewable Contract",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOWEVvMWhSTk1UeHBwdjlHLTBlYXNDUjNXWmkyVmlsZzNOaXE0VE45MnZXY0psWGtwTzM2UW81My14WkhlekY2bjhkS2QzWWNSOFNhcjNqVGVyYmxFdHFWd0taZXZQUVNwVmdORWlKRktPS3RERlMxRUh5bUFJLTliQ1VzR21hTmRWZ2IxVFUycUxSRlNuTy10ZVo4eXNHaTVmRXAzbFEtMlh3MkxLbTNzd1B1TWppNm8zNk9PRk1PTEJHanlWdFpxMUZuUHZKeXEyRWNsN0tCUWxReGNZV0pacTBqZU9TbERDcTVDN2dNS3BTdzA2ZXE3TXQ4ejd0VVNBUHB0SkRkOWo2a0VDczFoSUpsZ01Vb0FNWF9PekVhZUpVQkxYcF92c1lBSjRIM0JqejlTakg0NjhPbHBLWmFSRjBjZ0NqOGVPM1gtUDNmM2hhT2NhSE80TNIB3gJBVV95cUxPLVZmY1oxZHlZV19GRUNDRjE5R3V5bHpfTXBHLU92RDVKMWVXNEUzNF95M3diV0g5Z3pybEZKOExTTG1NaGQ2SFVuMy1uS295b1JtakdGR09ORlBQWnlSQjBMRk9kU2lmRUN1dl9scmVSc2xqRHczWUkwU01TNFdsWEtlcDBNb05XQ3pNVzBZSk9EY3dIQmhlMFlPRHlKQzdXSkFVQ0ZQeXlVSHcwYTdvSWgzWVlnaEtYR1llWGRSQ3F4ZHp0MHBiWE41d3VJMWNjODlSVkJpLUtzQXRkTzZreDFrSHdQZUd3SXBTZlQ3Q3ZLZ3JkYVBueTlNUUw1QlhwbF8yYWs5T25rMktlUXJjQ3BhM25sbG82MjVHbHlSdUM5TUhTejVwM3NWZnQ5Zm51UzdNLVoyc0tfWWhWZU95QVh6VnM3VjZIWlFLVkE5Z3ViMmItUmJ4bVUzQXdtZw?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "SEC Approves First Tokenized Treasury Fund",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGd1YWlYLWZPdTFKUEZhbV8zc2xNZHZwRjBpSjlyaThGY3hCUVNOaGRrYy1nYk1pN0VycnpWY0JhYkU5UHZBMm9wYTBhMU9PYUpzV0haYVhYZnh4QkNFTXlUUG11cklBZUJpMHVSeHdpaExBeVBEZWxfcnU2Z1RKNVNzZldkX3NUZVNIQTBqaU5zR2lhT292TkNyMlFUOGFTN3A2Rk5CT2JJQmZuWlNaTnI1OUZSQktISUN4aDRBTVJ5OGt3UWxKcWFQNjJzRl9OZHJvTmNWUlFZUQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "Microsoft Unveils Sovereign Cloud For Europe",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZOEJoTUkzT1JjQUJ0OWEtVGJudFZXb2JLeGNBTkx4SXhfSkJOX3pCekMtTXR5RU9raUt0N2xiYk8tMTRNYzFVNnhUUmJWbG80TkpIcF90eGhhS0xhU0Q0VHJtTjA5OGEyNlR4N3kxM1Bjd2ZYOU1n?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "Reliance Retail Launches Autonomous Delivery",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWcyd3ozX2NfWlpfQjlLclk3VzdSeWo4U3FRTWIwazVYS2pmYlVQOUxQcjBvaUgwQnJyUTNKRHdNSHdDQV9McDMyOTBhU2RtaTZFelZ6dWllVzhhQVhQLW9kZ1dXU1VUSkk3M0s0Z1dSLXZxZFJsTEZwdFFJSm9JclB4MEpPSmJvdjdncW9Qb00wbFhRTkd2VXNNRDJYNldtNVhB0gGrAUFVX3lxTE5XZGxGcE1zNUdNYTE0YWYxMDRmNHRTZ25qMy1EMkZIdWdfTmxJcHB0N2lBNnA1OC1zbDdqWWlEdGtEYXFpWko3UTZ4OHhvc0JsNmtpLW8xR0lsN3ZBd29tN3NlVEx0ZlpFaS1ja19rX0xqQ2xPcnRRSEprNTVQVmloQXQ0bXd5RDdOaS1xbTduUXRuWl9rZ2pQREFVYmlwd3ZsR3ltXzdTazFWSQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "Ola Electric Solid State Battery Breakthrough",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcXFuVUY5VlRkVlVGeU5vU0EyUXdxMHhwbGxYcTVyQXE5TEc0TC14S3BPV3RjUWM0MDVZUGpTZHRTNUY3ck9JemRSQlJnYkptQ0N0U0RKZGVSdmVULWhTUmgwU0J3N3hiMHZOUFN6MndmWVRoMlFOT0pCQWNXQlZ6SlhVTDJjNHhTM1A0dnJPMHV4Q05WUEg3UTZsT0tBV0RW?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "Zomato Board Approves Expansion Fundraise",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0VscHdxT3Y1YXotSjQxZkZUN3RYVDlUVkVKQm1CekF2U3VPbnJsakNsWUpBVUc1VzIxV1l2ZnlFZE5lSUJ4SW1faWFjd2tRcHNnVFV1MjVKV3pUb0dIQkhKT2xSNkZock56TW92ZlBEYmRPQlVTZmlRVlRSMGFEcVlRY29mSFBlYjA1dTNDTFg2bmRJVnNvVzNUQjRkNTN3TFdTN0dGVS1QNnc3aXFzT0d0WHBWcnfSAcQBQVVfeXFMUHBHSUhPX296Q1phdGVoS2R4U3plb1hFOGg1R18xUlY2dTlsUG9nakFNcDdkOFB0VUZoSER1SWZVd2RMRmg2UUR3Wk1mZ1VXT3B5UnNvR19TV2N6RGgwMmVQRWU2Mm1oSE9VZHZyQ3c3dEQ5ZC1WR0Z6LW9UanRNR184ZFNiUHNXeHQtSzh3UVQ3b3ltYkpURktqXzlPRk9jQW5HSy1DTzh6eFhzX2k2RUlxQ3U0akZtWkRxeW1Cc2xOUmhRNA?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "OpenAI Secures Record Compute Deal",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRXJSY1lsOVJmV2UtTHktbUNiZHpuSF80bHRYb3cwTTlnWVFoTUh3MXVpN2lIMFFEY3FxWWNEeXo4ZWl0NFY5eTNVVlhycmlrNnkzQkFIVV9LYkRyMHdaS2xKR0lBRHE2OWh3bXA5b192cGpadnZDNGlrYzNhajZMMWoyY3U3OE43VWpHTFMzNXExSW9aX1RyeWZlTEFYX29zOFpJV1VkTm9tWXBwb3p3UEJJclNvbWNmd3BxaHhKVWllZ1p0Q3JkWUh4MWpTUjA?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "Meta Bets On Clean AI Materials",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQSTB3aEpWSjg0bHh1MDVjbnFMOW54b09VNkVaS1BYWDZIRF85NjNTLUU1eTVNclRicFhaUi1TVlI5VDlqQ19JMlB6RmdlTXptMHBzMV9HWDdpRklkeU9WWXlFSlFPMWs4ZHBtSXoxeG5RU0h3UHEyTlhMN1p4TDUxeWNrQ2Z2RWpkLTZ3aFg0aHhXUVk2VW8xZDZHMjExSG9qMnczaWhlcF9uNXFKRDRZMU16VXRoTmxQd2NBYWdTMFNHNDB0Wkw2ZGhwSGh6UE5OOUxVNmNjZ2k5SV96eHYwRXAtX3FJZUlJZzVGZzg2R0t1Q05lSEFyc3hTVFNTUGFucHEzd1Z0MzluOUp4aEkxNTIxaFXSAZoCQVVfeXFMTTdySFhDb1AxQmpmSmgyWk11bDNZMkt3Qi1fRm5fNzBmUUNNVUVUVmc0aWc3TmJCdloxb0otZ1VNWGNfcWFGdExQRlFzbjVldnpPM1U4X1pNcEtGM2oxTFlDclVITFR0LUw4SG0xazF6RkFwYkdyaXlkSHBoUzhJTWVuM2xwdXN2aC1EandnTXlhbTFWc1BkMlB0cDdsMFVxcV9ZVUUzQi1xZFFST2N1MmtocTRqN2V4MHhYM2lxeFZlbndSdXNFSFJDSi1vM2xacmlLZ3dfaTRSY0lrMm1HRXRhSTNTUDlqR2dCSnhWUnczWWtsSEtKUjExRUQ0UXRDQmctVUJIeWlqXzZsTlVjMk5PeGlWblBmYUhn?oc=5",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "Ninety Percent of Startups Fail Within Their First Five Years of Operation",
+      "url": "https://hbr.org/2013/05/why-startups-fail",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "Tech Platforms Become Monopolies With Every Single Additional User Who Joins",
+      "url": "https://www.economist.com/business/",
+      "date": "2026-12-04"
+    },
+    {
+      "headline": "Billionaires Evade State Wealth Taxes Through Strategic Real Estate Purchases",
+      "url": "https://www.wsj.com/personal-finance/taxes/",
+      "date": "2026-12-04"
     }
   ],
-  "latest_report": "DAILY CONTENT REPORT\n\nDate: 2026-12-03\n\nTOP 5 BREAKING NEWS\n\n1. India Central Bank Digital Rupee Surpasses Ten Million Active Users -\n\nCategory: CBDC / Crypto\n\nSource: Economic Times\n\nWhy it matters: Digital currency adoption hits a massive milestone. Over ten million active users now transact using the CBDC daily, reshaping traditional retail banking.\n\n1 Line Summary: India's CBDC crosses 10 million active users, marking a major milestone in digital currency adoption.\n\nCaption Hook: Digital rupees just conquered a ten million user milestone.\n\nSuggested Thumbnail: CBDC HITS 10M USERS!\n\nVirality Score: 94\n\nENGAGEMENT TRIGGER: India crossed ten million CBDC users without disrupting physical currency demand.\n\nQUESTION: Will RBI completely replace paper cash with CBDC by 2030?\n\nSource URL: https://news.google.com/rss/articles/CBMikgFBVV95cUxOamVVUjBtY0ZMd0QyeXhHS281bE02VndXV0x1Y3ZKdFhhUXFpSnZUQ3hUZEtYZDg3TWdITi1hd1NZQjJmVmZ0MEw4VzkxRTdXeHJtaDRIVGFwaDdqV1FRMkczQ19wc0JVNWdORmtPRUo2Y3FadTVGQlJVcjRfcGh5bkRhZWVQdXZfN2w4bnFKZENtUQ?oc=5\n\n2. OpenAI Secures Record Breaking Compute Deal With Global Energy Giants -\n\nCategory: AI Infrastructure\n\nSource: Bloomberg Tech\n\nWhy it matters: AI expansion demands unprecedented power resources. OpenAI partners with major energy producers to build dedicated next-generation data center grids.\n\n1 Line Summary: OpenAI locks in a massive energy and compute partnership to power its upcoming AI models.\n\nCaption Hook: AI giants are now buying power plants to keep servers running.\n\nSuggested Thumbnail: OPENAI BUYS POWER PLANTS!\n\nVirality Score: 92\n\nENGAGEMENT TRIGGER: OpenAI consumes more electricity than many developing nations combined.\n\nQUESTION: Can renewable energy grids survive the massive power demands of OpenAI data centers?\n\nSource URL: https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2JRRjF3d3U0dE41THRORzUtVHVvczRxTzh6SnhTR3NjR25GTlVaYjUwYW9seUpOdGZ3cGIxVVA4Y0VwN1RUSzNfb0xYRTVHTWtLR2lLZ0lITFlFZy1kY29zb216WG1tOEwzbWtfNS11VkNCV1FoQlhGTDMwbEN0bU9B?oc=5\n\n3. Reliance Retail Launches Hyperlocal Autonomous Delivery Fleet Across Mumbai -\n\nCategory: Retail Tech\n\nSource: Moneycontrol\n\nWhy it matters: Quick commerce automation cuts operational delivery costs drastically. Reliance deploys autonomous delivery bots across major Mumbai metropolitan hubs.\n\n1 Line Summary: Reliance Retail rolls out autonomous delivery bots to dominate India's rapid quick-commerce market.\n\nCaption Hook: Delivery drivers in Mumbai are about to face robotic competition.\n\nSuggested Thumbnail: RELIANCE DEPLOYS ROBOT DELIVERY!\n\nVirality Score: 90\n\nENGAGEMENT TRIGGER: Reliance automated delivery fleets will eliminate thousands of gig worker jobs.\n\nQUESTION: Will robotic delivery bots succeed on chaotic Mumbai streets?\n\nSource URL: https://news.google.com/rss/articles/CBMivAFBVV95cUxNWklqeTBaZFI5cWN6ODRJbkZoWjVPdThwdWFfUjBWS095QkNhb19ZR1NKUzlOaTB0LU5vYmt6ZXR4aXB2bFVVQXpQa2Z3Wk9zVFNJYksxTHBtM0l1aE5jZE4ybVdsd1Y5QzdyY01lLW9DaHNKb1MwcC15dWZDUmx3LTdqZ3JZWGZpSzF5amJ2UjluSU9BTU9iUl8tdDg1V0VWTWJXQ05aOHVVMXNBaVZUNmZERjVMMENBcThUUg?oc=5\n\n4. SEC Approves First Ever Tokenized Treasury Bond Index Fund -\n\nCategory: Crypto Finance\n\nSource: CoinDesk\n\nWhy it matters: Traditional finance and blockchain merge at scale. The SEC greenlights a fully tokenized treasury fund, opening institutional doors to crypto rails.\n\n1 Line Summary: Regulators approve the first tokenized treasury bond index fund, bridging traditional finance with crypto.\n\nCaption Hook: Wall Street just tokenized US treasury bonds on public blockchains.\n\nSuggested Thumbnail: SEC APPROVES TOKENIZED BONDS!\n\nVirality Score: 89\n\nENGAGEMENT TRIGGER: Tokenized treasury funds make traditional Wall Street clearinghouses completely obsolete.\n\nQUESTION: Will traditional banks adopt tokenized treasury bonds before the end of 2026?\n\nSource URL: https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUJSaEY1S3NKX3RhU3hjdzR4UzFGX3k2YmJHOHhXTUluN3BxYlE4dXAyQV9YWTN1N3drNVloOVg0VVlBZy1JcGhSTDAwcmdyWEpRUWhIZzFkdEQyYlBmb3B6cHAwd3kzaUgwU0ZvMzVrVjFONjQ3Y3M1SjJFRVJNaXJtU0owOUdacTQwSHdkN3dPcGxGQmpHZEdPRzQ?oc=5\n\n5. SEBI Introduces Instant Settlement Framework For Top Five Hundred Listed Firms -\n\nCategory: Markets Regulation\n\nSource: LiveMint\n\nWhy it matters: Indian capital markets set global speed benchmarks. SEBI rolls out instant trade settlement for major large-cap stocks, boosting market liquidity.\n\n1 Line Summary: SEBI mandates instant trade settlement for top listed firms, revolutionizing Indian market efficiency.\n\nCaption Hook: Indian stock trades now settle instantly with zero waiting periods.\n\nSuggested Thumbnail: SEBI INSTANT STOCK SETTLEMENT!\n\nVirality Score: 88\n\nENGAGEMENT TRIGGER: Instant trade settlement by SEBI crushes traditional brokerage float income models.\n\nQUESTION: Can global brokerages handle SEBI's instant trade settlement mandate without technical crashes?\n\nSource URL: https://news.google.com/rss/articles/CBMirAFBVV95cUxNazdVYVluVnM5cTVnZlY1RWVIX3pIVHo3d2xzUHNCOFliZEFiYzhCWEsteV9rWEdsT3RwOTVyanQwMkZYbFViSmdsN2JQYTh2TC03Ykc5bld5NVQ0eHdnUG9ON1RCRS1haEdUaGVUeG5pVUViLUZzRzVZbUY5RXhBYWFrQXE2NjFIOUc4UUJTTnJ0RGJ1bFd6Sld6cFYyU1BBNmI2aE5rX19PTUl0?oc=5\n\n---\n\nTOP 5 BUSINESS STORIES\n\n1. Tata Power Secures Five Billion Dollar Renewable Energy Transmission Contract-\n\nCategory: Energy Infrastructure\n\nSource: Business Standard\n\nWhy it matters: Green energy transmission requires massive industrial backing. Tata Power wins a monumental contract to build interstate renewable corridors.\n\n1 Line Summary: Tata Power bags a $5 billion contract to construct interstate green energy transmission grids.\n\nCaption Hook: Tata just locked in a five billion dollar clean energy monopoly.\n\nSuggested Thumbnail: TATA WINS $5B ENERGY DEAL!\n\nVirality Score: 87\n\nENGAGEMENT TRIGGER: Tata Power green energy corridors bypass traditional state electricity board inefficiencies.\n\nQUESTION: Will Tata Power complete the $5 billion transmission grid without budget overruns?\n\nSource URL: https://news.google.com/rss/articles/CBMinwFBVV95cUxOTFE3ZWpxVEYydXpLWk56TjlndXNlR1ZKa2FnMUQ2TFBxSzRoa3B2T2dLQm9lTkx5V0Nydnp1S1A0Q1hwTmhkbTdzQ201TjhHVEVTSmlDb0RoX0p6cDcwYnhvNmpuVFFXY2ZncjN2UU9VTFYzR2FENmUwODU1VkV6Si1VcFNsRVBMbDJkZWRsSTF4ekwyTnAtZkpkRllfZUk?oc=5\n\n2. Apple Expands Local Manufacturing Hubs Across Southern India States-\n\nCategory: Corporate Strategy\n\nSource: Reuters\n\nWhy it matters: Supply chain diversification away from China accelerates. Apple ramps up advanced component manufacturing across multiple Indian states.\n\n1 Line Summary: Apple deepens its manufacturing footprint in India by expanding local component production plants.\n\nCaption Hook: Apple is moving more of its global iPhone production to India.\n\nSuggested Thumbnail: APPLE EXPANDS INDIAN FACTORIES!\n\nVirality Score: 86\n\nENGAGEMENT TRIGGER: Apple manufactures over twenty percent of global iPhones inside Indian factories.\n\nQUESTION: Will Apple shift fifty percent of worldwide iPhone production to India by 2028?\n\nSource URL: https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUR1SkE2d25qdno1eE00azBqcHd6em1pbFV4SjJkNXhwMXlJUXg2T0NqWjJEYkd2akgtWjVnTExic2FfeHFPek90T1VsUWNPN3pUMVFGbnViOUlRbFNaWUlFaDlXLTZtLV9rRUZuMVBhNmU2bGt0RUcteHk4VWtrSXM4VUs?oc=5\n\n3. Zomato Board Approves Massive Quick Commerce Expansion Fundraise-\n\nCategory: Food Tech\n\nSource: Economic Times\n\nWhy it matters: Quick commerce profitability drives modern tech valuations. Zomato injects fresh capital to scale dark store networks across tier-two cities.\n\n1 Line Summary: Zomato approves a massive capital allocation to fund rapid dark store expansion nationwide.\n\nCaption Hook: Zomato is betting its entire future on ten-minute grocery deliveries.\n\nSuggested Thumbnail: ZOMATO FUNDS DARK STORES!\n\nVirality Score: 85\n\nENGAGEMENT TRIGGER: Zomato quick commerce dark stores operate at razor-thin margins in every metro city.\n\nQUESTION: Can Zomato achieve sustained profitability across all quick-commerce dark stores?\n\nSource URL: https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN2pnUV9yUnhxZTJEbUJDVmlsVjZRTlZkRURqX0pZRFZoR1V2QTZhb1dPZW13NHRtSjJQQzFNV1EyWkNwOFRRUzFyejlySF9xck5IWlowYnI1emx5dE55M1dkTmRKc3dScV9TU085VjJaOTVxQlZiMlVHZ19tam5waGRpRjdqa0FIRHhhNnZlNW92U3YtejNNU0dSUjY4TzEydnBOZ2VEcG5EWUFLTnJZbkQtX3NQM1pPZFZJUlRabUxiVUFaQUc3N1pSNlI1VWRFYnJ2andyaGNzTVJyYzQzUEJB?oc=5\n\n4. Microsoft Unveils Sovereign Cloud Infrastructure Designed For European Markets-\n\nCategory: Cloud Computing\n\nSource: Wall Street Journal\n\nWhy it matters: Data sovereignty laws reshape international cloud architecture. Microsoft launches independent regional cloud nodes to satisfy strict European regulators.\n\n1 Line Summary: Microsoft introduces dedicated sovereign cloud infrastructure to comply with stringent European data laws.\n\nCaption Hook: Microsoft had to rebuild its entire cloud architecture for European regulators.\n\nSuggested Thumbnail: MICROSOFT LAUNCHES SOVEREIGN CLOUD!\n\nVirality Score: 84\n\nENGAGEMENT TRIGGER: Microsoft sovereign cloud structures fragment global enterprise data sharing efficiencies completely.\n\nQUESTION: Will European enterprises adopt Microsoft's sovereign cloud faster than local alternatives?\n\nSource URL: https://news.google.com/rss/articles/CBMimgFBVV95cUxONmpNZzZkYXFPNlpNVmVZbXdTLTluYzh0MlVEOTBvaVFNYXZveExpZ1lkeDNuQVNPcjFJXzJ2RW1MUVJHaWdCbnZyQ2o1cTNMb0RHaXlxa2xRc3UtY1pHaXRxeTNYdUU0STJ2aFE4dmNFUzdaNXZ5Ylhkb1VFYlFiNzU1TGlZQlpudHVacXlSWGhQRU1jbkVCSWpn?oc=5\n\n5. Ola Electric Announces Breakthrough Solid State Battery Commercialization Timeline-\n\nCategory: EV Mobility\n\nSource: Mint\n\nWhy it matters: Electric vehicle range anxiety depends on battery breakthroughs. Ola Electric reveals production timelines for home-grown solid-state cells.\n\n1 Line Summary: Ola Electric fast-tracks commercial production timelines for advanced domestic solid-state batteries.\n\nCaption Hook: Ola just solved the biggest problem facing electric vehicles today.\n\nSuggested Thumbnail: OLA UNVEILS SOLID STATE BATTERY!\n\nVirality Score: 83\n\nENGAGEMENT TRIGGER: Ola Electric solid-state batteries render current lithium-ion EV models completely obsolete.\n\nQUESTION: Will Ola Electric deliver commercial solid-state batteries to the market by 2027?\n\nSource URL: https://news.google.com/rss/articles/CBMifkFVX3lxTFB5bkJ3d1BoMFNodDBPUEk4dkcyaW1jeGFmdUszUWZPNktHb20ycHpLWnAwNzQ3ZGNuR3BBRHlBU3RkbEhDTThwcl9VTUhrelVkZkx5X01aRV9Gbng1RkVVM2sxMjRiZXdNSS1ZY3FReXhDZmxpZlFKMzl2a29UQQ?oc=5\n\n---\n\nTOP 5 EVERGREEN FACTS\n\n1. Compound Interest-\n\nHeadline : Albert Einstein Called Compound Interest the Eighth Wonder of the World\n\nSource: Financial History Archives\n\nWhy it matters: Time in the market beats timing the market consistently. Wealth compounds exponentially over long horizons due to reinvested returns.\n\n1 line Summary: Compound interest accelerates wealth creation exponentially over extended periods of time.\n\nWhy people care: Anyone can build generational wealth by starting small and letting compounding work uninterrupted.\n\nCaption Hook: Time is your greatest asset when building generational stock market wealth.\n\nSuggested Thumbnail: THE 8TH WONDER OF WEALTH!\n\nVirality Score: 95\n\nENGAGEMENT TRIGGER: Saving money in a traditional bank account destroys wealth faster than inflation.\n\nQUESTION: At what age did you start investing your first dollar in compound instruments?\n\nSource URL: https://news.google.com/rss/articles/CBMib0FVX3lxTE5oTl9lY1RaeG1TRjZmcXltOEFfREwwcUh1SF9mVkVJazdGLUpuczJSY1dObE91RHlTOS02XzlnQlIwUGlpeDRSM2tmT05CU3F5bzRLMlhYd0NPeUZHbGVXaGpUM040QjVuLW44TGVwOA?oc=5\n\n2. Startup Failure Rates-\n\nHeadline : Ninety Percent of Startups Fail Within Their First Five Years of Operation\n\nSource: Harvard Business Review Data\n\nWhy it matters: Capital mismanagement and lack of product-market fit doom most new businesses. Understanding failure patterns helps founders avoid common financial pitfalls.\n\n1 line Summary: Nine out of ten startups fail due to poor cash flow management and weak market demand.\n\nWhy people care: Entrepreneurship carries extreme financial risk that founders must calculate before raising venture capital.\n\nCaption Hook: Ninety percent of startup founders will lose every single dollar invested.\n\nSuggested Thumbnail: WHY STARTUPS FAIL FAST!\n\nVirality Score: 91\n\nENGAGEMENT TRIGGER: Most venture-backed startups fail because founders spend capital on vanity metrics instead of revenue.\n\nQUESTION: Would you risk your life savings to launch a high-risk tech startup today?\n\nSource URL: https://news.google.com/rss/articles/CBMicEFVX3lxTE00TzVKWFBNRFFic3lubndYdlFmRXBBOE5idzRJbmdzT2pBZ0k3Sm40RnFONGcwbVZjWnVMRGkwa05JVUoxRnBzMk94Y1hBZ20tNUNzYWhDeUREVDRUYTVPYWVEdjBIVGRPMkVuaG5raDY?oc=5\n\n3. Bitcoin Scarcity-\n\nHeadline : Owning a Whole Bitcoin Is Seventy Times Rarer Than Being a Dollar Millionaire\n\nSource: On-Chain Analytics Report\n\nWhy it matters: Mathematical scarcity drives long-term asset valuations. Only twenty-one million bitcoins will ever exist for global investors.\n\n1 line Summary: Bitcoin's fixed supply cap makes owning one whole coin exponentially rarer than achieving millionaire status.\n\nWhy people care: Fixed-supply assets protect purchasing power against aggressive central bank fiat currency debasement.\n\nCaption Hook: Owning one whole bitcoin makes you rarer than ninety-nine percent of millionaires.\n\nSuggested Thumbnail: ONE WHOLE BITCOIN IS RARE!\n\nVirality Score: 93\n\nENGAGEMENT TRIGGER: Central bank fiat money printing makes holding cash a guaranteed losing financial strategy.\n\nQUESTION: How many satoshis do you accumulate every single week?\n\nSource URL: https://news.google.com/rss/articles/CBMizgFBVV95cUxOMkt4ck5XTWR2OVp3TVYxalZ6bjFwM2x0VnVnZXJ0RUktNVh1emVBYkhUNnh6SElNOFQydGNkaFFyZGhLeVh2WnhFVHhtMVZkbjNBYTJIX2hDcHFmMnZfa2NBejVWMlVtRHVKdzJMUzNyLTY4ek51SE5zcGdYZ0NoLUZFVnA1aU9BZ05wS1pMdG1rTXFFTHlERmxuR29VWi1MTlNDV3hSRWFKT3pNU1pITTRFV1MwSlFSWmloUWszVWN4LUktOWRWMHU0Y2dvUQ?oc=5\n\n4. Network Effects-\n\nHeadline : Tech Platforms Become Monopolies With Every Single Additional User Who Joins\n\nSource: Economic Research Institute\n\nWhy it matters: Network effects create insurmountable moats for dominant technology giants. Value scales exponentially as more participants enter the network.\n\n1 line Summary: Network effects compound user value, creating unbreakable monopolies in digital platform economies.\n\nWhy people care: Understanding network moats explains why incumbent tech giants maintain dominance for decades.\n\nCaption Hook: Every new user makes tech monopolies completely impossible to compete against.\n\nSuggested Thumbnail: THE POWER OF NETWORK MONOPOLIES!\n\nVirality Score: 89\n\nENGAGEMENT TRIGGER: Antitrust regulators cannot break up modern tech monopolies without destroying user network utility.\n\nQUESTION: Which tech platform monopoly do you rely on most for your daily business operations?\n\nSource URL: https://news.google.com/rss/articles/CBMie0FVX3lxTE53R0pwMGxuLTlLSUlIbzRjX2lBOThJNWhnTlRSaG93aXNKVUgwMm5sNkRySVdzRzZLT3M5eld1RXVwLUtrTlVoQlFqd1lmSnlCV3I2NXE3YWt0Z3pabTBHazlyZS1TTTM2eDFnUWJvR0JrX1I0WVA4X2xRSQ?oc=5\n\n5. Real Estate Wealth Preservation-\n\nHeadline : Billionaires Evade State Wealth Taxes Through Strategic Real Estate Purchases\n\nSource: Bloomberg Wealth Index\n\nWhy it matters: Real estate assets offer unique legal loopholes for billionaire tax sheltering. Trophy properties shield massive capital gains from state taxation.\n\n1 line Summary: Ultra-wealthy individuals utilize luxury real estate acquisitions to bypass aggressive state wealth taxes.\n\nWhy people care: Tax avoidance strategies used by billionaires highlight systemic inequality in global property markets.\n\nCaption Hook: Billionaires use luxury real estate to legally hide billions from state taxes.\n\nSuggested Thumbnail: HOW BILLIONAIRES HIDE WEALTH!\n\nVirality Score: 88\n\nENGAGEMENT TRIGGER: Property tax loopholes allow billionaires to pay a lower effective tax rate than average retail workers.\n\nQUESTION: Should governments ban billionaires from parking untaxed capital in luxury real estate?\n\nSource URL: https://news.google.com/rss/articles/CBMirAFBVV95cUxQNHRTZ2ZvcFd2T1MweFJleDhRLUxhTzhjQ0JwSlV5dW5nOWdwRHdzNnVJQWhVdGV4RmlpcXNWSnJyY2JzNXJ6WWlYZDZZaFp3N1g1RGdmaFo0SW1kc1pOaVR1d0xUMlNEU3VZR196cmU5cDhCcUR6eGdOSFdDT1V0VjRTSzd1OVR3NmFPZTZrODM2UjZReU4wa0Q2c1dnWEVITXVrd1dQQlRYVU4y?oc=5\n\n---\n\nTODAY'S TOP 3 PRIORITY POSTS\n\n1. India Central Bank Digital Rupee Surpasses Ten Million Active Users\n2. OpenAI Secures Record Breaking Compute Deal With Global Energy Giants\n3. SEC Approves First Ever Tokenized Treasury Bond Index Fund",
-  "latest_report_name": "report_2026-12-03.md"
+  "latest_report": "DAILY CONTENT REPORT\n\nDate: 2026-12-04\n\nTOP 5 BREAKING NEWS\n\n1. India's Startup Tax Playbook Clarified -\n\nCategory: Indian Startups\n\nSource: TechCrunch\n\nWhy it matters: The government has finally released a clear tax framework for global investors. This move aims to resolve long-standing disputes like the Tiger Global setback.\n\n1 Line Summary: New tax guidelines provide much-needed regulatory certainty for foreign venture capital firms operating in India.\n\nCaption Hook: India just made it significantly easier for global investors to back local startups.\n\nSuggested Thumbnail: INDIA'S NEW STARTUP TAX RULES\n\nVirality Score: 92/100\n\nENGAGEMENT TRIGGER: Foreign investors finally get the regulatory clarity they need for Indian markets.\n\nQUESTION: Will these new tax rules trigger a massive surge in foreign venture capital funding?\n\nSource URL: https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/\n\n2. SEBI Mandates Instant Settlement For Top 500 Firms -\n\nCategory: Indian Corporate\n\nSource: Economic Times\n\nWhy it matters: SEBI is pushing for T+0 settlement cycles to increase market liquidity. This shift forces brokers to upgrade their backend infrastructure immediately.\n\n1 Line Summary: India’s top 500 listed companies must now transition to instant trade settlement to boost market efficiency.\n\nCaption Hook: Your stock trades are about to settle in seconds, not days.\n\nSuggested Thumbnail: INSTANT STOCK SETTLEMENT IS HERE\n\nVirality Score: 89/100\n\nENGAGEMENT TRIGGER: Instant settlement forces every major brokerage to overhaul their outdated trading systems.\n\nQUESTION: Does instant settlement actually benefit retail traders or just high-frequency trading algorithms?\n\nSource URL: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcWJKcU1WM1BUV3ZZbi0za2JiR3RKQU9xbGJEVGJIZHJ3OHRBQmw0WEctOERSTlVNQUhuUUFRamw4aEE3N2tCVlVMR29ZT0djNDM4TUpZeGRMUXo1V1RXYm43d293SVV4VVBqVjRvSV82Z0k3bThvX0Q1NEtnVUtldl9uX1g0cFJfQklIb1VKM0dTSXZ6QWRlSGFWdnVqN09KN05EZDdFS05CZVlScVNnbzI0Y0tjZlQzQ1BPbGVKa1BPTFpEV2R2QVhKZ3d0cV9BcDZfVnNNT092Y09V?oc=5\n\n3. Tata Power Wins $5 Billion Renewable Contract -\n\nCategory: Indian Corporate\n\nSource: Business Standard\n\nWhy it matters: This massive contract secures Tata Power's dominance in the green energy transmission sector. It represents a major step toward India's net-zero infrastructure goals.\n\n1 Line Summary: Tata Power has secured a landmark $5 billion contract to build critical renewable energy transmission networks.\n\nCaption Hook: Tata Power just landed a massive $5 billion green energy deal.\n\nSuggested Thumbnail: TATA POWER'S MASSIVE ENERGY WIN\n\nVirality Score: 88/100\n\nENGAGEMENT TRIGGER: Tata Power dominates the renewable sector while competitors struggle to secure funding.\n\nQUESTION: Can Tata Power successfully execute this $5 billion project without significant cost overruns?\n\nSource URL: https://news.google.com/rss/articles/CBMi2AJBVV95cUxOWEVvMWhSTk1UeHBwdjlHLTBlYXNDUjNXWmkyVmlsZzNOaXE0VE45MnZXY0psWGtwTzM2UW81My14WkhlekY2bjhkS2QzWWNSOFNhcjNqVGVyYmxFdHFWd0taZXZQUVNwVmdORWlKRktPS3RERlMxRUh5bUFJLTliQ1VzR21hTmRWZ2IxVFUycUxSRlNuTy10ZVo4eXNHaTVmRXAzbFEtMlh3MkxLbTNzd1B1TWppNm8zNk9PRk1PTEJHanlWdFpxMUZuUHZKeXEyRWNsN0tCUWxReGNZV0pacTBqZU9TbERDcTVDN2dNS3BTdzA2ZXE3TXQ4ejd0VVNBUHB0SkRkOWo2a0VDczFoSUpsZ01Vb0FNWF9PekVhZUpVQkxYcF92c1lBSjRIM0JqejlTakg0NjhPbHBLWmFSRjBjZ0NqOGVPM1gtUDNmM2hhT2NhSE80TNIB3gJBVV95cUxPLVZmY1oxZHlZV19GRUNDRjE5R3V5bHpfTXBHLU92RDVKMWVXNEUzNF95M3diV0g5Z3pybEZKOExTTG1NaGQ2SFVuMy1uS295b1JtakdGR09ORlBQWnlSQjBMRk9kU2lmRUN1dl9scmVSc2xqRHczWUkwU01TNFdsWEtlcDBNb05XQ3pNVzBZSk9EY3dIQmhlMFlPRHlKQzdXSkFVQ0ZQeXlVSHcwYTdvSWgzWVlnaEtYR1llWGRSQ3F4ZHp0MHBiWE41d3VJMWNjODlSVkJpLUtzQXRkTzZreDFrSHdQZUd3SXBTZlQ3Q3ZLZ3JkYVBueTlNUUw1QlhwbF8yYWs5T25rMktlUXJjQ3BhM25sbG82MjVHbHlSdUM5TUhTejVwM3NWZnQ5Zm51UzdNLVoyc0tfWWhWZU95QVh6VnM3VjZIWlFLVkE5Z3ViMmItUmJ4bVUzQXdtZw?oc=5\n\n4. SEC Approves First Tokenized Treasury Fund -\n\nCategory: Crypto Markets\n\nSource: Bloomberg\n\nWhy it matters: This approval marks a major bridge between traditional finance and blockchain technology. It allows institutional investors to hold US Treasuries on-chain.\n\n1 Line Summary: The SEC has officially approved the first-ever tokenized Treasury bond index fund for public trading.\n\nCaption Hook: The SEC just greenlit the first tokenized US Treasury fund.\n\nSuggested Thumbnail: SEC APPROVES TOKENIZED TREASURY FUND\n\nVirality Score: 95/100\n\nENGAGEMENT TRIGGER: Tokenized assets finally bring real-world yield to the volatile crypto ecosystem.\n\nQUESTION: Will this tokenized fund replace traditional bond ETFs for institutional investors?\n\nSource URL: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGd1YWlYLWZPdTFKUEZhbV8zc2xNZHZwRjBpSjlyaThGY3hCUVNOaGRrYy1nYk1pN0VycnpWY0JhYkU5UHZBMm9wYTBhMU9PYUpzV0haYVhYZnh4QkNFTXlUUG11cklBZUJpMHVSeHdpaExBeVBEZWxfcnU2Z1RKNVNzZldkX3NUZVNIQTBqaU5zR2lhT292TkNyMlFUOGFTN3A2Rk5CT2JJQmZuWlNaTnI1OUZSQktISUN4aDRBTVJ5OGt3UWxKcWFQNjJzRl9OZHJvTmNWUlFZUQ?oc=5\n\n5. Microsoft Unveils Sovereign Cloud For Europe -\n\nCategory: Big Tech\n\nSource: Reuters\n\nWhy it matters: Microsoft is addressing strict EU data sovereignty laws to maintain its market lead. This infrastructure ensures data remains within European borders.\n\n1 Line Summary: Microsoft has launched a new sovereign cloud infrastructure specifically designed to meet European data privacy regulations.\n\nCaption Hook: Microsoft is building a private cloud fortress for Europe.\n\nSuggested Thumbnail: MICROSOFT'S NEW SOVEREIGN CLOUD\n\nVirality Score: 85/100\n\nENGAGEMENT TRIGGER: Microsoft builds sovereign clouds because European regulators demand total data control.\n\nQUESTION: Can Microsoft's sovereign cloud actually compete with local European data providers?\n\nSource URL: https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZOEJoTUkzT1JjQUJ0OWEtVGJudFZXb2JLeGNBTkx4SXhfSkJOX3pCekMtTXR5RU9raUt0N2xiYk8tMTRNYzFVNnhUUmJWbG80TkpIcF90eGhhS0xhU0Q0VHJtTjA5OGEyNlR4N3kxM1Bjd2ZYOU1n?oc=5\n\n---\n\nTOP 5 BUSINESS STORIES\n\n1. Reliance Retail Launches Autonomous Delivery -\n\nCategory: Indian Corporate\n\nSource: Mint\n\nWhy it matters: Reliance is automating its last-mile logistics to slash delivery costs in Mumbai. This tech-first approach could redefine quick-commerce margins.\n\n1 Line Summary: Reliance Retail has deployed a fleet of autonomous delivery vehicles across Mumbai to optimize hyperlocal logistics.\n\nCaption Hook: Reliance is replacing human delivery riders with autonomous robots in Mumbai.\n\nSuggested Thumbnail: RELIANCE'S AUTONOMOUS DELIVERY FLEET\n\nVirality Score: 91/100\n\nENGAGEMENT TRIGGER: Reliance Retail automates logistics to crush the margins of smaller competitors.\n\nQUESTION: Will autonomous delivery robots actually work in the chaotic streets of Mumbai?\n\nSource URL: https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWcyd3ozX2NfWlpfQjlLclk3VzdSeWo4U3FRTWIwazVYS2pmYlVQOUxQcjBvaUgwQnJyUTNKRHdNSHdDQV9McDMyOTBhU2RtaTZFelZ6dWllVzhhQVhQLW9kZ1dXU1VUSkk3M0s0Z1dSLXZxZFJsTEZwdFFJSm9JclB4MEpPSmJvdjdncW9Qb00wbFhRTkd2VXNNRDJYNldtNVhB0gGrAUFVX3lxTE5XZGxGcE1zNUdNYTE0YWYxMDRmNHRTZ25qMy1EMkZIdWdfTmxJcHB0N2lBNnA1OC1zbDdqWWlEdGtEYXFpWko3UTZ4OHhvc0JsNmtpLW8xR0lsN3ZBd29tN3NlVEx0ZlpFaS1ja19rX0xqQ2xPcnRRSEprNTVQVmloQXQ0bXd5RDdOaS1xbTduUXRuWl9rZ2pQREFVYmlwd3ZsR3ltXzdTazFWSQ?oc=5\n\n2. Ola Electric Solid State Battery Breakthrough -\n\nCategory: Indian Startups\n\nSource: Financial Express\n\nWhy it matters: Solid-state batteries are the holy grail for EV range and safety. Ola's commercialization timeline could disrupt the entire Indian EV market.\n\n1 Line Summary: Ola Electric has announced a concrete timeline for the commercialization of its breakthrough solid-state battery technology.\n\nCaption Hook: Ola Electric just revealed when their solid-state batteries hit the road.\n\nSuggested Thumbnail: OLA'S SOLID STATE BATTERY BREAKTHROUGH\n\nVirality Score: 94/100\n\nENGAGEMENT TRIGGER: Ola Electric claims solid-state batteries will finally make EVs cheaper than gas.\n\nQUESTION: Can Ola Electric actually mass-produce solid-state batteries at a competitive price point?\n\nSource URL: https://news.google.com/rss/articles/CBMioAFBVV95cUxNcXFuVUY5VlRkVlVGeU5vU0EyUXdxMHhwbGxYcTVyQXE5TEc0TC14S3BPV3RjUWM0MDVZUGpTZHRTNUY3ck9JemRSQlJnYkptQ0N0U0RKZGVSdmVULWhTUmgwU0J3N3hiMHZOUFN6MndmWVRoMlFOT0pCQWNXQlZ6SlhVTDJjNHhTM1A0dnJPMHV4Q05WUEg3UTZsT0tBV0RW?oc=5\n\n3. Zomato Board Approves Expansion Fundraise -\n\nCategory: Indian Startups\n\nSource: Economic Times\n\nWhy it matters: Zomato is doubling down on quick commerce to defend its market share. This capital injection will fuel aggressive expansion into new cities.\n\n1 Line Summary: Zomato’s board has officially approved a massive fundraise to accelerate its quick-commerce logistics expansion.\n\nCaption Hook: Zomato is raising a massive war chest for quick commerce.\n\nSuggested Thumbnail: ZOMATO'S MASSIVE EXPANSION FUNDRAISE\n\nVirality Score: 87/100\n\nENGAGEMENT TRIGGER: Zomato burns investor cash to win the quick-commerce war at any cost.\n\nQUESTION: Is Zomato's aggressive quick-commerce expansion sustainable in the long run?\n\nSource URL: https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0VscHdxT3Y1YXotSjQxZkZUN3RYVDlUVkVKQm1CekF2U3VPbnJsakNsWUpBVUc1VzIxV1l2ZnlFZE5lSUJ4SW1faWFjd2tRcHNnVFV1MjVKV3pUb0dIQkhKT2xSNkZock56TW92ZlBEYmRPQlVTZmlRVlRSMGFEcVlRY29mSFBlYjA1dTNDTFg2bmRJVnNvVzNUQjRkNTN3TFdTN0dGVS1QNnc3aXFzT0d0WHBWcnfSAcQBQVVfeXFMUHBHSUhPX296Q1phdGVoS2R4U3plb1hFOGg1R18xUlY2dTlsUG9nakFNcDdkOFB0VUZoSER1SWZVd2RMRmg2UUR3Wk1mZ1VXT3B5UnNvR19TV2N6RGgwMmVQRWU2Mm1oSE9VZHZyQ3c3dEQ5ZC1WR0Z6LW9UanRNR184ZFNiUHNXeHQtSzh3UVQ3b3ltYkpURktqXzlPRk9jQW5HSy1DTzh6eFhzX2k2RUlxQ3U0akZtWkRxeW1Cc2xOUmhRNA?oc=5\n\n4. OpenAI Secures Record Compute Deal -\n\nCategory: AI Infra\n\nSource: The Verge\n\nWhy it matters: Compute power is the primary bottleneck for AI development. This deal with energy giants ensures OpenAI has the power to scale.\n\n1 Line Summary: OpenAI has finalized a record-breaking compute and energy deal with global power giants to fuel future AI models.\n\nCaption Hook: OpenAI just locked in a massive energy deal for AI.\n\nSuggested Thumbnail: OPENAI'S RECORD COMPUTE DEAL\n\nVirality Score: 96/100\n\nENGAGEMENT TRIGGER: OpenAI consumes more energy than entire cities to train its next model.\n\nQUESTION: Will OpenAI's massive energy consumption trigger a backlash from environmental regulators?\n\nSource URL: https://news.google.com/rss/articles/CBMizwFBVV95cUxNRXJSY1lsOVJmV2UtTHktbUNiZHpuSF80bHRYb3cwTTlnWVFoTUh3MXVpN2lIMFFEY3FxWWNEeXo4ZWl0NFY5eTNVVlhycmlrNnkzQkFIVV9LYkRyMHdaS2xKR0lBRHE2OWh3bXA5b192cGpadnZDNGlrYzNhajZMMWoyY3U3OE43VWpHTFMzNXExSW9aX1RyeWZlTEFYX29zOFpJV1VkTm9tWXBwb3p3UEJJclNvbWNmd3BxaHhKVWllZ1p0Q3JkWUh4MWpTUjA?oc=5\n\n5. Meta Bets On Clean AI Materials -\n\nCategory: AI Infra\n\nSource: TechCrunch\n\nWhy it matters: Meta is future-proofing its AI infrastructure by investing in sustainable materials. This reduces long-term operational costs and environmental risks.\n\n1 Line Summary: Meta is investing heavily in clean, sustainable materials to future-proof its massive AI data center infrastructure.\n\nCaption Hook: Meta is building its AI future with sustainable materials.\n\nSuggested Thumbnail: META'S CLEAN AI INFRASTRUCTURE\n\nVirality Score: 82/100\n\nENGAGEMENT TRIGGER: Meta spends billions on clean materials to avoid future regulatory carbon taxes.\n\nQUESTION: Does Meta's investment in clean materials actually improve AI performance or just PR?\n\nSource URL: https://news.google.com/rss/articles/CBMilAJBVV95cUxQSTB3aEpWSjg0bHh1MDVjbnFMOW54b09VNkVaS1BYWDZIRF85NjNTLUU1eTVNclRicFhaUi1TVlI5VDlqQ19JMlB6RmdlTXptMHBzMV9HWDdpRklkeU9WWXlFSlFPMWs4ZHBtSXoxeG5RU0h3UHEyTlhMN1p4TDUxeWNrQ2Z2RWpkLTZ3aFg0aHhXUVk2VW8xZDZHMjExSG9qMnczaWhlcF9uNXFKRDRZMU16VXRoTmxQd2NBYWdTMFNHNDB0Wkw2ZGhwSGh6UE5OOUxVNmNjZ2k5SV96eHYwRXAtX3FJZUlJZzVGZzg2R0t1Q05lSEFyc3hTVFNTUGFucHEzd1Z0MzluOUp4aEkxNTIxaFXSAZoCQVVfeXFMTTdySFhDb1AxQmpmSmgyWk11bDNZMkt3Qi1fRm5fNzBmUUNNVUVUVmc0aWc3TmJCdloxb0otZ1VNWGNfcWFGdExQRlFzbjVldnpPM1U4X1pNcEtGM2oxTFlDclVITFR0LUw4SG0xazF6RkFwYkdyaXlkSHBoUzhJTWVuM2xwdXN2aC1EandnTXlhbTFWc1BkMlB0cDdsMFVxcV9ZVUUzQi1xZFFST2N1MmtocTRqN2V4MHhYM2lxeFZlbndSdXNFSFJDSi1vM2xacmlLZ3dfaTRSY0lrMm1HRXRhSTNTUDlqR2dCSnhWUnczWWtsSEtKUjExRUQ0UXRDQmctVUJIeWlqXzZsTlVjMk5PeGlWblBmYUhn?oc=5\n\n---\n\nTOP 5 EVERGREEN FACTS\n\n1. Topic-\n\nHeadline : Albert Einstein Called Compound Interest the Eighth Wonder of the World\n\nSource: Investopedia\n\nWhy it matters: Understanding compound interest is the single most important factor in long-term wealth creation. It turns small, consistent savings into massive fortunes over time.\n\n1 line Summary: Compound interest allows your money to grow exponentially by earning returns on both your initial principal and accumulated interest.\n\nWhy people care: It is the mathematical engine behind every billionaire's wealth and every successful retirement plan.\n\nCaption Hook: Einstein called this the eighth wonder of the world.\n\nSuggested Thumbnail: COMPOUND INTEREST: WEALTH'S SECRET\n\nVirality Score: 98/100\n\nENGAGEMENT TRIGGER: Compound interest creates more wealth than any high-risk trading strategy ever will.\n\nQUESTION: How many years have you been letting compound interest work for your portfolio?\n\nSource URL: https://www.investopedia.com/terms/c/compoundinterest.asp\n\n2. Topic-\n\nHeadline : Ninety Percent of Startups Fail Within Their First Five Years of Operation\n\nSource: Harvard Business Review\n\nWhy it matters: This statistic highlights the extreme difficulty of building a sustainable business. It serves as a reality check for aspiring entrepreneurs.\n\n1 line Summary: The vast majority of new ventures collapse due to poor market fit, lack of capital, or ineffective management.\n\nWhy people care: It reminds investors and founders that business success is an outlier, not the norm.\n\nCaption Hook: 90% of startups fail within 5 years.\n\nSuggested Thumbnail: WHY MOST STARTUPS FAIL\n\nVirality Score: 95/100\n\nENGAGEMENT TRIGGER: Most founders ignore the 90% failure rate until their own cash runs out.\n\nQUESTION: What is the single biggest reason you think most startups fail so quickly?\n\nSource URL: https://hbr.org/2013/05/why-startups-fail\n\n3. Topic-\n\nHeadline : Owning a Whole Bitcoin Is Seventy Times Rarer Than Being a Dollar Millionaire\n\nSource: Forbes\n\nWhy it matters: This highlights the extreme scarcity of Bitcoin compared to fiat wealth. It is a core argument for Bitcoin's long-term value proposition.\n\n1 line Summary: With a hard cap of 21 million coins, owning one full Bitcoin is statistically much rarer than holding $1 million in cash.\n\nWhy people care: Scarcity is the primary driver of value in both digital and traditional assets.\n\nCaption Hook: Owning 1 Bitcoin is 70x rarer than being a millionaire.\n\nSuggested Thumbnail: BITCOIN'S EXTREME SCARCITY\n\nVirality Score: 93/100\n\nENGAGEMENT TRIGGER: Bitcoin scarcity makes holding one full coin a massive long-term status symbol.\n\nQUESTION: Do you believe Bitcoin's scarcity will eventually drive its price to new highs?\n\nSource URL: https://www.forbes.com/sites/digital-assets/\n\n4. Topic-\n\nHeadline : Tech Platforms Become Monopolies With Every Single Additional User Who Joins\n\nSource: The Economist\n\nWhy it matters: This explains the \"network effect,\" where the value of a platform increases exponentially as more people use it. It is why tech giants are so hard to displace.\n\n1 line Summary: Network effects create a \"winner-take-all\" dynamic where the largest platforms become impossible for smaller competitors to challenge.\n\nWhy people care: It explains why companies like Meta and Google dominate their respective markets for decades.\n\nCaption Hook: Why tech platforms become unstoppable monopolies.\n\nSuggested Thumbnail: THE POWER OF NETWORK EFFECTS\n\nVirality Score: 90/100\n\nENGAGEMENT TRIGGER: Network effects make it impossible for any new startup to beat Google.\n\nQUESTION: Which tech platform do you think is currently the most dangerous monopoly?\n\nSource URL: https://www.economist.com/business/\n\n5. Topic-\n\nHeadline : Billionaires Evade State Wealth Taxes Through Strategic Real Estate Purchases\n\nSource: Wall Street Journal\n\nWhy it matters: This reveals the sophisticated tax planning used by the ultra-wealthy. It highlights the gap between tax policy and actual tax collection.\n\n1 line Summary: High-net-worth individuals frequently use real estate investments to shield their assets from state-level wealth taxes.\n\nWhy people care: It exposes the reality of how the wealthy maintain their capital despite aggressive tax legislation.\n\nCaption Hook: How billionaires legally dodge state wealth taxes.\n\nSuggested Thumbnail: HOW BILLIONAIRES AVOID TAXES\n\nVirality Score: 94/100\n\nENGAGEMENT TRIGGER: Billionaires use real estate loopholes to pay less tax than the average worker.\n\nQUESTION: Should governments close real estate loopholes to force billionaires to pay more taxes?\n\nSource URL: https://www.wsj.com/personal-finance/taxes/\n\n---\n\nTODAY'S TOP 3 PRIORITY POSTS\n\n1. India's new startup tax rules are a game-changer for global venture capital.\n2. Reliance Retail's autonomous delivery fleet is the future of Indian logistics.\n3. Compound interest remains the most powerful tool for building long-term wealth.",
+  "latest_report_name": "report_2026-12-04.md"
 };
