@@ -1,6 +1,6 @@
 window.DSB_DATA = {
   "status": "ready",
-  "cron_time": "12:00 PM IST (Daily)",
+  "cron_time": "6:00 PM IST (Daily)",
   "env_status": {
     "NOTION_TOKEN": {
       "configured": false,

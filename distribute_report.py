@@ -574,33 +574,16 @@ def upload_to_notion(token, database_id, data):
     except Exception as e:
         print(f"Warning: Could not fetch database schema dynamically ({e}). Using default properties.")
 
-    # 2.5 Check if report page for this date already exists
+    # Keep an existing page until the replacement has uploaded completely.
+    existing_id = None
     if has_date:
-        try:
-            q_url = f"https://api.notion.com/v1/databases/{database_id}/query"
-            q_payload = {
-                "filter": {
-                    "property": "Date",
-                    "date": {
-                        "equals": data["date"]
-                    }
-                }
-            }
-            q_req = urllib.request.Request(q_url, data=json.dumps(q_payload).encode("utf-8"), headers=headers, method="POST")
-            with urllib.request.urlopen(q_req, timeout=15) as q_resp:
-                q_data = json.loads(q_resp.read().decode("utf-8"))
-                existing_pages = q_data.get("results", [])
-                if existing_pages:
-                    existing_id = existing_pages[0]["id"]
-                    print(f"Page for {data['date']} exists (ID: {existing_id}). Replacing with complete, fully styled report...")
-                    arc_url = f"https://api.notion.com/v1/pages/{existing_id}"
-                    arc_req = urllib.request.Request(arc_url, data=json.dumps({"archived": True}).encode("utf-8"), headers=headers, method="PATCH")
-                    try:
-                        urllib.request.urlopen(arc_req, timeout=15)
-                    except Exception:
-                        pass
-        except Exception as q_err:
-            print(f"Notice: Could not query existing pages ({q_err}). Proceeding with upload.")
+        q_url = f"https://api.notion.com/v1/databases/{database_id}/query"
+        q_payload = {"filter": {"property": "Date", "date": {"equals": data["date"]}}}
+        q_req = urllib.request.Request(q_url, data=json.dumps(q_payload).encode("utf-8"), headers=headers, method="POST")
+        with urllib.request.urlopen(q_req, timeout=15) as q_resp:
+            pages = json.loads(q_resp.read().decode("utf-8")).get("results", [])
+            if pages:
+                existing_id = pages[0]["id"]
 
     # 3. Build dynamic metadata properties payload
     properties_payload = {
@@ -732,10 +715,17 @@ def upload_to_notion(token, database_id, data):
                 with urllib.request.urlopen(patch_req, timeout=30) as p_resp:
                     pass
             except Exception as p_err:
-                print(f"Warning: Failed to append blocks chunk {idx}-{idx+len(chunk)}: {p_err}")
+                raise RuntimeError(f"Notion page {created_page_id} is incomplete: {p_err}") from p_err
                 
         print(f"All {len(blocks)} blocks successfully uploaded to Notion page!")
         
+    if not created_page_id:
+        raise RuntimeError("Notion page creation failed")
+    if existing_id:
+        arc_req = urllib.request.Request(f"https://api.notion.com/v1/pages/{existing_id}",
+            data=json.dumps({"archived": True}).encode("utf-8"), headers=headers, method="PATCH")
+        with urllib.request.urlopen(arc_req, timeout=15):
+            pass
     return created_page_id
 
 
@@ -778,7 +768,7 @@ def update_data_js():
     directory = os.path.dirname(os.path.abspath(__file__))
     data = {
         "status": "ready",
-        "cron_time": "12:00 PM IST (Daily)",
+        "cron_time": "6:00 PM IST (Daily)",
         "env_status": {},
         "candidates": [],
         "history": [],
@@ -786,30 +776,10 @@ def update_data_js():
         "latest_report_name": ""
     }
     
-    # Read Env Status
-    env_keys = ["NOTION_TOKEN", "NOTION_DATABASE_ID", "GOOGLE_DOCS_FOLDER_ID", "GOOGLE_SHEETS_SPREADSHEET_ID"]
-    env_file = os.path.join(directory, ".env")
-    if os.path.exists(env_file):
-        try:
-            with open(env_file, 'r', encoding='utf-8') as f:
-                lines = f.readlines()
-            for line in lines:
-                if '=' in line and not line.strip().startswith('#'):
-                    k, v = line.split('=', 1)
-                    k = k.strip()
-                    v = v.strip()
-                    if k in env_keys:
-                        data["env_status"][k] = {
-                            "configured": len(v) > 0,
-                            "masked": v[:4] + "..." + v[-4:] if len(v) > 8 else "****"
-                        }
-        except Exception:
-            pass
-            
-    for k in env_keys:
-        if k not in data["env_status"]:
-            data["env_status"][k] = {"configured": False, "masked": ""}
-            
+    # Public snapshots never contain credentials or secret fragments.
+    for key in ("NOTION_TOKEN", "NOTION_DATABASE_ID", "GOOGLE_DOCS_FOLDER_ID", "GOOGLE_SHEETS_SPREADSHEET_ID"):
+        data["env_status"][key] = {"configured": False, "masked": ""}
+
     # Read candidates.json
     candidates_file = os.path.join(directory, "candidates.json")
     if os.path.exists(candidates_file):

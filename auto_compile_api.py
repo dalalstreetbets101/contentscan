@@ -7,6 +7,12 @@ import urllib.error
 import re
 import subprocess
 import time
+import source_check
+import precheck
+import reserve_batch
+import recovery
+import verify_audit
+import report_format
 
 # Reconfigure stdout to use utf-8 to avoid encoding errors in the terminal
 sys.stdout.reconfigure(encoding='utf-8')
@@ -291,49 +297,20 @@ def validate_generated_report(report_text, candidates_data):
     is_valid = (len(errors) == 0 and counts["total"] == 15)
     return is_valid, errors, penalty_score, counts
 
-def main():
-    today = datetime.date.today().strftime("%Y-%m-%d")
+def main(scan=False):
+    from daily_guard import run_once
+    return run_once(DIRECTORY, compile_today, scan)
+
+
+def compile_today(today):
     report_file = os.path.join(DIRECTORY, "reports", f"report_{today}.md")
     
-    # 1. Exit if a complete report already exists
-    if os.path.exists(report_file):
-        with open(report_file, "r", encoding="utf-8") as f:
-            existing_text = f.read()
-        existing_urls = len(re.findall(r"Source URL:\s*https?://", existing_text))
-        if existing_urls >= 15:
-            print(f"Complete report for {today} already exists (15/15 articles). Exiting.")
-            return
-        else:
-            print(f"Existing report for {today} is INCOMPLETE ({existing_urls}/15 articles, {len(existing_text)} bytes). Re-compiling to fix...")
-
     # 2. Load API key (checks .env or environment variable)
     env = load_env()
     api_key = env.get("GEMINI_API_KEY") or os.environ.get("GEMINI_API_KEY")
     if not api_key or api_key == "YOUR_GEMINI_API_KEY_HERE":
         print("ERROR: GEMINI_API_KEY is not configured in .env file or environment variables.")
         return
-
-    # 3. Read candidates
-    candidates_file = os.path.join(DIRECTORY, "candidates.json")
-    if not os.path.exists(candidates_file):
-        print("ERROR: candidates.json not found. Make sure today's scan has run.")
-        return
-        
-    with open(candidates_file, "r", encoding="utf-8") as f:
-        candidates_data = json.load(f)
-
-    # Separate candidates into Indian and International (take top 25 each with compact representation)
-    indian_feeds = {"Indian_Corporate", "Indian_Startups", "Indian_IPOs_Markets"}
-    indian_cands = []
-    intl_cands = []
-    for c in candidates_data:
-        item = {"title": c.get("title"), "url": c.get("url"), "feed": c.get("feed")}
-        if c.get("feed") in indian_feeds:
-            if len(indian_cands) < 25:
-                indian_cands.append(item)
-        else:
-            if len(intl_cands) < 25:
-                intl_cands.append(item)
 
     # 4. Read history for deduplication
     history_file = os.path.join(DIRECTORY, "history.json")
@@ -342,7 +319,20 @@ def main():
         with open(history_file, "r", encoding="utf-8") as f:
             history_list = json.load(f)
             
-    recent_headlines = [h["headline"] for h in history_list[-80:]] if history_list else []
+    recent_headlines = [h["headline"] for h in history_list[-80:] if isinstance(h, dict) and isinstance(h.get("headline"), str)] if history_list else []
+
+    state = recovery.Checkpoint(DIRECTORY,today)
+    items = state.data.get("candidates")
+    if not items:
+        feed_health = {}
+        items = source_check.collect({h["url"] for h in history_list if isinstance(h, dict) and h.get("url")}, health=feed_health, history_entries=history_list)
+        state.data["feed_health"] = feed_health
+        state.save()
+        if len(items)>=15:
+            state.data["candidates"]=items
+            state.save()
+    if len(items) < 15:
+        raise SystemExit("Not enough source pairs. Nothing published.")
 
     # 5. Read AGENTS.md instructions
     agents_md_path = os.path.join(DIRECTORY, ".agents", "AGENTS.md")
@@ -353,121 +343,62 @@ def main():
     with open(agents_md_path, "r", encoding="utf-8") as f:
         instructions = f.read()
 
-    # Formulate base prompt content
-    prompt_base = f"""
-{instructions}
+    pool = items
 
----
-CURRENT DATE FOR THE REPORT: {today}
----
-RECENTLY COVERED TOPICS/HEADLINES (DO NOT DUPLICATE):
-{json.dumps(recent_headlines, indent=2)}
----
-TODAY'S SCAN CANDIDATES DATA:
+    # Two attempts at most, one generation and one independent text review each.
+    models = ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite"]
 
-INDIAN CANDIDATES LIST (Choose exactly 8 stories from this list):
-{json.dumps(indian_cands, indent=2)}
 
-INTERNATIONAL CANDIDATES LIST (Choose exactly 7 stories from this list):
-{json.dumps(intl_cands, indent=2)}
----
 
-CRITICAL REQUIREMENTS:
-1. Generate the complete DAILY CONTENT REPORT strictly following the structure, rules, and spacing guidelines from AGENTS.md.
-2. Select exactly 8 stories from the INDIAN CANDIDATES LIST and exactly 7 stories from the INTERNATIONAL CANDIDATES LIST.
-3. You MUST generate ALL sections and ALL 15 stories completely without stopping early:
-   - TOP 5 BREAKING NEWS: Items 1 to 5 (3 Indian stories, 2 International stories)
-   - TOP 5 BUSINESS STORIES: Items 1 to 5 (3 Indian stories, 2 International stories)
-   - TOP 5 EVERGREEN FACTS: Items 1 to 5 (2 Indian stories, 3 International stories)
-   - TODAY'S TOP 3 PRIORITY POSTS: Items 1 to 3
-4. For every single story, provide ALL required fields:
-   - Category, Source, Why it matters, 1 Line Summary, Caption Hook, Suggested Thumbnail, Virality Score, ENGAGEMENT TRIGGER, QUESTION, Source URL
-5. Headlines/Topics format:
-   - Breaking News: '1. [Headline] -'
-   - Business Stories: '1. [Headline]-'
-   - Evergreen Facts: '1. [Topic]-' with 'Headline : [Headline]'
-6. Spacing: Exactly ONE empty line between every field name and value pair.
-7. Why it matters: max 2 sentences and max 40 words.
-8. Suggested Thumbnail: 3-6 words, uppercase, punchy text.
-9. Start directly with 'DAILY CONTENT REPORT'. Do NOT use markdown code fences.
-"""
+    def generate(prompt, model, review=False, count=15):
+        config = {"temperature": 0 if review else 0.15, "maxOutputTokens": 16384}
+        config["responseMimeType"] = "application/json"
+        if not review and count>15:
+            prompt+="\nReturn a JSON array only. Each object has these exact keys: "+", ".join(report_format.PROPERTIES)+". All values are strings except score (integer)."
+        elif not review:
+            config["responseSchema"] = dict(report_format.SCHEMA,minItems=count,maxItems=count)
+        payload = {"contents":[{"parts":[{"text":prompt}]}], "generationConfig":config}
+        request = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+            json.dumps(payload).encode(), {"Content-Type":"application/json","x-goog-api-key":api_key})
+        def send():
+            with urllib.request.urlopen(request,timeout=180) as response:
+                choice = json.load(response)["candidates"][0]
+            if choice.get("finishReason") != "STOP":
+                raise ValueError("Incomplete response")
+            return "".join(part.get("text","") for part in choice["content"]["parts"] if not part.get("thought")).strip()
+        return state.call([model,payload],send)
 
-    # We try models in order of stability and compliance:
-    # 1. gemini-3.1-flash-lite (fast, highly stable, 65k output)
-    # 2. gemini-3.5-flash-lite (backup)
-    # 3. gemini-2.5-flash (larger model)
-    models_to_try = ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite", "gemini-2.5-flash"]
-    
     best_text = None
-    min_penalty = 999999999
-    best_errors = []
-    best_counts = {}
-    validation_passed = False
-    
-    for model in models_to_try:
-        print(f"Trying to compile report with model: {model}...")
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-        headers = {"Content-Type": "application/json"}
-        
-        for attempt in range(1, 3):
-            current_prompt = prompt_base
-            payload = {
-                "contents": [
-                    {"parts": [{"text": current_prompt}]}
-                ],
-                "generationConfig": {
-                    "temperature": 0.15,
-                    "maxOutputTokens": 8192
-                }
-            }
-            
-            try:
-                req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=headers, method="POST")
-                with urllib.request.urlopen(req, timeout=180) as response:
-                    res_data = json.loads(response.read().decode("utf-8"))
-                    cand = res_data["candidates"][0]
-                    finish_reason = cand.get("finishReason", "STOP")
-                    raw_text = cand["content"]["parts"][0]["text"].strip()
-                    generated_text = strip_code_fences(raw_text)
-                    
-                    # Validate and score
-                    is_valid, errors, penalty, counts = validate_generated_report(generated_text, candidates_data)
-                    
-                    if finish_reason != "STOP":
-                        print(f"WARNING: Output was cut off by API (finishReason: {finish_reason}).")
-                        penalty += 50000
-                        
-                    print(f"Attempt {attempt} for {model}: {counts['total']}/15 stories (Breaking={counts['breaking']}, Business={counts['business']}, Evergreen={counts['evergreen']}), Penalty={penalty}, Errors={len(errors)}")
-                    
-                    if penalty < min_penalty:
-                        min_penalty = penalty
-                        best_text = generated_text
-                        best_errors = errors
-                        best_counts = counts
-                        
-                    if is_valid or (counts["total"] == 15 and penalty < 50):
-                        validation_passed = True
-                        print(f"SUCCESS: Complete, valid report compiled using {model} (attempt {attempt}).")
-                        break
-                        
-            except urllib.error.HTTPError as e:
-                print(f"Model {model} (attempt {attempt}) failed with HTTP status {e.code}")
-                time.sleep(5)
-            except Exception as e:
-                print(f"Model {model} (attempt {attempt}) encountered error: {e}")
-                time.sleep(5)
-                
-            if validation_passed:
-                break
-                
-        if validation_passed:
+    for verifier in reversed(models):
+        try:
+            answers = json.loads(generate(precheck.request(pool), verifier, True))
+            if (not isinstance(answers,list) or len(answers)!=len(pool)
+                    or any(not isinstance(r,dict) or r.get("id")!=i for i,r in enumerate(answers,1))):
+                raise ValueError("Incomplete screening")
             break
-            
-    if not best_text:
-        print("ERROR: Failed to generate report with any model.")
+        except (ValueError, KeyError, IndexError, OSError, TypeError):
+            print("Source review unavailable:", verifier)
+    else:
+        raise SystemExit("Source review unavailable. Nothing published.")
+    pool = {url:r for url,r in precheck.screen(pool, answers).items()
+            if not verify_audit.mismatched(r)}
+    print("Corroborated pairs:", len(pool))
+    try:
+        best_text = reserve_batch.compile_batch(pool,today,instructions,recent_headlines,
+                                                generate,models,state,validate_generated_report)
+    except (ValueError,KeyError,TypeError,IndexError,OSError) as exc:
+        raise SystemExit(f"Verification stopped: {exc}") from exc
+
+    if state.data.get("manual_review"):
+        from pathlib import Path
+        folder=Path(DIRECTORY)/"manual-review"
+        folder.mkdir(exist_ok=True)
+        target=folder/f"report_{today}.md"
+        target.with_suffix(".json").write_text(json.dumps(state.data["manual_review"],indent=2,ensure_ascii=False),encoding="utf8")
+        target.write_text(best_text,encoding="utf8")
+        print(f"Ready for manual review: {target}")
         return
-        
-    print(f"Selected best report: {best_counts.get('total', 0)}/15 articles (Penalty score: {min_penalty})")
 
     # Write report file
     os.makedirs(os.path.dirname(report_file), exist_ok=True)
@@ -536,8 +467,12 @@ CRITICAL REQUIREMENTS:
                 new_added += 1
                 
         if new_added > 0:
-            with open(history_file, "w", encoding="utf-8") as f:
+            import tempfile
+            with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=DIRECTORY, delete=False) as f:
                 json.dump(history, f, indent=2, ensure_ascii=False)
+                f.flush()
+                os.fsync(f.fileno())
+            os.replace(f.name, history_file)
             print(f"Successfully added {new_added} entries to history.json.")
         else:
             print("No new entries added to history.json (already exists).")
@@ -554,4 +489,4 @@ CRITICAL REQUIREMENTS:
         print(f"ERROR: Failed to run distribute_report.py: {e}")
 
 if __name__ == "__main__":
-    main()
+    main(scan="--scan" in sys.argv)
