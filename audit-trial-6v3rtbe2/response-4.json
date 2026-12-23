@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "[\n  {\n    \"title\": \"Vedanta Aluminium Announces Share Buyback\",\n    \"category\": \"Markets\",\n    \"headline\": \"Vedanta Aluminium approved a share buyback plan for shareholders.\",\n    \"why\": \"Vedanta Aluminium approved a corporate share repurchase program.\",\n    \"summary\": \"Vedanta Aluminium announced a share buyback plan for its investors.\",\n    \"care\": \"Shareholders evaluate corporate capital allocation decisions.\",\n    \"hook\": \"See the details of the new corporate buyback.\",\n    \"thumbnail\": \"Vedanta Share Buyback\",\n    \"trigger\": \"Company announces stock repurchase plan details.\",\n    \"question\": \"Will shareholders tender their shares in the buyback?\",\n    \"score\": 85\n  },\n  {\n    \"title\": \"Legend of Zelda Movie Trailer Released\",\n    \"category\": \"Entertainment\",\n    \"headline\": \"Nintendo released the first trailer for the live-action Legend of Zelda film.\",\n    \"why\": \"Nintendo debuted the initial film adaptation footage.\",\n    \"summary\": \"The first trailer for the live-action Legend of Zelda movie debuted.\",\n    \"care\": \"Fans track adaptations of popular entertainment franchises.\",\n    \"hook\": \"Watch the first look at Hyrule on screen.\",\n    \"thumbnail\": \"Zelda Movie Trailer\",\n    \"trigger\": \"First trailer showcases live action film footage.\",\n    \"question\": \"How will the classic game translate to film?\",\n    \"score\": 82\n  },\n  {\n    \"title\": \"SpaceX Recovers Both Rocket Stages\",\n    \"category\": \"Aerospace\",\n    \"headline\": \"SpaceX successfully recovered both the Starship spacecraft and booster together.\",\n    \"why\": \"SpaceX accomplished its first joint recovery of a rocket system.\",\n    \"summary\": \"SpaceX recovered its heavy booster and spacecraft in the same flight.\",\n    \"care\": \"Aerospace observers monitor reusability milestones in rocket flight.\",\n    \"hook\": \"SpaceX achieves a historic double rocket recovery.\",\n    \"thumbnail\": \"SpaceX Stage Recovery\",\n    \"trigger\": \"Company catches both rocket components during test flight.\",\n    \"question\": \"Can routine rocket reusability transform space travel economics?\",\n    \"score\": 90\n  },\n  {\n    \"title\": \"Cleantech Financing Expands Clean Energy Access\",\n    \"category\": \"Energy\",\n    \"headline\": \"Metafin raised funding from Lightrock to scale rural solar financing.\",\n    \"why\": \"Metafin secured capital to expand clean energy loan offerings.\",\n    \"summary\": \"Metafin raised funding to expand its rural solar financing platform.\",\n    \"care\": \"Reliable renewable energy access transforms rural business operations.\",\n    \"hook\": \"Discover how rural communities finance solar power.\",\n    \"thumbnail\": \"Rural Solar Financing\",\n    \"trigger\": \"Solar platform raises capital for regional expansion.\",\n    \"question\": \"How does decentralized solar financing impact rural enterprise growth?\",\n    \"score\": 80\n  },\n  {\n    \"title\": \"Renewable Energy Acquisitions Shape Market Scale\",\n    \"category\": \"Business\",\n    \"headline\": \"Aditya Birla Group completed the acquisition of Sprng Energy from Shell.\",\n    \"why\": \"Aditya Birla Group finalized its renewable platform purchase.\",\n    \"summary\": \"Aditya Birla Group completed its acquisition of Sprng Energy.\",\n    \"care\": \"Corporate investments drive structural shifts in renewable energy portfolios.\",\n    \"hook\": \"Explore the major renewable energy platform consolidation.\",\n    \"thumbnail\": \"Sprng Energy Acquisition\",\n    \"trigger\": \"Conglomerate finalizes clean energy company purchase.\",\n    \"question\": \"What does large scale consolidation mean for the energy sector?\",\n    \"score\": 84\n  },\n  {\n    \"title\": \"AI Models Integrate Advanced Capabilities\",\n    \"category\": \"Technology\",\n    \"headline\": \"Anthropic updated its Sonnet and Opus models with new 3D skills.\",\n    \"why\": \"Anthropic released updated artificial intelligence models with artifacts.\",\n    \"summary\": \"Anthropic released updated models featuring new 3D modeling artifacts.\",\n    \"care\": \"Users leverage advanced artificial intelligence tools for design tasks.\",\n    \"hook\": \"See what the latest AI model updates can build.\",\n    \"thumbnail\": \"New AI Models\",\n    \"trigger\": \"Tech lab introduces upgraded software models.\",\n    \"question\": \"How will enhanced artifact capabilities change digital workflows?\",\n    \"score\": 88\n  },\n  {\n    \"title\": \"Online Platforms Face Regulatory Scrutiny\",\n    \"category\": \"Legal\",\n    \"headline\": \"The federal government and states filed a lawsuit against Roblox.\",\n    \"why\": \"Federal and state authorities sued Roblox over platform safety.\",\n    \"summary\": \"The FTC and state authorities filed a lawsuit against Roblox.\",\n    \"care\": \"Parents and regulators monitor digital platform safety standards.\",\n    \"hook\": \"Read about the government lawsuit against the game platform.\",\n    \"thumbnail\": \"Roblox Legal Action\",\n    \"trigger\": \"Regulators sue gaming company over child safety claims.\",\n    \"question\": \"What obligations do online gaming platforms have regarding safety?\",\n    \"score\": 86\n  }\n]",
+            "thoughtSignature": "EqQBCqEBAVjVB3utjUoZYZRPqQHoujCA5RKp99TICqmwHCHVEZSuUdPQuZFqgkQbg6ZF0oXJaRaYC8Twl0C67+tbaq7nlIYCebGwfQvgqWqKav9CL5znEn3yISG9zOGrJyQhT9+hXn/qSWhTzlE6FZKNvgKLGejftXc4jS7g+4zYyvVr0HbohIBlo3mdoGR+IK/l3gWgaGXzEzy7qNuw8Bju5Yj+UW4="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 6147,
+    "candidatesTokenCount": 1139,
+    "totalTokenCount": 7286,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 6147
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "s-8qa_b0Fsey4t4Pr-6EyAQ"
+}

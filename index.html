@@ -656,6 +656,8 @@
             font-weight: 300;
         }
 
+        .field-item.report-emphasis, .field-item.report-emphasis strong, .field-item.report-emphasis span { color: #ffffff; font-weight: 700; }
+
         /* Scrollbar styling */
         ::-webkit-scrollbar {
             width: 8px;
@@ -748,13 +750,13 @@
             .report-story-card {
                 padding: 18px;
             }
-            
+
             .report-header {
                 flex-direction: column;
                 gap: 12px;
                 align-items: flex-start;
             }
-            
+
             .report-header h3 {
                 font-size: 18px;
             }
@@ -765,19 +767,28 @@
                 text-align: center;
             }
         }
-    </style>
+
+.hosted .local-only { display:none !important; }
+.quick-report { display:inline-block; color:white; background:#0369a1; padding:10px 18px; border-radius:8px; margin-top:16px; text-decoration:none; font-weight:600; }
+@media(max-width:700px) {
+ body { padding:0; } .canvas-container { padding:16px; border-radius:0; }
+ header { align-items:stretch; } nav { flex-wrap:nowrap; overflow-x:auto; justify-content:flex-start; padding-bottom:5px; }
+ nav a { flex:0 0 auto; white-space:nowrap; } .hero-banner { padding:20px; } .panel-body { padding:14px; }
+}
+.canvas-container, .hero-banner, .panel { border-radius:10px; }
+</style>
 </head>
 <body>
     <div class="canvas-container">
         <!-- Header -->
         <header>
             <a href="#" class="logo">DS<span>B</span><span class="logo-highlight">Command</span></a>
-            <nav>
-                <a href="#" class="nav-link active" data-tab="dashboard">Dashboard</a>
-                <a href="#" class="nav-link" data-tab="report">Latest Report</a>
+            <nav aria-label="Dashboard navigation">
+                <a href="#" class="nav-link" data-tab="dashboard">Dashboard</a>
+                <a href="#" class="nav-link active" data-tab="report">Latest Report</a>
                 <a href="#" class="nav-link" data-tab="candidates">Candidates</a>
                 <a href="#" class="nav-link" data-tab="history">History</a>
-                <a href="#" class="nav-link" data-tab="settings">Settings</a>
+                <a href="#" class="nav-link local-only" data-tab="settings">Settings</a>
             </nav>
         </header>
 
@@ -785,24 +796,25 @@
         <div class="hero-banner">
             <h1 id="hero-title">Dalal Street Bets</h1>
             <p>Content Discovery & Distribution Center: Scanning global markets for viral technology and financial opportunities, scoring impact, and publishing automated briefings.</p>
+<a class="quick-report" href="#report" onclick="switchTab('report'); return false;">Read Latest Report</a>
             <div class="status-badge">
-                <span class="dot"></span> System Ready
+                <span class="dot"></span> Checking report
             </div>
         </div>
 
         <!-- Dashboard Tab Content -->
-        <div id="dashboard" class="tab-content active">
+        <div id="dashboard" class="tab-content">
             <div class="dsb-grid">
                 <!-- Main Operations -->
                 <div>
-                    <div class="panel">
+                    <div class="panel local-only">
                         <div class="panel-header">
                             <h2>Operations Control</h2>
-                            <span class="badge badge-success">Schedule Active</span>
+                            <span class="badge" id="schedule-status">Schedule configured · 6:00 PM IST</span>
                         </div>
                         <div class="panel-body">
                             <p style="margin-bottom: 20px;">Use the actions below to manually trigger scanner operations or execute immediate distribution to external platforms.</p>
-                            
+
                             <div style="display: flex; gap: 15px; flex-wrap: wrap;">
                                 <button class="btn btn-primary" id="btn-scan">Trigger RSS Scan</button>
                                 <button class="btn" id="btn-distribute">Manually Distribute Report</button>
@@ -830,8 +842,8 @@
                                 </div>
                                 <div style="border-left: 1px solid #e4dfd5;"></div>
                                 <div>
-                                    <div style="font-family: 'Oswald', sans-serif; font-size: 36px; font-weight: bold; color: #444444;" id="stat-cron-time">12:00 PM</div>
-                                    <div style="font-size: 13px; font-weight: bold; text-transform: uppercase; color: #777777;">Next Scheduled Run</div>
+                                    <div style="font-family: 'Oswald', sans-serif; font-size: 36px; font-weight: bold; color: #444444;" id="stat-cron-time">6:00 PM IST</div>
+                                    <div style="font-size: 13px; font-weight: bold; text-transform: uppercase; color: #777777;">Daily Schedule</div>
                                 </div>
                             </div>
                         </div>
@@ -859,7 +871,7 @@
                                     <span class="value"><span class="badge badge-danger">Not Configured</span></span>
                                 </li>
                             </ul>
-                            <button class="btn btn-secondary" style="width: 100%; margin-top: 20px; font-size: 12px; padding: 8px 15px;" onclick="switchTab('settings')">Configure Keys</button>
+                            <button class="btn btn-secondary local-only" style="width: 100%; margin-top: 20px; font-size: 12px; padding: 8px 15px;" onclick="switchTab('settings')">Configure Keys</button>
                         </div>
                     </div>
 
@@ -884,7 +896,7 @@
         </div>
 
         <!-- Report Tab Content -->
-        <div id="report" class="tab-content">
+        <div id="report" class="tab-content active">
             <div class="panel">
                 <div class="panel-header">
                     <h2>Latest Content Report</h2>
@@ -927,7 +939,7 @@
                 </div>
                 <div class="panel-body">
                     <p style="margin-bottom: 20px;">These topics have been covered in the last 7 days and will be filtered out automatically to prevent duplicate stories.</p>
-                    
+
                     <div class="table-responsive">
                         <table>
                             <thead>
@@ -948,14 +960,14 @@
         </div>
 
         <!-- Settings Tab Content -->
-        <div id="settings" class="tab-content">
+        <div id="settings" class="tab-content local-only">
             <div class="panel">
                 <div class="panel-header">
                     <h2>API & Integration Settings</h2>
                 </div>
                 <div class="panel-body">
                     <p style="margin-bottom: 20px;">These credentials configure the external distribution endpoints. Values are saved to your local `.env` configuration file.</p>
-                    
+
                     <form id="settings-form">
                         <div class="form-group">
                             <label for="notion_token">Notion Internal Integration Token</label>
@@ -1010,10 +1022,10 @@
         function switchTab(tabId) {
             navLinks.forEach(l => l.classList.remove('active'));
             tabContents.forEach(c => c.classList.remove('active'));
-            
+
             const activeLink = document.querySelector(`nav a[data-tab="${tabId}"]`);
             const activeContent = document.getElementById(tabId);
-            
+
             if (activeLink) activeLink.classList.add('active');
             if (activeContent) activeContent.classList.add('active');
         }
@@ -1021,16 +1033,16 @@
         // Parse markdown file format to beautiful HTML structure
         function parseMarkdownToHtml(markdown) {
             if (!markdown) return '';
-            
+
             const lines = markdown.split('\n');
             let html = '';
             let inCard = false;
             let inPriorityList = false;
-            
+
             for (let i = 0; i < lines.length; i++) {
                 let line = lines[i].trim();
                 if (!line) continue;
-                
+
                 // Dividers
                 if (line === '---') {
                     if (inCard) {
@@ -1041,19 +1053,19 @@
                     inPriorityList = false;
                     continue;
                 }
-                
+
                 // Daily Content Report Header
                 if (line.toUpperCase() === 'DAILY CONTENT REPORT') {
                     html += `<h2 style="font-family: var(--font-display); font-size: 26px; text-align: center; text-transform: uppercase; color: var(--text-primary); margin-bottom: 5px; letter-spacing: 1px; font-weight: 700; background: linear-gradient(to right, #ffffff, var(--text-secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">${line}</h2>`;
                     continue;
                 }
-                
+
                 // Date
                 if (line.startsWith('Date:')) {
                     html += `<div style="text-align: center; font-size: 13px; color: var(--text-secondary); margin-bottom: 35px; font-weight: bold; letter-spacing: 0.5px;">${line}</div>`;
                     continue;
                 }
-                
+
                 // Categories
                 if (line === 'TOP 5 BREAKING NEWS' || line === 'TOP 5 BUSINESS STORIES' || line === 'TOP 5 EVERGREEN FACTS') {
                     if (inCard) {
@@ -1064,7 +1076,7 @@
                     html += `<h3 style="font-family: var(--font-display); font-size: 18px; color: ${sectionColor}; border-bottom: 2px solid ${sectionColor}; padding-bottom: 8px; margin: 40px 0 20px 0; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600;">${line}</h3>`;
                     continue;
                 }
-                
+
                 if (line === "TODAY'S TOP 3 PRIORITY POSTS" || line === "TODAY’S TOP 3 PRIORITY POSTS") {
                     if (inCard) {
                         html += '</div></div>';
@@ -1075,12 +1087,12 @@
                     html += '<ol style="padding-left: 25px; margin-bottom: 20px; font-size: 14px; font-weight: 600; color: var(--text-primary); display: flex; flex-direction: column; gap: 10px;">';
                     continue;
                 }
-                
+
                 // Priority List Items
                 if (inPriorityList && /^\d+\./.test(line)) {
                     const itemText = line.replace(/^\d+\.\s*/, '');
                     html += `<li style="line-height: 1.5; color: var(--text-primary); font-weight: 400; padding: 8px 14px; background-color: rgba(255,255,255,0.02); border: 1px solid var(--border-color); border-radius: 6px;">${itemText}</li>`;
-                    
+
                     let nextLine = (i + 1 < lines.length) ? lines[i+1].trim() : '';
                     if (!nextLine || !/^\d+\./.test(nextLine)) {
                         html += '</ol>';
@@ -1088,7 +1100,7 @@
                     }
                     continue;
                 }
-                
+
                 // Story Header (starts with optionally space and digits, dot, space)
                 const isStoryHeader = /^\s*\d+\.\s+/.test(line);
                 if (isStoryHeader) {
@@ -1096,13 +1108,13 @@
                         html += '</div></div>';
                     }
                     inCard = true;
-                    
+
                     const numMatch = line.match(/^\s*(\d+)\.\s+/);
                     const numPrefix = numMatch ? `${numMatch[1]}. ` : '';
-                    
+
                     let cleanTitle = line.replace(/^\s*\d+\.\s*/, '').trim();
                     cleanTitle = cleanTitle.replace(/\s*-\s*$/, '').trim(); // Remove trailing hyphen
-                    
+
                     html += `
                         <div class="report-story-card">
                             <h4>${numPrefix}${cleanTitle}</h4>
@@ -1110,14 +1122,16 @@
                     `;
                     continue;
                 }
-                
+
                 // Fields
                 const fieldMatch = line.match(/^([^:]+):\s*(.*)$/);
                 if (fieldMatch) {
                     const fieldName = fieldMatch[1].trim();
                     const fieldValue = fieldMatch[2].trim();
-                    
-                    if (fieldName === 'Category') {
+
+                    if (['ENGAGEMENT TRIGGER', 'QUESTION'].includes(fieldName.toUpperCase())) {
+                        html += `<div class="field-item report-emphasis"><strong>${fieldName}:</strong><span>${fieldValue}</span></div>`;
+                    } else if (fieldName === 'Category') {
                         html += `<div style="font-size: 13px; color: var(--text-secondary);"><strong>Category:</strong> <span class="badge" style="background-color: rgba(255,255,255,0.05); color: var(--text-primary); border: 1px solid var(--border-color);">${fieldValue}</span></div>`;
                     } else if (fieldName === 'Source') {
                         html += `<div style="font-size: 13px; color: var(--text-secondary);"><strong>Source:</strong> <span style="color: var(--text-primary); font-weight: 500;">${fieldValue}</span></div>`;
@@ -1144,23 +1158,23 @@
                         formattedValue = formattedValue.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
                         html += `
                             <div class="field-item">
-                                <strong>${fieldName}:</strong> 
+                                <strong>${fieldName}:</strong>
                                 <span>${formattedValue}</span>
                             </div>
                         `;
                     }
                     continue;
                 }
-                
+
                 // Normal paragraph lines
                 let formattedLine = line.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
                 html += `<p style="margin-bottom: 12px; line-height: 1.5; font-size: 14px; color: var(--text-secondary); font-weight: 300;">${formattedLine}</p>`;
             }
-            
+
             if (inCard) {
                 html += '</div></div>';
             }
-            
+
             return html;
         }
 
@@ -1168,14 +1182,13 @@
         const API_BASE = window.location.protocol === 'file:' ? 'http://localhost:8080' : '';
         let isLocalServerRunning = false;
 
-        function updateStatusBadge() {
+        const hosted = location.protocol !== 'file:' && !['localhost','127.0.0.1'].includes(location.hostname);
+        if (hosted) document.body.classList.add('hosted');
+        function updateStatusBadge(data) {
             const badge = document.querySelector('.status-badge');
-            if (!badge) return;
-            
-            // Always show System Ready as requested by the user
-            badge.style.backgroundColor = 'rgba(16, 185, 129, 0.1)';
-            badge.style.borderColor = 'rgba(16, 185, 129, 0.2)';
-            badge.innerHTML = '<span class="dot" style="background-color: var(--accent-green); box-shadow: 0 0 10px var(--accent-green);"></span> System Ready';
+            const date = (data.latest_report_name || '').match(/\d{4}-\d{2}-\d{2}/);
+            badge.textContent = date ? 'Latest report: ' + date[0] : 'No report available';
+            badge.style.position = 'static'; badge.style.marginTop = '12px';
         }
 
         function reloadDataJs() {
@@ -1197,31 +1210,20 @@
         async function loadData() {
             try {
                 let data = null;
-                
-                // Try fetching from the local server first
-                if (window.location.protocol === 'file:') {
+
+                isLocalServerRunning = false;
+                if (!hosted && location.protocol !== 'file:') {
                     try {
-                        const res = await fetch('http://localhost:8080/api/data');
-                        if (res.ok) {
-                            data = await res.json();
-                            isLocalServerRunning = true;
-                        }
-                    } catch (e) {
-                        console.log("Local server is not running at http://localhost:8080. Using offline data.js");
-                    }
-                } else {
-                    const res = await fetch('/api/data');
-                    if (res.ok) {
-                        data = await res.json();
-                        isLocalServerRunning = true;
-                    }
+                        const res = await fetch('/api/data');
+                        if (res.ok) { data = await res.json(); isLocalServerRunning = true; }
+                    } catch (e) { console.info('Using published snapshot'); }
                 }
-                
+
                 // Fallback to data.js offline variable
                 if (!data) {
                     data = await reloadDataJs();
                 }
-                
+
                 if (!data) {
                     console.warn("DSB_DATA is not defined yet.");
                     document.getElementById('report-viewer-content').innerHTML = `
@@ -1232,23 +1234,23 @@
                     `;
                     return;
                 }
-                
-                updateStatusBadge();
-                
+
+                updateStatusBadge(data)
+
                 // Set stats counts
                 document.getElementById('stat-candidates-count').textContent = data.candidates ? data.candidates.length : 0;
                 document.getElementById('candidates-count-badge').textContent = (data.candidates ? data.candidates.length : 0) + " Fresh";
                 document.getElementById('stat-history-count').textContent = data.history ? data.history.length : 0;
                 document.getElementById('history-count-badge').textContent = (data.history ? data.history.length : 0) + " Stories";
-                
+
                 // Set env status badges
                 const envList = document.getElementById('env-status-list');
                 envList.innerHTML = '';
-                
+
                 const driveConfig = data.env_status.GOOGLE_DOCS_FOLDER_ID && data.env_status.GOOGLE_DOCS_FOLDER_ID.configured;
                 const sheetsConfig = data.env_status.GOOGLE_SHEETS_SPREADSHEET_ID && data.env_status.GOOGLE_SHEETS_SPREADSHEET_ID.configured;
                 const notionConfig = data.env_status.NOTION_TOKEN && data.env_status.NOTION_TOKEN.configured;
-                
+
                 envList.innerHTML += `
                     <li>
                         <span class="label">Google Drive Integration</span>
@@ -1321,7 +1323,7 @@
                         const dateB = b.date || '';
                         return dateB.localeCompare(dateA);
                     });
-                    
+
                     sortedHistory.forEach(hist => {
                         const row = document.createElement('tr');
                         row.innerHTML = `
@@ -1344,7 +1346,7 @@
         // Form Submit
         document.getElementById('settings-form').addEventListener('submit', async (e) => {
             e.preventDefault();
-            
+
             // Allow submit only if server is running
             if (window.location.protocol === 'file:' && !isLocalServerRunning) {
                 alert("⚠️ Settings Save Disabled:\n\nTo save settings, you must launch the dashboard server first using 'run_dashboard.bat'.");
@@ -1355,7 +1357,7 @@
             const dbId = document.getElementById('notion_db_id').value;
             const folderId = document.getElementById('google_folder_id').value;
             const sheetId = document.getElementById('google_sheet_id').value;
-            
+
             const params = {};
             if (token) params["NOTION_TOKEN"] = token;
             if (dbId) params["NOTION_DATABASE_ID"] = dbId;

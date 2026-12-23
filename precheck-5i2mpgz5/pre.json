@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "[\n  {\n    \"id\": 4,\n    \"india\": true,\n    \"event\": \"Sensex and Nifty indices decline\",\n    \"a\": 2,\n    \"b\": 2,\n    \"fact\": \"The BSE Sensex declined 446.26 points and the NSE Nifty shed 97.35 points.\",\n    \"lesson\": \"Market sentiment is sensitive to global economic indicators like crude oil prices and bond yields.\"\n  },\n  {\n    \"id\": 10,\n    \"india\": true,\n    \"event\": \"Traya raises Series C funding from Verlinvest\",\n    \"a\": 2,\n    \"b\": 1,\n    \"fact\": \"Traya raised ₹500 crore in a Series C funding round from Verlinvest.\",\n    \"lesson\": \"Consumer-focused startups with clear health niches attract significant institutional capital.\"\n  },\n  {\n    \"id\": 15,\n    \"india\": false,\n    \"event\": \"SpaceX recovers Starship booster and spacecraft\",\n    \"a\": 0,\n    \"b\": 0,\n    \"fact\": \"SpaceX successfully recovered both the Starship booster and the spacecraft in the same test flight.\",\n    \"lesson\": \"Iterative testing is essential for achieving rocket reusability.\"\n  },\n  {\n    \"id\": 20,\n    \"india\": true,\n    \"event\": \"Aditya Birla Group acquires Sprng Energy\",\n    \"a\": 0,\n    \"b\": 0,\n    \"fact\": \"The Aditya Birla Group completed the acquisition of Sprng Energy from Shell for ₹17,200 crore.\",\n    \"lesson\": \"Strategic acquisitions are a primary method for scaling renewable energy capacity.\"\n  },\n  {\n    \"id\": 21,\n    \"india\": true,\n    \"event\": \"Vedanta Aluminium announces share buyback\",\n    \"a\": 0,\n    \"b\": 0,\n    \"fact\": \"Vedanta Aluminium announced a ₹3,400 crore share buyback at ₹425 per share.\",\n    \"lesson\": \"Share buybacks are used by companies to return capital to shareholders.\"\n  },\n  {\n    \"id\": 24,\n    \"india\": true,\n    \"event\": \"Wow! Momo enters burger market with Drip Burger\",\n    \"a\": 0,\n    \"b\": 0,\n    \"fact\": \"Momo Foods is entering the burger market with a new venture called Drip Burger.\",\n    \"lesson\": \"Established food brands often leverage existing operational models to diversify into new categories.\"\n  },\n  {\n    \"id\": 34,\n    \"india\": true,\n    \"event\": \"ABB wins order from Indian Railways\",\n    \"a\": 0,\n    \"b\": 1,\n    \"fact\": \"ABB secured an order worth ₹271 crore to supply traction technologies for Indian Railways locomotives.\",\n    \"lesson\": \"Infrastructure modernization projects provide stable long-term contracts for technology suppliers.\"\n  },\n  {\n    \"id\": 36,\n    \"india\": true,\n    \"event\": \"A91 Partners invests in Bergner India\",\n    \"a\": 0,\n    \"b\": 1,\n    \"fact\": \"A91 Partners invested ₹250 crore in the kitchenware maker Bergner India.\",\n    \"lesson\": \"Private equity investment supports manufacturing expansion and market reach for consumer brands.\"\n  },\n  {\n    \"id\": 37,\n    \"india\": true,\n    \"event\": \"Scaler plans investment in AI education\",\n    \"a\": 0,\n    \"b\": 0,\n    \"fact\": \"Scaler plans to invest ₹3,000 crore over 30 years to build an AI education and research ecosystem.\",\n    \"lesson\": \"Long-term investment in specialized education is a strategy to address emerging skill gaps.\"\n  },\n  {\n    \"id\": 45,\n    \"india\": true,\n    \"event\": \"Adani Enterprises clarifies stance on airline venture\",\n    \"a\": 0,\n    \"b\": 0,\n    \"fact\": \"Adani Enterprises stated it is not envisaging any material engagement regarding an airline venture with Rakesh Gangwal.\",\n    \"lesson\": \"Publicly listed companies must provide formal clarifications to address market rumors.\"\n  },\n  {\n    \"id\": 48,\n    \"india\": true,\n    \"event\": \"Capri Global raises funds via QIP\",\n    \"a\": 0,\n    \"b\": 0,\n    \"fact\": \"Capri Global raised ₹3,500 crore through a Qualified Institutional Placement.\",\n    \"lesson\": \"Institutional placements allow companies to raise significant capital from professional investors.\"\n  }\n]",
+            "thoughtSignature": "ErcBCrQBAVjVB3to/ylAG5BHGElzHFN0i08rjxU6OTAq3kBOTTQd6d0oN9rlAB4uPcw08DQjUEKuQ11ghQKzXnVthHKw5kilan/p1BvL07Wsx2dfBoRKccy6oVSVwe60tDc9DZOMINw9GIddopj7poMLa1E5DHhvURkDpomnnuJ3702l86opNLA8Y7Q7EQ4UI+qeJ6m+1VsGZ+9x4ndx6sbpXZAQxS4gydxCteYldTaGaD251eVohaz9"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13572,
+    "candidatesTokenCount": 1092,
+    "totalTokenCount": 14664,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13572
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.1-flash-lite",
+  "responseId": "4PAqa8usN_CRjuMPjYaFgA8"
+}

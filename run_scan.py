@@ -74,12 +74,13 @@ def fetch_feed_items(name, url):
             pub_text = pub_date.text if pub_date is not None else ""
             
             # Clean Google News titles (usually ends with " - Source Name")
-            if " - " in title_text:
+            if name != "TechCrunch" and " - " in title_text:
                 title_text = " - ".join(title_text.split(" - ")[:-1])
                 
             if title_text and link_text:
                 items.append({
                     "headline": title_text.strip(),
+                    "publisher": item.findtext("source") or name,
                     "url": link_text.strip(),
                     "published": pub_text,
                     "feed": name

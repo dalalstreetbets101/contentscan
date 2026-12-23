@@ -15,3 +15,5 @@ server_log.log
 # Antigravity & scratch
 .gemini/
 scratch/
+
+.verification/

@@ -1,14 +1,14 @@
 window.DSB_DATA = {
   "status": "ready",
-  "cron_time": "12:00 PM IST (Daily)",
+  "cron_time": "6:00 PM IST (Daily)",
   "env_status": {
     "NOTION_TOKEN": {
-      "configured": true,
-      "masked": "ntn_...Fa0C"
+      "configured": false,
+      "masked": ""
     },
     "NOTION_DATABASE_ID": {
-      "configured": true,
-      "masked": "3bd0...ba39"
+      "configured": false,
+      "masked": ""
     },
     "GOOGLE_DOCS_FOLDER_ID": {
       "configured": false,
