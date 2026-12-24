@@ -1,0 +1,85 @@
+{
+  "status": "manual_review",
+  "audit": "Insufficient passing candidates",
+  "stories": [
+    {
+      "story": 1,
+      "url": "https://www.thehindu.com/business/Industry/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851512.ece",
+      "flags": []
+    },
+    {
+      "story": 2,
+      "url": "https://yourstory.com/2026/12/scripbox-files-confidential-ipo-papers-with-sebi",
+      "flags": []
+    },
+    {
+      "story": 3,
+      "url": "https://www.business-standard.com/companies/news/hyundai-motor-india-cfo-wangdo-hur-resigns-ilsun-yoon-to-take-over-126122301013_1.html",
+      "flags": []
+    },
+    {
+      "story": 4,
+      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "flags": [
+        "Unsupported figures or status"
+      ]
+    },
+    {
+      "story": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "flags": []
+    },
+    {
+      "story": 6,
+      "url": "https://www.business-standard.com/companies/news/former-nokia-india-head-tarun-chhabra-appointed-as-chairman-md-of-bsnl-126122301106_1.html",
+      "flags": []
+    },
+    {
+      "story": 7,
+      "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html",
+      "flags": []
+    },
+    {
+      "story": 8,
+      "url": "https://yourstory.com/2026/12/tamil-nadu-backs-13-spacetech-startups-in-first-phase-of-fund",
+      "flags": []
+    },
+    {
+      "story": 9,
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "flags": []
+    },
+    {
+      "story": 10,
+      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "flags": [
+        "Generic or unmatched headline"
+      ]
+    },
+    {
+      "story": 11,
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+      "flags": []
+    },
+    {
+      "story": 12,
+      "url": "https://www.ndtvprofit.com/technology/sbi-flags-suspected-cyber-incident-as-unusual-traffic-from-few-ips-hit-insurers-online-app-12509930#publisher=newsstand",
+      "flags": []
+    },
+    {
+      "story": 13,
+      "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+      "flags": []
+    },
+    {
+      "story": 14,
+      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+      "flags": []
+    },
+    {
+      "story": 15,
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "flags": []
+    }
+  ]
+}
