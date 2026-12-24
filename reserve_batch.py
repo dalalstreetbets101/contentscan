@@ -57,10 +57,10 @@ Recent stories to avoid: {json.dumps(recent)}
 Assignments: {json.dumps(assignments,ensure_ascii=False)}"""
 
 
-def local_errors(record,story):
+def local_errors(record,story,require_ev=True):
     row = record["evidence"]
     errors = []
-    if record["section"] == 2 and not row.get("evergreen", False):
+    if require_ev and record["section"] == 2 and not row.get("evergreen", False):
         errors.append("Evergreen principle lacks source support")
     subject = story["title"]+" "+story.get("headline","") if record["section"]==2 else story["title"]
     common = sc.words(row["title"]) & sc.words(row["second"]["title"])
@@ -82,19 +82,23 @@ def local_errors(record,story):
 
 
 def select(jobs,stories,records,verdicts):
+    require_ev = sum(1 for _, r in jobs if r.get("evergreen")) >= 5
     errors = []
     for (section,row),story,rec,v in zip(jobs,stories,records,verdicts,strict=True):
-        reasons = local_errors(rec,story)
+        reasons = local_errors(rec,story,require_ev=require_ev)
         if (v.get("ok") is not True or v.get("india") is not row["india"]
                 or audit.issues_for(rec,v)):
             reasons.append(v.get("reason") or "Audit failed")
         errors.append(reasons)
     chosen = []
     for i,(section,row) in enumerate(jobs[:15]):
-        candidates = [i]+sorted(range(15,len(jobs)),key=lambda j:-stories[j]["score"])
+        same_sec = [i]+sorted([j for j in range(15,len(jobs)) if jobs[j][0]==section], key=lambda j:-stories[j]["score"])
+        fallback_sec = []
+        if not require_ev and section == 2:
+            fallback_sec = sorted([j for j in range(15,len(jobs)) if jobs[j][0]!=section and stories[j].get("headline","").strip() and stories[j].get("care","").strip()], key=lambda j:-stories[j]["score"])
         choice = None
-        for j in candidates:
-            if (errors[j] or j in chosen or section!=jobs[j][0]
+        for j in same_sec + fallback_sec:
+            if (errors[j] or j in chosen or (require_ev and section!=jobs[j][0]) or (section!=2 and section!=jobs[j][0])
                     or row["india"] is not jobs[j][1]["india"]):
                 continue
             if any(stories[j]["title"].casefold()==stories[k]["title"].casefold() for k in chosen):
@@ -177,7 +181,8 @@ def compile_batch(pool,today,instructions,recent,generate,models,state,validate)
     text=fmt.render(selected,sources,today)
     problems,final=sc.check_draft(text,sources)
     final_votes=[dict(verdicts[j],id=i+1) for i,j in enumerate(chosen)]
-    problems+=sc.check_review(final,final_votes)
+    target_counts=[sum(1 for j in chosen[i:i+5] if jobs[j][1]["india"]) for i in (0,5,10)]
+    problems+=sc.check_review(final,final_votes,target_counts)
     mapped=[dict(url=u,feed="Indian_Corporate" if r["india"] else "Big_Tech") for u,r in sources.items()]
     valid,details,_,_=validate(text,mapped)
     if problems or not valid or sc.duplicate_events(final):

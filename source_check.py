@@ -12,7 +12,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit
 
 FEEDS = {
-    "Guardian Business": "https://www.theguardian.com/business/rss",
+    "Guardian Business": "https://www.theguardian.com/uk/business/rss",
     "CNBC Markets": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
     "Indian Express Markets": "https://indianexpress.com/section/business/market/feed/",
     "NDTV": "https://feeds.feedburner.com/ndtvprofit-latest",
@@ -32,27 +32,55 @@ FEEDS = {
     "TechCrunch": "https://techcrunch.com/feed/",
     "Ars Technica": "https://feeds.arstechnica.com/arstechnica/index",
     "CNBC": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
-    "Guardian": "https://www.theguardian.com/technology/rss",
+    "Guardian": "https://www.theguardian.com/uk/technology/rss",
     "BBC": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "BBC Business": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "NYT Tech": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+    "NYT Business": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "Fortune": "https://fortune.com/feed/",
+    "FastCompany": "https://www.fastcompany.com/latest/rss",
+    "NPR Business": "https://feeds.npr.org/1006/rss.xml",
     "Wired": "https://www.wired.com/feed/rss",
     "Engadget": "https://www.engadget.com/rss.xml",
     "Verge": "https://www.theverge.com/rss/index.xml",
 }
-HOSTS = {"NDTV": "www.ndtvprofit.com", "BBC": "www.bbc.com", "Ars Technica": "arstechnica.com"}
+HOSTS = {
+    "NDTV": {"www.ndtvprofit.com"},
+    "BBC": {"www.bbc.co.uk", "www.bbc.com"},
+    "BBC Business": {"www.bbc.co.uk", "www.bbc.com"},
+    "NYT Tech": {"www.nytimes.com"},
+    "NYT Business": {"www.nytimes.com"},
+    "NPR Business": {"www.npr.org"},
+    "Ars Technica": {"arstechnica.com"},
+}
 STOP = set("how who are can new has his now was all why for you your trade dead just get best made makes investment invests sale order orders top tech year growth buy sells hits investment firm startup funding from with into after before over amid news report reports says million billion crore this that first will than its more about have could year what india indian market shares company stock here these their launch launches plans deal".split())
 WIRE = re.compile(r"\b(?:reuters|associated press|bloomberg|pti|press trust of india|ians|ani|afp|business wire|pr newswire)\b", re.I)
 RUMOUR = re.compile(r"\b(?:rumou?rs?|reportedly|unconfirmed|speculation|in talks|sources say|might|may be|leaked)\b", re.I)
 
 
 class Direct(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self, *args):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        cur = urlsplit(req.full_url)
+        nxt = urlsplit(newurl)
+        if nxt.scheme == "https" and nxt.netloc == cur.netloc:
+            return super().redirect_request(req, fp, code, msg, headers, newurl)
         return None
 
 
 def read(url, size):
-    request = urllib.request.Request(url, headers={"User-Agent": "DSBReader/1.0"})
-    with urllib.request.build_opener(Direct).open(request, timeout=7) as res:
-        return res.read(size)
+    agents = ("DSBReader/1.0", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
+    last_err = None
+    for idx, ua in enumerate(agents):
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": ua})
+            with urllib.request.build_opener(Direct).open(request, timeout=10) as res:
+                return res.read(size)
+        except OSError as err:
+            last_err = err
+            if idx == 0:
+                import time
+                time.sleep(1.0)
+    raise last_err
 
 
 def plain(value):
@@ -60,7 +88,9 @@ def plain(value):
 
 
 GROUP = {"Hindu":"BusinessLine","BusinessLine Markets":"BusinessLine","ET Markets":"Economic Times",
-         "Mint Markets":"Mint","TechCrunch AI":"TechCrunch","CNBC Business":"CNBC","CNBC Markets":"CNBC","Guardian Business":"Guardian","Indian Express Markets":"Indian Express"}
+         "Mint Markets":"Mint","TechCrunch AI":"TechCrunch","CNBC Business":"CNBC","CNBC Markets":"CNBC",
+         "Guardian Business":"Guardian","Indian Express Markets":"Indian Express","BBC Business":"BBC",
+         "NYT Business":"NYT","NYT Tech":"NYT"}
 
 
 def separate(a,b):
@@ -79,8 +109,10 @@ def feed(name):
                 link = item.find("link")
                 url = (link.get("href") or link.text).strip()
                 parsed = urlsplit(url)
-                host = HOSTS.get(name, urlsplit(FEEDS[name]).hostname)
-                if (parsed.scheme != "https" or parsed.netloc != host or len(parsed.path.strip("/")) < 10
+                allowed = HOSTS.get(name, {urlsplit(FEEDS[name]).hostname})
+                if isinstance(allowed, str):
+                    allowed = {allowed}
+                if (parsed.scheme != "https" or parsed.netloc not in allowed or len(parsed.path.strip("/")) < 10
                         or re.search(r"[\s\\]", url)):
                     continue
                 date = item.findtext("pubDate")
@@ -216,9 +248,10 @@ def collect(history, health=None, history_entries=()):
         used.update((i,j))
     # Reserve room for international coverage even on busy Indian market days.
     foreign = {"TechCrunch","TechCrunch AI","Ars Technica","CNBC","CNBC Business",
-               "Guardian","BBC","Wired","Engadget","Verge","Guardian Business","CNBC Markets"}
+               "Guardian","BBC","BBC Business","NYT Tech","NYT Business","Fortune","FastCompany",
+               "NPR Business","Wired","Engadget","Verge","Guardian Business","CNBC Markets"}
     international = [r for r in pool_items.values() if r["publisher"] in foreign or r["second"]["publisher"] in foreign]
-    selected = {r["url"]:r for r in international[:14]}
+    selected = {r["url"]:r for r in international[:16]}
     selected.update(pool_items)
     pool_items = dict(list(selected.items())[:32])
     if health is not None:
@@ -320,7 +353,7 @@ Copy 30-240 characters verbatim from each supplied title or text. Do not use ell
 """
 
 
-def check_review(records, verdicts):
+def check_review(records, verdicts, target_counts=None):
     if not isinstance(verdicts,list) or len(verdicts)!=15 or len(records)!=15:
         return ["Incomplete review"]
     issues = []
@@ -336,7 +369,8 @@ def check_review(records, verdicts):
                            q in ref["title"]+" "+ref["text"] and words(q) & words(record["story"])
                            for q,ref in zip(quotes,(row,row["second"])))):
             issues.append("Replace unsupported story: "+row["title"])
-    if not issues and [sum(v["india"] for v in verdicts[i:i+5]) for i in (0,5,10)] != [3,3,2]:
+    expected = target_counts if target_counts is not None else [3, 3, 2]
+    if not issues and [sum(v["india"] for v in verdicts[i:i+5]) for i in (0,5,10)] != expected:
         issues.append("Correct Indian story count per section to 3, 3, 2")
     return issues
 

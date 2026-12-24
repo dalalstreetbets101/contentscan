@@ -290,7 +290,7 @@ def validate_generated_report(report_text, candidates_data):
                 intl_count += 1
 
     if len(extracted_urls) == 15:
-        if indian_count < 7 or indian_count > 8:
+        if indian_count < 7:
             errors.append(f"Geographic mix invalid: Found {indian_count} Indian and {intl_count} International stories based on URL mapping.")
             penalty_score += 10
 

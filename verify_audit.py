@@ -11,10 +11,11 @@ def lines(ref):
 
 def audit(records, generate, model, state):
     pending, verdicts, keys = [], [], []
+    rejected = state.data.setdefault("rejected", {})
     for r in records:
         key = state.digest(r)
         keys.append(key)
-        saved = state.data["passed"].get(key)
+        saved = state.data["passed"].get(key) or rejected.get(key)
         verdicts.append(saved)
         if saved is None:
             pending.append(r)
@@ -55,6 +56,8 @@ Check duplicates against all these headlines: """ + json.dumps([r["story"].split
     for r,key,v in zip(records,keys,verdicts):
         if v["ok"] and not issues_for(r,v):
             state.data["passed"][key]=v
+        elif v.get("ok") is False:
+            rejected[key]=v
     state.data["verdicts"]=verdicts
     state.save()
     return verdicts

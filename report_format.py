@@ -14,7 +14,8 @@ def international(row):
     if "india" in row:
         return not row["india"]
     world = {"TechCrunch","TechCrunch AI","Ars Technica","CNBC","CNBC Business",
-             "Guardian","BBC","Wired","Engadget","Verge","Guardian Business","CNBC Markets"}
+             "Guardian","BBC","BBC Business","NYT Tech","NYT Business","Fortune","FastCompany",
+             "NPR Business","Wired","Engadget","Verge","Guardian Business","CNBC Markets"}
     return bool({row["publisher"],row["second"]["publisher"]} & world)
 
 
@@ -26,7 +27,7 @@ def plan(items, excluded=()):
             continue
         group = global_rows if international(row) else local
         group.append(url)
-    if len(local)<8 or len(global_rows)<7:
+    if len(local) < 7 or len(local) + len(global_rows) < 15:
         raise ValueError("Insufficient regional coverage")
     def select(group, count):
         chosen, reserve = [], []
@@ -37,9 +38,27 @@ def plan(items, excluded=()):
             else:
                 chosen.append((url,tokens))
         return [url for url,_ in (chosen+reserve)[:count]]
-    home = select(local,8)
-    away = select(global_rows,7)
-    order = home[:3]+away[:2]+home[3:6]+away[2:4]+home[6:]+away[4:]
+    away_target = min(7, len(global_rows))
+    home_target = 15 - away_target
+    home = select(local, home_target)
+    away = select(global_rows, away_target)
+    # Distribute home/away across the 3 sections of 5 slots
+    sec_home = [min(3, len(home)), min(3, max(0, len(home) - 3)), max(0, len(home) - 6)]
+    if sec_home[2] > 5:
+        extra = sec_home[2] - 5
+        sec_home[2] = 5
+        for idx in (0, 1):
+            add = min(5 - sec_home[idx], extra)
+            sec_home[idx] += add
+            extra -= add
+    order = []
+    hi, ai = 0, 0
+    for h_cnt in sec_home:
+        a_cnt = 5 - h_cnt
+        order.extend(home[hi:hi + h_cnt])
+        order.extend(away[ai:ai + a_cnt])
+        hi += h_cnt
+        ai += a_cnt
     return {url:items[url] for url in order}
 
 
