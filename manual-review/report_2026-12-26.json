@@ -1,0 +1,87 @@
+{
+  "status": "manual_review",
+  "audit": "Insufficient passing candidates",
+  "stories": [
+    {
+      "story": 1,
+      "url": "https://www.thehindu.com/business/Industry/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851512.ece",
+      "flags": []
+    },
+    {
+      "story": 2,
+      "url": "https://www.thehindu.com/business/sbi-life-flags-suspected-cyber-security-event-blocks-ip-addresses/article71853946.ece",
+      "flags": []
+    },
+    {
+      "story": 3,
+      "url": "https://www.business-standard.com/companies/news/govt-extends-special-operating-norms-for-tata-power-s-mundra-till-may-2027-126122500551_1.html",
+      "flags": []
+    },
+    {
+      "story": 4,
+      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+      "flags": [
+        "Unsupported figures or status"
+      ]
+    },
+    {
+      "story": 5,
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "flags": []
+    },
+    {
+      "story": 6,
+      "url": "https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html",
+      "flags": []
+    },
+    {
+      "story": 7,
+      "url": "https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html",
+      "flags": []
+    },
+    {
+      "story": 8,
+      "url": "https://www.livemint.com/companies/news/it-services-industry-is-not-disappearing-anand-mahindra-on-ai-road-reading-evs-in-2027-new-year-letter-11798193203779.html",
+      "flags": []
+    },
+    {
+      "story": 9,
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "flags": []
+    },
+    {
+      "story": 10,
+      "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+      "flags": []
+    },
+    {
+      "story": 11,
+      "url": "https://economictimes.indiatimes.com/industry/services/retail/no-more-sneaky-discounts-new-e-commerce-rules-set-to-kick-in-from-january-1/articleshow/137012193.cms",
+      "flags": []
+    },
+    {
+      "story": 12,
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+      "flags": []
+    },
+    {
+      "story": 13,
+      "url": "https://www.ndtvprofit.com/markets/gold-rate-today-in-maharashtra-gold-and-silver-live-updates-today-december-25-check-18k-24k-22k-gold-prices-in-mumbai-delhi-chennai-bengaluru-and-othe-12510619#publisher=newsstand",
+      "flags": [
+        "The sources discuss different aspects: one focuses on MCX futures closing values, while the other gives detailed physical retail rates across metro cities, lacking exact cross-source factual correspondence for the specific prices."
+      ]
+    },
+    {
+      "story": 14,
+      "url": "https://www.livemint.com/companies/news/flipkart-minutes-dark-stores-quick-commerce-india-eternal-swiggy-11798190106841.html",
+      "flags": []
+    },
+    {
+      "story": 15,
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "flags": [
+        "Unsupported figures or status"
+      ]
+    }
+  ]
+}
