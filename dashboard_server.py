@@ -346,16 +346,24 @@ def update_data_js():
         print(f"Error updating data.js: {e}")
 
 
+def git_non_interactive_env():
+    env = os.environ.copy()
+    env["GIT_TERMINAL_PROMPT"] = "0"
+    env["GCM_INTERACTIVE"] = "never"
+    return env
+
+
 def sync_from_remote():
     try:
-        subprocess.run(["git", "fetch", "origin"], cwd=DIRECTORY, capture_output=True, text=True, timeout=30)
-        dirty = subprocess.run(["git", "diff", "--quiet"], cwd=DIRECTORY, capture_output=True)
-        staged = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=DIRECTORY, capture_output=True)
+        git_env = git_non_interactive_env()
+        subprocess.run(["git", "fetch", "origin"], cwd=DIRECTORY, env=git_env, capture_output=True, text=True, timeout=30)
+        dirty = subprocess.run(["git", "diff", "--quiet"], cwd=DIRECTORY, env=git_env, capture_output=True)
+        staged = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=DIRECTORY, env=git_env, capture_output=True)
         if dirty.returncode != 0 or staged.returncode != 0:
             return
-        behind = subprocess.run(["git", "rev-list", "--count", "HEAD..origin/main"], cwd=DIRECTORY, capture_output=True, text=True)
+        behind = subprocess.run(["git", "rev-list", "--count", "HEAD..origin/main"], cwd=DIRECTORY, env=git_env, capture_output=True, text=True)
         if behind.returncode == 0 and behind.stdout.strip().isdigit() and int(behind.stdout.strip()) > 0:
-            res = subprocess.run(["git", "merge", "--ff-only", "origin/main"], cwd=DIRECTORY, capture_output=True, text=True)
+            res = subprocess.run(["git", "merge", "--ff-only", "origin/main"], cwd=DIRECTORY, env=git_env, capture_output=True, text=True)
             if res.returncode == 0:
                 print(f"[AutoSync] Pulled latest reports from origin/main at {get_today_ist()}")
                 update_data_js()
@@ -387,10 +395,11 @@ def start_auto_sync():
                                 with open(os.path.join(DIRECTORY, "last_scan_date.txt"), "w", encoding="utf-8") as lf:
                                     lf.write(today_str)
                                 update_data_js()
-                                subprocess.run(["git", "add", "reports/", "candidates.json", "history.json", "data.js", "last_scan_date.txt"], cwd=DIRECTORY, capture_output=True)
-                                subprocess.run(["git", "commit", "-m", "Auto: Local fallback daily report update [skip ci]"], cwd=DIRECTORY, capture_output=True)
-                                subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], cwd=DIRECTORY, capture_output=True)
-                                subprocess.run(["git", "push", "origin", "main"], cwd=DIRECTORY, capture_output=True)
+                                git_env = git_non_interactive_env()
+                                subprocess.run(["git", "add", "reports/", "candidates.json", "history.json", "data.js", "last_scan_date.txt"], cwd=DIRECTORY, env=git_env, capture_output=True)
+                                subprocess.run(["git", "commit", "-m", "Auto: Local fallback daily report update [skip ci]"], cwd=DIRECTORY, env=git_env, capture_output=True)
+                                subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], cwd=DIRECTORY, env=git_env, capture_output=True)
+                                subprocess.run(["git", "push", "origin", "main"], cwd=DIRECTORY, env=git_env, capture_output=True)
                                 print(f"[AutoSync] Local fallback completed and synced for {today_str}.")
                             else:
                                 print(f"[AutoSync] Fallback compile ended with code {res.returncode}: {res.stdout[-400:]} {res.stderr[-400:]}")
