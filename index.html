@@ -1136,7 +1136,8 @@
                     } else if (fieldName === 'Source') {
                         html += `<div style="font-size: 13px; color: var(--text-secondary);"><strong>Source:</strong> <span style="color: var(--text-primary); font-weight: 500;">${fieldValue}</span></div>`;
                     } else if (fieldName === 'Virality Score') {
-                        html += `<div style="font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px;"><strong>Virality Score:</strong> <span style="font-family: var(--font-display); font-weight: 700; color: var(--accent-coral); font-size: 16px; line-height: 1;">${fieldValue}/100</span></div>`;
+                        const scoreDisplay = fieldValue.includes('/') ? fieldValue : `${fieldValue}/100`;
+                        html += `<div style="font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px;"><strong>Virality Score:</strong> <span style="font-family: var(--font-display); font-weight: 700; color: var(--accent-coral); font-size: 16px; line-height: 1;">${scoreDisplay}</span></div>`;
                     } else if (fieldName === 'Source URL') {
                         html += `
                             <div style="margin-top: 10px; border-top: 1px dashed var(--border-color); padding-top: 12px;">
@@ -1154,8 +1155,7 @@
                         html += `<div style="font-size: 14px; font-weight: 600; color: var(--accent-cyan); border-bottom: 1px dashed var(--border-color); padding-bottom: 8px; margin-bottom: 5px;">${fieldValue}</div>`;
                     } else {
                         // Why it matters, 1 Line Summary, Caption Hook, Why people care
-                        let formattedValue = fieldValue.replace(/\*\frac.*?\*\*/g, '<strong>$1</strong>');
-                        formattedValue = formattedValue.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+                        let formattedValue = fieldValue.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
                         html += `
                             <div class="field-item">
                                 <strong>${fieldName}:</strong>

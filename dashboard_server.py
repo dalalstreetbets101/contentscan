@@ -3,11 +3,24 @@ import socketserver
 import json
 import os
 import subprocess
+import tempfile
+import threading
+import time
 import urllib.parse
 from datetime import datetime, timezone, timedelta
 
 PORT = 8080
 DIRECTORY = os.path.dirname(os.path.abspath(__file__))
+SCAN_LOCK = threading.Lock()
+
+
+def get_python_path():
+    python_path = r"C:\Users\mohdu\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe"
+    return python_path if os.path.exists(python_path) else "python"
+
+
+def get_today_ist():
+    return (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).strftime("%Y-%m-%d")
 
 class DashboardHandler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
@@ -134,19 +147,28 @@ class DashboardHandler(http.server.SimpleHTTPRequestHandler):
 
     def handle_run_scan(self):
         try:
-            # Find python runtime
-            python_path = r"C:\Users\mohdu\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe"
-            if not os.path.exists(python_path):
-                python_path = "python"
-                
-            script_path = os.path.join(DIRECTORY, "run_scan.py")
-            result = subprocess.run([python_path, script_path], capture_output=True, text=True, check=True)
-            
-            response = {
-                "success": True,
-                "stdout": result.stdout,
-                "stderr": result.stderr
-            }
+            with SCAN_LOCK:
+                python_path = get_python_path()
+                scan_script = os.path.join(DIRECTORY, "run_scan.py")
+                result = subprocess.run([python_path, scan_script], cwd=DIRECTORY, capture_output=True, text=True, check=True)
+                stdout = result.stdout
+                stderr = result.stderr
+
+                today_str = get_today_ist()
+                today_report = os.path.join(DIRECTORY, "reports", f"report_{today_str}.md")
+                if not os.path.exists(today_report):
+                    compile_script = os.path.join(DIRECTORY, "auto_compile_api.py")
+                    comp = subprocess.run([python_path, compile_script], cwd=DIRECTORY, capture_output=True, text=True)
+                    stdout += "\n" + comp.stdout
+                    stderr += ("\n" + comp.stderr) if comp.stderr else ""
+                    if comp.returncode != 0:
+                        raise subprocess.CalledProcessError(comp.returncode, compile_script, output=stdout, stderr=stderr)
+
+                response = {
+                    "success": True,
+                    "stdout": stdout,
+                    "stderr": stderr
+                }
         except subprocess.CalledProcessError as e:
             response = {
                 "success": False,
@@ -314,15 +336,79 @@ def update_data_js():
             
     data_js_path = os.path.join(directory, "data.js")
     try:
-        with open(data_js_path, 'w', encoding='utf-8') as f:
-            f.write(f"window.DSB_DATA = {json.dumps(data, indent=2, ensure_ascii=False)};\n")
+        with tempfile.NamedTemporaryFile("w", encoding="utf-8", dir=directory, delete=False) as tf:
+            tf.write(f"window.DSB_DATA = {json.dumps(data, indent=2, ensure_ascii=False)};\n")
+            tf.flush()
+            os.fsync(tf.fileno())
+        os.replace(tf.name, data_js_path)
         print(f"Successfully updated local data script: {data_js_path}")
     except Exception as e:
         print(f"Error updating data.js: {e}")
 
+
+def sync_from_remote():
+    try:
+        subprocess.run(["git", "fetch", "origin"], cwd=DIRECTORY, capture_output=True, text=True, timeout=30)
+        dirty = subprocess.run(["git", "diff", "--quiet"], cwd=DIRECTORY, capture_output=True)
+        staged = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=DIRECTORY, capture_output=True)
+        if dirty.returncode != 0 or staged.returncode != 0:
+            return
+        behind = subprocess.run(["git", "rev-list", "--count", "HEAD..origin/main"], cwd=DIRECTORY, capture_output=True, text=True)
+        if behind.returncode == 0 and behind.stdout.strip().isdigit() and int(behind.stdout.strip()) > 0:
+            res = subprocess.run(["git", "merge", "--ff-only", "origin/main"], cwd=DIRECTORY, capture_output=True, text=True)
+            if res.returncode == 0:
+                print(f"[AutoSync] Pulled latest reports from origin/main at {get_today_ist()}")
+                update_data_js()
+    except Exception as e:
+        print(f"[AutoSync] Remote sync skipped: {e}")
+
+
+def start_auto_sync():
+    def loop():
+        last_attempt_ts = 0.0
+        time.sleep(3)
+        while True:
+            try:
+                sync_from_remote()
+                now_ist = datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)
+                today_str = now_ist.strftime("%Y-%m-%d")
+                today_report = os.path.join(DIRECTORY, "reports", f"report_{today_str}.md")
+                past_window = (now_ist.hour > 18) or (now_ist.hour == 18 and now_ist.minute >= 15)
+
+                if past_window and not os.path.exists(today_report) and (time.time() - last_attempt_ts) > 1800:
+                    last_attempt_ts = time.time()
+                    with SCAN_LOCK:
+                        sync_from_remote()
+                        if not os.path.exists(today_report):
+                            print(f"[AutoSync] Report for {today_str} missing after 6:15 PM IST. Running local fallback compile + Notion publish...")
+                            python_path = get_python_path()
+                            res = subprocess.run([python_path, os.path.join(DIRECTORY, "auto_compile_api.py"), "--scan"], cwd=DIRECTORY, capture_output=True, text=True)
+                            if res.returncode == 0 and os.path.exists(today_report):
+                                with open(os.path.join(DIRECTORY, "last_scan_date.txt"), "w", encoding="utf-8") as lf:
+                                    lf.write(today_str)
+                                update_data_js()
+                                subprocess.run(["git", "add", "reports/", "candidates.json", "history.json", "data.js", "last_scan_date.txt"], cwd=DIRECTORY, capture_output=True)
+                                subprocess.run(["git", "commit", "-m", "Auto: Local fallback daily report update [skip ci]"], cwd=DIRECTORY, capture_output=True)
+                                subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", "main"], cwd=DIRECTORY, capture_output=True)
+                                subprocess.run(["git", "push", "origin", "main"], cwd=DIRECTORY, capture_output=True)
+                                print(f"[AutoSync] Local fallback completed and synced for {today_str}.")
+                            else:
+                                print(f"[AutoSync] Fallback compile ended with code {res.returncode}: {res.stdout[-400:]} {res.stderr[-400:]}")
+            except Exception as e:
+                print(f"[AutoSync] Loop error: {e}")
+            time.sleep(900)
+
+    threading.Thread(target=loop, daemon=True).start()
+
+
+class ThreadingDashboardServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
+    daemon_threads = True
+    allow_reuse_address = True
+
+
 def main():
-    # GitHub Actions owns the daily scan. Local requests remain manual.
-    with socketserver.TCPServer(("127.0.0.1", PORT), DashboardHandler) as httpd:
+    start_auto_sync()
+    with ThreadingDashboardServer(("127.0.0.1", PORT), DashboardHandler) as httpd:
         print(f"Local Access: http://localhost:{PORT}")
         httpd.serve_forever()
 

@@ -46,8 +46,10 @@ def load_history():
 
 def save_candidates(candidates):
     try:
-        with open(CANDIDATES_FILE, 'w', encoding='utf-8') as f:
+        tmp_file = CANDIDATES_FILE + ".tmp"
+        with open(tmp_file, 'w', encoding='utf-8') as f:
             json.dump(candidates, f, indent=2, ensure_ascii=False)
+        os.replace(tmp_file, CANDIDATES_FILE)
         print(f"Saved {len(candidates)} candidates to {CANDIDATES_FILE}")
     except Exception as e:
         print(f"Error saving candidates: {e}")
@@ -174,6 +176,15 @@ def main():
     # Save the top 100 balanced candidates
     save_candidates(balanced_cands[:100])
     
+    # Update last_scan_date.txt in IST
+    try:
+        from datetime import timezone, timedelta
+        now_ist = datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "last_scan_date.txt"), "w", encoding="utf-8") as f:
+            f.write(now_ist.strftime("%Y-%m-%d"))
+    except Exception as e:
+        print(f"Warning: failed to update last_scan_date.txt: {e}")
+
     # Update local data.js script for file:// protocol support
     update_data_js()
 
@@ -183,7 +194,7 @@ def update_data_js():
     directory = os.path.dirname(os.path.abspath(__file__))
     data = {
         "status": "ready",
-        "cron_time": "12:00 PM IST (Daily)",
+        "cron_time": "6:00 PM IST (Daily)",
         "env_status": {},
         "candidates": [],
         "history": [],
@@ -191,29 +202,9 @@ def update_data_js():
         "latest_report_name": ""
     }
     
-    # Read Env Status
-    env_keys = ["NOTION_TOKEN", "NOTION_DATABASE_ID", "GOOGLE_DOCS_FOLDER_ID", "GOOGLE_SHEETS_SPREADSHEET_ID"]
-    env_file = os.path.join(directory, ".env")
-    if os.path.exists(env_file):
-        try:
-            with open(env_file, 'r', encoding='utf-8') as f:
-                lines = f.readlines()
-            for line in lines:
-                if '=' in line and not line.strip().startswith('#'):
-                    k, v = line.split('=', 1)
-                    k = k.strip()
-                    v = v.strip()
-                    if k in env_keys:
-                        data["env_status"][k] = {
-                            "configured": len(v) > 0,
-                            "masked": v[:4] + "..." + v[-4:] if len(v) > 8 else "****"
-                        }
-        except Exception:
-            pass
-            
-    for k in env_keys:
-        if k not in data["env_status"]:
-            data["env_status"][k] = {"configured": False, "masked": ""}
+    # Public snapshots never contain credentials or secret fragments.
+    for k in ("NOTION_TOKEN", "NOTION_DATABASE_ID", "GOOGLE_DOCS_FOLDER_ID", "GOOGLE_SHEETS_SPREADSHEET_ID"):
+        data["env_status"][k] = {"configured": False, "masked": ""}
             
     # Read candidates.json
     candidates_file = os.path.join(directory, "candidates.json")
@@ -248,9 +239,11 @@ def update_data_js():
             pass
             
     data_js_path = os.path.join(directory, "data.js")
+    tmp_js_path = data_js_path + ".tmp"
     try:
-        with open(data_js_path, 'w', encoding='utf-8') as f:
+        with open(tmp_js_path, 'w', encoding='utf-8') as f:
             f.write(f"window.DSB_DATA = {json.dumps(data, indent=2, ensure_ascii=False)};\n")
+        os.replace(tmp_js_path, data_js_path)
         print(f"Successfully updated local data script: {data_js_path}")
     except Exception as e:
         print(f"Error updating data.js: {e}")

@@ -12,11 +12,12 @@ def schedule(pool):
     jobs = [(i//5,row) for i,row in enumerate(primary.values())]
     # Reserve assignments follow the evidence available for each section.
     next_section = {True:0, False:0}
+    allow_any_ev = sum(1 for r in pool.values() if r.get("evergreen")) < 5
     for url,row in pool.items():
         if url in primary:
             continue
         region = row["india"]
-        section = 2 if row.get("evergreen") and next_section[region] % 3 == 2 else next_section[region] % 2
+        section = 2 if (row.get("evergreen") or allow_any_ev) and next_section[region] % 3 == 2 else next_section[region] % 2
         jobs.append((section,row))
         next_section[region]+=1
     # Swap eligible stories into evergreen slots within the same region.
@@ -65,8 +66,10 @@ def local_errors(record,story,require_ev=True):
     subject = story["title"]+" "+story.get("headline","") if record["section"]==2 else story["title"]
     common = sc.words(row["title"]) & sc.words(row["second"]["title"])
     named = {w.lower() for w in re.findall(r"\b[A-Z][A-Za-z]{2,}",row["title"]+" "+row["second"]["title"])}
-    anchors = named & common - set("market investment ventures fund news technologies finance financial corporate group company shares close deal acquisition".split())
-    if not anchors & sc.words(subject):
+    acronyms = {w.lower() for w in re.findall(r"\b[A-Z]{2,}\b", row["title"])} & {w.lower() for w in re.findall(r"\b[A-Z]{2,}\b", row["second"]["title"])}
+    anchors = (named & common | acronyms) - set("market investment ventures fund news technologies finance financial corporate group company shares close deal acquisition".split())
+    subject_words = sc.words(subject) | {w.lower() for w in re.findall(r"\b[A-Z]{2,}\b", subject)}
+    if not anchors & subject_words:
         errors.append("Generic or unmatched headline")
     body = re.sub(r"(?m)^(Source URL|Source|Virality Score):.*$", "", record["story"])
     body = re.sub(r"(?mi)^1 line summary:", "", body)

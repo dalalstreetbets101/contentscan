@@ -260,12 +260,12 @@ def collect(history, health=None, history_entries=()):
     print("Pairs available for editorial review:", len(pool_items))
     return pool_items
 
-NUMBER = re.compile(r"(?<!\w)(ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¹|\$|rs\.?|usd|inr)?\s*(\d+(?:\.\d+)?)\s*(%|percent\b|crores?\b|cr\b|million\b|billion\b|lakh\b|trillion\b|bn\b)?", re.I)
+NUMBER = re.compile(r"(?<!\w)(\u20b9|\$|rs\.?|usd|inr)?\s*(\d+(?:\.\d+)?)\s*(%|percent\b|crores?\b|cr\b|million\b|billion\b|lakh\b|trillion\b|bn\b)?", re.I)
 TECH = re.compile(r"\b(?:[23]D|[3456]G|B2[BC]|P2P|D2C)\b", re.I)
 STATUS = [
-    r"\b(?:approved|approves|approval|cleared|green light|go-ahead)\b",
+    r"\b(?:approved|approves|approvals?|cleared|green light|go-ahead)\b",
     r"\b(?:files|filed|filing|submitted|submits|lodged)\b",
-    r"\b(?:completed|completes|acquired|closed|closes|finalised|finalized|concluded)\b",
+    r"\b(?:completed|completes|acquired|finalised|finalized|concluded)\b|\b(?:closed|closes)\b(?!\s+(?:higher|lower|up|down|flat|at|above|below|near|record|mixed|strong|weak))",
     r"\b(?:raised|raises|secured|secures)\b",
     r"\b(?:proposes|proposed|proposal|plans to|intends to)\b",
 ]
@@ -292,9 +292,12 @@ def supported(facts, ref):
 
 
 def figures(text):
-    norm = {"rs":"ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¹","rs.":"ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¹","inr":"ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¹","usd":"$","cr":"crore","crores":"crore",
+    norm = {"rs":"\u20b9","rs.":"\u20b9","inr":"\u20b9","usd":"$","cr":"crore","crores":"crore",
             "bn":"billion","percent":"%"}
-    return {(norm.get(c,c), n, norm.get(u,u)) for c,n,u in NUMBER.findall(TECH.sub(" ",text).lower().replace(",",""))}
+    cleaned = TECH.sub(" ", text).lower().replace(",", "")
+    cleaned = re.sub(r"\bfy\s*-?\s*(\d{2})\b", lambda m: "20" + m.group(1), cleaned)
+    cleaned = re.sub(r"\bfy\s*-?\s*(20\d{2})\b", r"\1", cleaned)
+    return {(norm.get(c,c), n, norm.get(u,u)) for c,n,u in NUMBER.findall(cleaned)}
 
 
 def compatible(a,b):
