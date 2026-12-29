@@ -346,12 +346,14 @@ def compile_today(today):
     pool = items
 
     # Two attempts at most, one generation and one independent text review each.
-    models = ["gemini-3.1-flash-lite", "gemini-3.5-flash-lite"]
+    models = ["gemini-3.5-flash-lite", "gemini-2.5-flash"]
 
 
 
     def generate(prompt, model, review=False, count=15):
         config = {"temperature": 0 if review else 0.15, "maxOutputTokens": 16384}
+        if "2.5" in model:
+            config["thinkingConfig"] = {"thinkingBudget": 512 if review else 0}
         config["responseMimeType"] = "application/json"
         if not review and count>15:
             prompt+="\nReturn a JSON array only. Each object has these exact keys: "+", ".join(report_format.PROPERTIES)+". All values are strings except score (integer)."

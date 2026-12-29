@@ -13,8 +13,8 @@ SCHEMA = {"type":"ARRAY", "minItems":15, "maxItems":15,
 def international(row):
     if "india" in row:
         return not row["india"]
-    world = {"TechCrunch","TechCrunch AI","Ars Technica","CNBC","CNBC Business",
-             "Guardian","BBC","BBC Business","NYT Tech","NYT Business","Fortune","FastCompany",
+    world = {"TechCrunch","TechCrunch AI","Ars Technica","CNBC","CNBC Business","CNBC World",
+             "Guardian","BBC","BBC Business","BBC World","NYT Tech","NYT Business","Fortune","FastCompany",
              "NPR Business","Wired","Engadget","Verge","Guardian Business","CNBC Markets"}
     return bool({row["publisher"],row["second"]["publisher"]} & world)
 

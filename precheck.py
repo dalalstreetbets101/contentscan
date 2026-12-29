@@ -62,10 +62,10 @@ def screen(items, answers):
                 break
             q = lines[k]
             if (len(q)<20 or not sc.words(q) & sc.words(fact)
-                    or not sc.supported(fact,dict(title=q,text=""))):
+                    or not sc.supported(fact,ref)):
                 break
             quotes.append(q)
-        if not sc.words(fact) & sc.words(refs[0]["title"]) & sc.words(refs[1]["title"]):
+        if not sc.words(fact) & sc.words(refs[0]["title"]) & sc.words(refs[1]["title"]) and not (sc.words(fact) & sc.words(refs[0]["title"]) and sc.words(fact) & sc.words(refs[1]["title"])):
             continue
         if len(quotes)!=2 or quotes[0].casefold()==quotes[1].casefold():
             continue

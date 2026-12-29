@@ -357,16 +357,22 @@ def sync_from_remote():
     try:
         git_env = git_non_interactive_env()
         subprocess.run(["git", "fetch", "origin"], cwd=DIRECTORY, env=git_env, capture_output=True, text=True, timeout=30)
-        dirty = subprocess.run(["git", "diff", "--quiet"], cwd=DIRECTORY, env=git_env, capture_output=True)
-        staged = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=DIRECTORY, env=git_env, capture_output=True)
-        if dirty.returncode != 0 or staged.returncode != 0:
-            return
         behind = subprocess.run(["git", "rev-list", "--count", "HEAD..origin/main"], cwd=DIRECTORY, env=git_env, capture_output=True, text=True)
-        if behind.returncode == 0 and behind.stdout.strip().isdigit() and int(behind.stdout.strip()) > 0:
-            res = subprocess.run(["git", "merge", "--ff-only", "origin/main"], cwd=DIRECTORY, env=git_env, capture_output=True, text=True)
-            if res.returncode == 0:
-                print(f"[AutoSync] Pulled latest reports from origin/main at {get_today_ist()}")
-                update_data_js()
+        if not (behind.returncode == 0 and behind.stdout.strip().isdigit() and int(behind.stdout.strip()) > 0):
+            return
+        # Allow fast-forward sync even if only auto-generated snapshot files were modified by a failed local scan
+        status = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no"], cwd=DIRECTORY, env=git_env, capture_output=True, text=True)
+        auto_files = {"candidates.json", "data.js", "last_scan_date.txt", "history.json"}
+        dirty_files = {line[3:].strip() for line in status.stdout.splitlines() if line.strip()}
+        if dirty_files - auto_files:
+            print(f"[AutoSync] Skipping pull; non-generated files dirty: {dirty_files - auto_files}")
+            return
+        if dirty_files:
+            subprocess.run(["git", "checkout", "--", *sorted(dirty_files)], cwd=DIRECTORY, env=git_env, capture_output=True)
+        res = subprocess.run(["git", "merge", "--ff-only", "origin/main"], cwd=DIRECTORY, env=git_env, capture_output=True, text=True)
+        if res.returncode == 0:
+            print(f"[AutoSync] Pulled latest reports from origin/main at {get_today_ist()}")
+            update_data_js()
     except Exception as e:
         print(f"[AutoSync] Remote sync skipped: {e}")
 

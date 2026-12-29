@@ -69,7 +69,7 @@ def local_errors(record,story,require_ev=True):
     acronyms = {w.lower() for w in re.findall(r"\b[A-Z]{2,}\b", row["title"])} & {w.lower() for w in re.findall(r"\b[A-Z]{2,}\b", row["second"]["title"])}
     anchors = (named & common | acronyms) - set("market investment ventures fund news technologies finance financial corporate group company shares close deal acquisition".split())
     subject_words = sc.words(subject) | {w.lower() for w in re.findall(r"\b[A-Z]{2,}\b", subject)}
-    if not anchors & subject_words:
+    if not (anchors & subject_words) and not (common & subject_words):
         errors.append("Generic or unmatched headline")
     body = re.sub(r"(?m)^(Source URL|Source|Virality Score):.*$", "", record["story"])
     body = re.sub(r"(?mi)^1 line summary:", "", body)
@@ -119,6 +119,7 @@ def manual_report(jobs, stories, records, today, validate, state, reason, audit_
     chosen = []
     warnings = []
     used_urls = set()
+    require_ev = sum(1 for _, r in jobs if r.get("evergreen")) >= 5
     for i,(section,row) in enumerate(jobs[:15]):
         candidates=[i]+list(range(15,len(jobs)))
         if audit_errors:
@@ -138,7 +139,7 @@ def manual_report(jobs, stories, records, today, validate, state, reason, audit_
                 continue
             chosen.append(j)
             used_urls.add(url)
-            warnings.append(dict(story=i+1,url=url,flags=audit_errors[j] if audit_errors else local_errors(records[j],stories[j])))
+            warnings.append(dict(story=i+1,url=url,flags=audit_errors[j] if audit_errors else local_errors(records[j],stories[j],require_ev=require_ev)))
             break
         else:
             raise ValueError(f"No complete source-linked story for slot {i+1}")

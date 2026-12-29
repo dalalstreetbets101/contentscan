@@ -32,9 +32,11 @@ FEEDS = {
     "TechCrunch": "https://techcrunch.com/feed/",
     "Ars Technica": "https://feeds.arstechnica.com/arstechnica/index",
     "CNBC": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+    "CNBC World": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
     "Guardian": "https://www.theguardian.com/uk/technology/rss",
     "BBC": "https://feeds.bbci.co.uk/news/technology/rss.xml",
     "BBC Business": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "BBC World": "https://feeds.bbci.co.uk/news/world/rss.xml",
     "NYT Tech": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
     "NYT Business": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
     "Fortune": "https://fortune.com/feed/",
@@ -48,6 +50,8 @@ HOSTS = {
     "NDTV": {"www.ndtvprofit.com"},
     "BBC": {"www.bbc.co.uk", "www.bbc.com"},
     "BBC Business": {"www.bbc.co.uk", "www.bbc.com"},
+    "BBC World": {"www.bbc.co.uk", "www.bbc.com"},
+    "CNBC World": {"www.cnbc.com"},
     "NYT Tech": {"www.nytimes.com"},
     "NYT Business": {"www.nytimes.com"},
     "NPR Business": {"www.npr.org"},
@@ -89,8 +93,8 @@ def plain(value):
 
 GROUP = {"Hindu":"BusinessLine","BusinessLine Markets":"BusinessLine","ET Markets":"Economic Times",
          "Mint Markets":"Mint","TechCrunch AI":"TechCrunch","CNBC Business":"CNBC","CNBC Markets":"CNBC",
-         "Guardian Business":"Guardian","Indian Express Markets":"Indian Express","BBC Business":"BBC",
-         "NYT Business":"NYT","NYT Tech":"NYT"}
+         "CNBC World":"CNBC","Guardian Business":"Guardian","Indian Express Markets":"Indian Express",
+         "BBC Business":"BBC","BBC World":"BBC","NYT Business":"NYT","NYT Tech":"NYT"}
 
 
 def separate(a,b):
@@ -226,15 +230,23 @@ def collect(history, health=None, history_entries=()):
         print("Fresh publisher articles:", len(rows))
         pairs = []
         keys = [words(r["title"]) for r in rows]
+        names = [{w.lower() for w in re.findall(r"\b[A-Z][A-Za-z0-9]{2,}\b", r["title"])} - STOP for r in rows]
         for i, j in itertools.combinations(range(len(rows)), 2):
             a, b = rows[i], rows[j]
             if not separate(a,b):
                 continue
             shared = keys[i] & keys[j]
-            if len(shared) >= 2 and compatible(a,b) and len(shared) / min(len(keys[i]), len(keys[j])) >= .33:
-                pairs.append((len(shared), i, j))
+            shared_n = names[i] & names[j]
+            ratio = len(shared) / max(1, min(len(keys[i]), len(keys[j])))
+            lead_sim = similar(a["title"] + " " + a["text"], b["title"] + " " + b["text"])
+            if not ((len(shared) >= 2 and ratio >= .33 and lead_sim >= .18)
+                    or (len(shared_n) >= 1 and lead_sim >= .28)):
+                continue
+            if compatible(a,b):
+                score = len(shared_n) * 3 + len(shared) + lead_sim * 5
+                pairs.append((score, i, j))
         pairs.sort(reverse=True)
-        indexes = list(dict.fromkeys(k for _, i, j in pairs for k in (i,j)))[:64]
+        indexes = list(dict.fromkeys(k for _, i, j in pairs for k in (i,j)))[:100]
         list(pool.map(enrich, (rows[i] for i in indexes)))
     pool_items = {}
     used = set()
@@ -247,20 +259,20 @@ def collect(history, health=None, history_entries=()):
         pool_items[a["url"]] = dict(a, second=b)
         used.update((i,j))
     # Reserve room for international coverage even on busy Indian market days.
-    foreign = {"TechCrunch","TechCrunch AI","Ars Technica","CNBC","CNBC Business",
-               "Guardian","BBC","BBC Business","NYT Tech","NYT Business","Fortune","FastCompany",
+    foreign = {"TechCrunch","TechCrunch AI","Ars Technica","CNBC","CNBC Business","CNBC World",
+               "Guardian","BBC","BBC Business","BBC World","NYT Tech","NYT Business","Fortune","FastCompany",
                "NPR Business","Wired","Engadget","Verge","Guardian Business","CNBC Markets"}
     international = [r for r in pool_items.values() if r["publisher"] in foreign or r["second"]["publisher"] in foreign]
-    selected = {r["url"]:r for r in international[:16]}
+    selected = {r["url"]:r for r in international[:22]}
     selected.update(pool_items)
-    pool_items = dict(list(selected.items())[:32])
+    pool_items = dict(list(selected.items())[:44])
     if health is not None:
         for name in health:
             health[name]["paired_articles"] = sum(name in (r["publisher"],r["second"]["publisher"]) for r in pool_items.values())
     print("Pairs available for editorial review:", len(pool_items))
     return pool_items
 
-NUMBER = re.compile(r"(?<!\w)(\u20b9|\$|rs\.?|usd|inr)?\s*(\d+(?:\.\d+)?)\s*(%|percent\b|crores?\b|cr\b|million\b|billion\b|lakh\b|trillion\b|bn\b)?", re.I)
+NUMBER = re.compile(r"(?<!\w)(\u20b9|\$|rs\.?|usd|inr)?\s*(\d+(?:\.\d+)?)\s*(%|percent\b|crores?\b|cr\b|million\b|mn\b|billion\b|lakh\b|trillion\b|bn\b|m\b)?", re.I)
 TECH = re.compile(r"\b(?:[23]D|[3456]G|B2[BC]|P2P|D2C)\b", re.I)
 STATUS = [
     r"\b(?:approved|approves|approvals?|cleared|green light|go-ahead)\b",
@@ -269,7 +281,7 @@ STATUS = [
     r"\b(?:raised|raises|secured|secures)\b",
     r"\b(?:proposes|proposed|proposal|plans to|intends to)\b",
 ]
-NEGATIVE = re.compile(r"\b(?:not|never|no|awaiting|pending|expects?|seeks?|seeking|needs?|awaits?|requires?|subject to|yet to|could|would|may|to be)\b(?:\W+\w+){0,4}\W*$",re.I)
+NEGATIVE = re.compile(r"\b(?:not|never|no|denied|denies|rules?\s+out|ruled\s+out|rumou?rs?(?:\s+of)?|without|awaiting|pending|expects?|seeks?|seeking|needs?|awaits?|requires?|subject to|yet to|could|would|may|to be)\b(?:\W+\w+){0,8}\W*$",re.I)
 
 
 def stages(text):
@@ -293,7 +305,7 @@ def supported(facts, ref):
 
 def figures(text):
     norm = {"rs":"\u20b9","rs.":"\u20b9","inr":"\u20b9","usd":"$","cr":"crore","crores":"crore",
-            "bn":"billion","percent":"%"}
+            "bn":"billion","m":"million","mn":"million","percent":"%"}
     cleaned = TECH.sub(" ", text).lower().replace(",", "")
     cleaned = re.sub(r"\bfy\s*-?\s*(\d{2})\b", lambda m: "20" + m.group(1), cleaned)
     cleaned = re.sub(r"\bfy\s*-?\s*(20\d{2})\b", r"\1", cleaned)

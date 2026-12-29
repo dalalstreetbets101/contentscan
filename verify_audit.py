@@ -73,7 +73,7 @@ def issues_for(r,v):
 TOPICS = [r"\b(?:sign in again|restored|can sign in|resumed)\b",
     r"\b(?:fund|fundraising)\b", r"\b(?:breach\w*|expense\w*)\b",
     r"\b(?:cybersecurity|cyber|vulnerabilit\w*|security)\b",
-    r"\b(?:protests?|protested|unpaid)\b", r"\b(?:airline|aviation)\b",
+    r"\b(?:protests?|protested|unpaid)\b",
     r"\b(?:sonnet|opus)\b", r"\b(?:lawsuit|sued|sues|suing)\b",
     r"\b(?:buyback|repurchase)\b", r"\b(?:ipo|offering|drhp)\b",
 ]
