@@ -1,0 +1,87 @@
+{
+  "status": "manual_review",
+  "audit": "Insufficient passing candidates",
+  "stories": [
+    {
+      "story": 1,
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "flags": []
+    },
+    {
+      "story": 2,
+      "url": "https://www.thehindubusinessline.com/companies/ola-electric-registrations-slip-further-in-december-as-bgauss-river-ride-past/article71879992.ece",
+      "flags": []
+    },
+    {
+      "story": 3,
+      "url": "https://www.livemint.com/companies/flipkart-exits-cfo-sriram-venkataraman-walmart-ecommerce-india-online-retail-11798703630621.html",
+      "flags": []
+    },
+    {
+      "story": 4,
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "flags": []
+    },
+    {
+      "story": 5,
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "flags": [
+        "Unsupported figures or status"
+      ]
+    },
+    {
+      "story": 6,
+      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms",
+      "flags": []
+    },
+    {
+      "story": 7,
+      "url": "https://economictimes.indiatimes.com/industry/renewables/totalenergies-inks-pact-to-invest-rs-1550-cr-more-in-adani-green-energy-jv/articleshow/137232744.cms",
+      "flags": []
+    },
+    {
+      "story": 8,
+      "url": "https://yourstory.com/2027/01/upi-transactions-hit-record-high-of-rs-324-lakh-cr-in-december-2026",
+      "flags": []
+    },
+    {
+      "story": 9,
+      "url": "https://yourstory.com/2026/12/snapchat-agrees-pay-up-to-500-million-us-child-safety-settlement",
+      "flags": [
+        "Unsupported figures or status"
+      ]
+    },
+    {
+      "story": 10,
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "flags": [
+        "Mismatch on duration/ban end date or specifics between sources."
+      ]
+    },
+    {
+      "story": 11,
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms",
+      "flags": []
+    },
+    {
+      "story": 12,
+      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence/articleshow/137214900.cms",
+      "flags": []
+    },
+    {
+      "story": 13,
+      "url": "https://www.ndtvprofit.com/business/yes-bank-egm-on-jan-23-shareholders-to-vote-on-smbc-majority-board-control-and-rs-53-180-crore-capital-boost-12539771#publisher=newsstand",
+      "flags": []
+    },
+    {
+      "story": 14,
+      "url": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html",
+      "flags": []
+    },
+    {
+      "story": 15,
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/meta-stock-outlook-what-should-investors-watch-next/slideshow/137190917.cms",
+      "flags": []
+    }
+  ]
+}
